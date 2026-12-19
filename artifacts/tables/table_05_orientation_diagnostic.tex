@@ -1,0 +1,56 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{5}{>{\raggedright\arraybackslash}p{0.1640\linewidth}}}
+\caption{table 05 orientation diagnostic (columns 1/2)} \\
+\toprule
+popula\allowbreak{}tion & orient\allowbreak{}ation & n\_\allowbreak{}rows & n\_\allowbreak{}plots & within\_\allowbreak{}plot\_\allowbreak{}pearson\_\allowbreak{}r \\
+\midrule
+\endfirsthead
+\caption[]{table 05 orientation diagnostic (columns 1/2)} \\
+\toprule
+popula\allowbreak{}tion & orient\allowbreak{}ation & n\_\allowbreak{}rows & n\_\allowbreak{}plots & within\_\allowbreak{}plot\_\allowbreak{}pearson\_\allowbreak{}r \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & direct & 36 & 12 & -0.02257 \\
+primary & reversed & 36 & 12 & 0.4354 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & direct & 36 & 12 & -0.01044 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & reversed & 36 & 12 & 0.4398 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & direct & 33 & 11 & -0.03977 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & reversed & 33 & 11 & 0.4276 \\
+\end{longtable}
+\begin{longtable}{*{4}{>{\raggedright\arraybackslash}p{0.2050\linewidth}}}
+\caption{table 05 orientation diagnostic (columns 2/2)} \\
+\toprule
+popula\allowbreak{}tion & fixed\_\allowbreak{}effects\_\allowbreak{}t & df & fixed\_\allowbreak{}effects\_\allowbreak{}p\_\allowbreak{}value \\
+\midrule
+\endfirsthead
+\caption[]{table 05 orientation diagnostic (columns 2/2)} \\
+\toprule
+popula\allowbreak{}tion & fixed\_\allowbreak{}effects\_\allowbreak{}t & df & fixed\_\allowbreak{}effects\_\allowbreak{}p\_\allowbreak{}value \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & -0.1083 & 23 & 0.9147 \\
+primary & 2.319 & 23 & 0.02961 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & -0.05007 & 23 & 0.9605 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & 2.348 & 23 & 0.02783 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & -0.1824 & 21 & 0.857 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & 2.168 & 21 & 0.04184 \\
+\end{longtable}
+\end{landscape}

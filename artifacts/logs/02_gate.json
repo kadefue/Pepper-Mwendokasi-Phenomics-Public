@@ -1,0 +1,54 @@
+{
+  "stage": "02",
+  "passed": true,
+  "checks": {
+    "paired_t_pvalue_above_0_50": {
+      "passed": true,
+      "actual": 0.8811617233161646,
+      "threshold": 0.5
+    },
+    "median_CAR_equals_1": {
+      "passed": true,
+      "actual": 1.0
+    },
+    "variance_identity_closure": {
+      "passed": true,
+      "max_absolute_error_by_population": {
+        "primary": 1.6653345369377348e-16,
+        "sensitivity_all_plants": 1.6653345369377348e-16,
+        "sensitivity_excluding_PLOT_01": 1.6653345369377348e-16
+      },
+      "threshold": 1e-10
+    },
+    "weight_per_plant_icc": {
+      "passed": true,
+      "actual": 0.7048038347745091,
+      "range": [
+        0.68,
+        0.73
+      ]
+    },
+    "nested_reml": {
+      "passed": true,
+      "fits": 33,
+      "max_percent_sum_error": 1.4210854715202004e-14
+    },
+    "orientation_matches": {
+      "passed": true,
+      "n_rows": {
+        "primary_direct": 36,
+        "primary_reversed": 36,
+        "sensitivity_all_plants_direct": 36,
+        "sensitivity_all_plants_reversed": 36,
+        "sensitivity_excluding_PLOT_01_direct": 33,
+        "sensitivity_excluding_PLOT_01_reversed": 33
+      }
+    },
+    "four_level_tier_variance_closure": {
+      "passed": true,
+      "traits_decomposed": 14,
+      "max_percent_sum_error": 1.4210854715202004e-14
+    }
+  },
+  "seed": 42
+}

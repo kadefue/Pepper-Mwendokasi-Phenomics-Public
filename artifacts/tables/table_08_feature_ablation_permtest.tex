@@ -1,0 +1,68 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 08 feature ablation permtest (columns 1/2)} \\
+\toprule
+target & feature\_\allowbreak{}set & winning\_\allowbreak{}model & target\_\allowbreak{}space & LOO\_\allowbreak{}R2 & permut\allowbreak{}ations & permut\allowbreak{}ations\_\allowbreak{}comple\allowbreak{}ted & status \\
+\midrule
+\endfirsthead
+\caption[]{table 08 feature ablation permtest (columns 1/2)} \\
+\toprule
+target & feature\_\allowbreak{}set & winning\_\allowbreak{}model & target\_\allowbreak{}space & LOO\_\allowbreak{}R2 & permut\allowbreak{}ations & permut\allowbreak{}ations\_\allowbreak{}comple\allowbreak{}ted & status \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & native & 0.7954 & 1000 & 1000 & complete \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Random\allowbreak{}Forest & log & 0.7296 & 1000 & 1000 & complete \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & native & 0.7217 & 1000 & 1000 & complete \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F1\_\allowbreak{}Height & SVR\_\allowbreak{}RBF & native & 0.6832 & 1000 & 1000 & complete \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F2\_\allowbreak{}Canopy2D & Ridge & log & 0.5122 & 1000 & 1000 & complete \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Random\allowbreak{}Forest & native & 0.478 & 1000 & 1000 & complete \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F1\_\allowbreak{}Height & Random\allowbreak{}Forest & native & 0.4625 & 1000 & 560 & pending \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F3\_\allowbreak{}Canopy3D & PLSReg\allowbreak{}ressio\allowbreak{}n & native & 0.4302 & 1000 & 0 & pending \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F1\_\allowbreak{}Height & Ridge & native & 0.2735 & 1000 & 0 & pending \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & Random\allowbreak{}Forest & log & 0.1403 & 1000 & 0 & pending \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & Random\allowbreak{}Forest & log & 0.1135 & 1000 & 0 & pending \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Allome\allowbreak{}try\_\allowbreak{}OLS & log & 0.05926 & 1000 & 0 & pending \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 08 feature ablation permtest (columns 2/2)} \\
+\toprule
+target & feature\_\allowbreak{}set & winning\_\allowbreak{}model & target\_\allowbreak{}space & permut\allowbreak{}ation\_\allowbreak{}exceed\allowbreak{}ances & p\_\allowbreak{}perm & p\_\allowbreak{}perm\_\allowbreak{}plus\_\allowbreak{}one & p\_\allowbreak{}value\_\allowbreak{}scope \\
+\midrule
+\endfirsthead
+\caption[]{table 08 feature ablation permtest (columns 2/2)} \\
+\toprule
+target & feature\_\allowbreak{}set & winning\_\allowbreak{}model & target\_\allowbreak{}space & permut\allowbreak{}ation\_\allowbreak{}exceed\allowbreak{}ances & p\_\allowbreak{}perm & p\_\allowbreak{}perm\_\allowbreak{}plus\_\allowbreak{}one & p\_\allowbreak{}value\_\allowbreak{}scope \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & native & 0 & 0 & 0.000999 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Random\allowbreak{}Forest & log & 1 & 0.001 & 0.001998 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & native & 0 & 0 & 0.000999 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F1\_\allowbreak{}Height & SVR\_\allowbreak{}RBF & native & 3 & 0.003 & 0.003996 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F2\_\allowbreak{}Canopy2D & Ridge & log & 4 & 0.004 & 0.004995 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Random\allowbreak{}Forest & native & 2 & 0.002 & 0.002997 & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F1\_\allowbreak{}Height & Random\allowbreak{}Forest & native & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+fruits\_\allowbreak{}per\_\allowbreak{}plant & F3\_\allowbreak{}Canopy3D & PLSReg\allowbreak{}ressio\allowbreak{}n & native & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F1\_\allowbreak{}Height & Ridge & native & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & Random\allowbreak{}Forest & log & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & Random\allowbreak{}Forest & log & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & Allome\allowbreak{}try\_\allowbreak{}OLS & log & -- & -- & -- & fixed observed-data winner; explor\allowbreak{}atory post-select\allowbreak{}ion \\
+\end{longtable}
+\end{landscape}

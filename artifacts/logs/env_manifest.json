@@ -1,0 +1,92 @@
+{
+  "python_version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "python_executable": "/home/epal/Pepper Mwendokasi Phenomics/.venv/bin/python",
+  "python_at_least_3_10": true,
+  "packages": {
+    "pandas": {
+      "version": "3.1.2",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "numpy": {
+      "version": "2.5.5",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "scipy": {
+      "version": "1.18.1",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "statsmodels": {
+      "version": "0.15.0",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "scikit-learn": {
+      "version": "1.10.0",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "xgboost": {
+      "version": null,
+      "optional": true,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "shap": {
+      "version": "0.54.1",
+      "optional": true,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "geopandas": {
+      "version": "1.2.1",
+      "optional": true,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "shapely": {
+      "version": "2.2.0",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "pyproj": {
+      "version": "3.8.0",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "matplotlib": {
+      "version": "3.11.2",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "seaborn": {
+      "version": "0.13.2",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "openpyxl": {
+      "version": "3.1.5",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    },
+    "pyarrow": {
+      "version": "26.0.1",
+      "optional": false,
+      "error": null,
+      "needs_installation_or_repair": false
+    }
+  },
+  "seed": 42
+}

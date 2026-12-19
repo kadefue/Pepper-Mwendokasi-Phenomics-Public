@@ -1,0 +1,147 @@
+{
+  "candidate_directories": [
+    "/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps",
+    "/home/epal/Pepper Mwendokasi Phenomics/tanzania_maps",
+    "/home/epal/tanzania_maps"
+  ],
+  "map_directory": "/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps",
+  "discovered_directories": [
+    "/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps"
+  ],
+  "site": {
+    "longitude": 37.743257,
+    "latitude": -6.779281,
+    "crs": "EPSG:4326"
+  },
+  "layers": [
+    {
+      "path": "/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps/gadm41_TZA_1.json",
+      "is_geojson": true,
+      "site_matches": [
+        {
+          "GID_1": "TZA.14_1",
+          "GID_0": "TZA",
+          "COUNTRY": "Tanzania",
+          "NAME_1": "Morogoro",
+          "VARNAME_1": "NA",
+          "NL_NAME_1": "NA",
+          "TYPE_1": "Mkoa",
+          "ENGTYPE_1": "Region",
+          "CC_1": "05",
+          "HASC_1": "TZ.MO",
+          "ISO_1": "TZ-16"
+        }
+      ],
+      "error": null,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "feature_count": 31,
+      "bounding_box": [
+        29.3272,
+        -11.7457,
+        40.4451,
+        -0.9858
+      ],
+      "attribute_columns": [
+        "GID_1",
+        "GID_0",
+        "COUNTRY",
+        "NAME_1",
+        "VARNAME_1",
+        "NL_NAME_1",
+        "TYPE_1",
+        "ENGTYPE_1",
+        "CC_1",
+        "HASC_1",
+        "ISO_1"
+      ],
+      "attribute_samples": {
+        "GID_1": [
+          "TZA.1_1",
+          "TZA.2_1",
+          "TZA.3_1",
+          "TZA.4_1",
+          "TZA.5_1"
+        ],
+        "GID_0": [
+          "TZA",
+          "TZA",
+          "TZA",
+          "TZA",
+          "TZA"
+        ],
+        "COUNTRY": [
+          "Tanzania",
+          "Tanzania",
+          "Tanzania",
+          "Tanzania",
+          "Tanzania"
+        ],
+        "NAME_1": [
+          "Arusha",
+          "DaresSalaam",
+          "Dodoma",
+          "Geita",
+          "Iringa"
+        ],
+        "VARNAME_1": [
+          "NA",
+          "Dar-es-salaam|Pwani",
+          "NA",
+          "NA",
+          "NA"
+        ],
+        "NL_NAME_1": [
+          "NA",
+          "NA",
+          "NA",
+          "NA",
+          "NA"
+        ],
+        "TYPE_1": [
+          "Mkoa",
+          "Mkoa",
+          "Mkoa",
+          "Mkoa",
+          "Mkoa"
+        ],
+        "ENGTYPE_1": [
+          "Region",
+          "Region",
+          "Region",
+          "Region",
+          "Region"
+        ],
+        "CC_1": [
+          "02",
+          "07",
+          "01",
+          "25",
+          "11"
+        ],
+        "HASC_1": [
+          "TZ.AS",
+          "TZ.DS",
+          "TZ.DO",
+          "TZ.GE",
+          "TZ.IG"
+        ],
+        "ISO_1": [
+          "TZ-01",
+          "TZ-02",
+          "TZ-03",
+          "TZ-27",
+          "TZ-04"
+        ]
+      },
+      "invalid_geometry_count": 0,
+      "polygon_feature_count": 31,
+      "valid_polygon_feature_count": 31,
+      "tanzania_evidence": true,
+      "qualifies_for_gate": true
+    }
+  ],
+  "errors": []
+}

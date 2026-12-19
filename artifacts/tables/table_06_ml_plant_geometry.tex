@@ -1,0 +1,548 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 06 ml plant geometry (columns 1/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & features & n\_\allowbreak{}plants & n\_\allowbreak{}plots & oof\_\allowbreak{}rmse \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 1/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & features & n\_\allowbreak{}plants & n\_\allowbreak{}plots & oof\_\allowbreak{}rmse \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 12 \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 12 \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 14.25 \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 13.35 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 14.06 \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 12.5 \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 12.29 \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & Ac\_\allowbreak{}cm2 & 357 & 12 & 11.84 \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.109 \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.091 \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.358 \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.473 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.763 \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.403 \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 357 & 12 & 7.265 \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & Ac\_\allowbreak{}cm2 & 357 & 12 & 7.053 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 818 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 817.7 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 853.1 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 869.4 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 966.1 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 874.8 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 357 & 12 & 851.7 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & Htot\_\allowbreak{}cm & 357 & 12 & 828.5 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 11.99 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 11.99 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 14.4 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 13.33 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 13.73 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 12.42 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 12.28 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & Ac\_\allowbreak{}cm2 & 358 & 12 & 11.83 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.101 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.082 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.35 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.467 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.749 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.382 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 358 & 12 & 7.267 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & Ac\_\allowbreak{}cm2 & 358 & 12 & 7.046 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 828.9 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 828.6 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 851.7 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 870.3 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 964.8 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 870.3 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 358 & 12 & 845.9 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & Htot\_\allowbreak{}cm & 358 & 12 & 841.6 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 12.44 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 12.44 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 15.26 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 13.83 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 14.24 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 12.95 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 12.77 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & Ac\_\allowbreak{}cm2 & 326 & 11 & 12.28 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.203 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.231 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.441 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.555 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.822 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.495 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & VW\_\allowbreak{}cm, HW\_\allowbreak{}cm, Ac\_\allowbreak{}cm2, CAR & 326 & 11 & 7.409 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & Ac\_\allowbreak{}cm2 & 326 & 11 & 7.143 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 817.4 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 816.5 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 867.4 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 874 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 969.7 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 869.1 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & Hs\_\allowbreak{}cm, Dc\_\allowbreak{}cm, Htot\_\allowbreak{}cm, CR & 326 & 11 & 856.3 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & Htot\_\allowbreak{}cm & 326 & 11 & 835.7 \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 06 ml plant geometry (columns 2/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & oof\_\allowbreak{}mae & oof\_\allowbreak{}r2 & oof\_\allowbreak{}mape\_\allowbreak{}percent & oof\_\allowbreak{}spearman\_\allowbreak{}rho \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 2/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & oof\_\allowbreak{}mae & oof\_\allowbreak{}r2 & oof\_\allowbreak{}mape\_\allowbreak{}percent & oof\_\allowbreak{}spearman\_\allowbreak{}rho \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 8.173 & 0.889 & 16.83 & 0.9559 \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & 8.164 & 0.889 & 16.63 & 0.9559 \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 9.102 & 0.8436 & 18.58 & 0.9498 \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 8.938 & 0.8627 & 18.36 & 0.9504 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & 9.566 & 0.8478 & 20.74 & 0.9433 \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 8.518 & 0.8796 & 17.03 & 0.9483 \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 8.484 & 0.8836 & 19.9 & 0.9492 \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & 7.953 & 0.8919 & 16.07 & 0.9561 \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 5.48 & 0.3731 & 16.31 & 0.616 \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & 5.459 & 0.3764 & 16.34 & 0.6196 \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 5.697 & 0.3284 & 16.78 & 0.581 \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 5.831 & 0.3073 & 17.26 & 0.5551 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & 6.085 & 0.2525 & 18.15 & 0.5431 \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 5.747 & 0.3203 & 16.93 & 0.5614 \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 5.671 & 0.3453 & 16.82 & 0.5787 \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & 5.396 & 0.3829 & 16.07 & 0.6243 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 639.6 & 0.3693 & 38.01 & 0.6206 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & 638.8 & 0.3697 & 38 & 0.6204 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 653.8 & 0.314 & 39.15 & 0.6007 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 675.9 & 0.2876 & 41.33 & 0.5496 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & 780.9 & 0.1204 & 46.13 & 0.4704 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 683.2 & 0.2786 & 41.42 & 0.5552 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 662.3 & 0.3163 & 40.61 & 0.5795 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 632.3 & 0.353 & 38 & 0.6338 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 8.155 & 0.8894 & 16.8 & 0.9561 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & 8.146 & 0.8894 & 16.6 & 0.9562 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 9.092 & 0.8403 & 18.32 & 0.95 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 8.921 & 0.8631 & 18.35 & 0.9506 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & 9.457 & 0.8548 & 20.73 & 0.9446 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 8.491 & 0.8813 & 16.96 & 0.9495 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 8.463 & 0.8838 & 19.8 & 0.9498 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & 7.936 & 0.8923 & 16.06 & 0.9563 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 5.475 & 0.3754 & 16.3 & 0.6184 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & 5.453 & 0.3787 & 16.32 & 0.622 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 5.688 & 0.3308 & 16.76 & 0.5835 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 5.828 & 0.3093 & 17.26 & 0.5573 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & 6.067 & 0.2561 & 18.09 & 0.5474 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 5.74 & 0.3249 & 16.95 & 0.5607 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 5.679 & 0.3458 & 16.86 & 0.58 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & 5.39 & 0.3851 & 16.06 & 0.6265 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 647.8 & 0.3528 & 39.21 & 0.6098 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & 648.3 & 0.3535 & 39.27 & 0.6109 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 653.1 & 0.3168 & 38.92 & 0.6015 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 676.8 & 0.2866 & 41.5 & 0.5486 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & 779.8 & 0.1234 & 46.36 & 0.4726 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 678.8 & 0.2866 & 41.13 & 0.5596 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 658.7 & 0.3261 & 40.35 & 0.5835 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 639.2 & 0.3329 & 38.8 & 0.6228 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 8.577 & 0.8828 & 16.67 & 0.9523 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & 8.568 & 0.8828 & 16.48 & 0.9523 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 9.895 & 0.8236 & 21.43 & 0.9435 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 9.365 & 0.8552 & 18.55 & 0.9468 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & 9.872 & 0.8465 & 20.73 & 0.9403 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 8.947 & 0.8729 & 17.17 & 0.9437 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 8.952 & 0.8766 & 20.09 & 0.9462 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & 8.344 & 0.8858 & 15.97 & 0.9526 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 5.565 & 0.3552 & 16.22 & 0.5989 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & 5.614 & 0.3503 & 16.47 & 0.5964 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 5.807 & 0.3118 & 16.77 & 0.5559 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 5.877 & 0.2906 & 17.05 & 0.5348 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & 6.088 & 0.2397 & 17.82 & 0.5307 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 5.792 & 0.3019 & 16.79 & 0.5411 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 5.79 & 0.3179 & 16.92 & 0.5489 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & 5.471 & 0.366 & 15.97 & 0.6083 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 641.2 & 0.3718 & 36.01 & 0.6226 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & 641.7 & 0.373 & 36.49 & 0.6217 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 667.5 & 0.2924 & 38.53 & 0.5915 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 680.1 & 0.2816 & 39.43 & 0.5434 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & 788.4 & 0.1158 & 44.24 & 0.4703 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 683.8 & 0.2897 & 39 & 0.557 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 666.3 & 0.3106 & 38.47 & 0.5751 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 638.1 & 0.3433 & 36.28 & 0.6386 \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 06 ml plant geometry (columns 3/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}rmse & fold\_\allowbreak{}sd\_\allowbreak{}rmse & fold\_\allowbreak{}mean\_\allowbreak{}mae & fold\_\allowbreak{}sd\_\allowbreak{}mae \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 3/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}rmse & fold\_\allowbreak{}sd\_\allowbreak{}rmse & fold\_\allowbreak{}mean\_\allowbreak{}mae & fold\_\allowbreak{}sd\_\allowbreak{}mae \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 11.24 & 4.357 & 8.16 & 3.346 \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & 11.23 & 4.371 & 8.151 & 3.372 \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 13.03 & 5.963 & 9.089 & 4.077 \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 12.34 & 5.273 & 8.921 & 3.807 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & 12.96 & 5.642 & 9.546 & 4.048 \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 11.64 & 4.716 & 8.504 & 3.503 \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 11.53 & 4.403 & 8.469 & 3.307 \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & 11.14 & 4.163 & 7.94 & 3.138 \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 7.036 & 1.089 & 5.481 & 0.9307 \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & 7.02 & 1.076 & 5.46 & 0.8991 \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 7.277 & 1.163 & 5.698 & 1.014 \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 7.382 & 1.234 & 5.831 & 1.053 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & 7.675 & 1.224 & 6.082 & 1.059 \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 7.319 & 1.193 & 5.746 & 1.013 \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 7.179 & 1.201 & 5.672 & 1.044 \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & 6.986 & 1.044 & 5.396 & 0.8469 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 812.4 & 94.86 & 639.4 & 77.4 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & 812 & 95.78 & 638.7 & 78.38 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 836.7 & 166.2 & 652.8 & 111 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 863.3 & 108.6 & 676.3 & 80.61 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & 959.1 & 118 & 781 & 81.19 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 868.5 & 107.4 & 683.6 & 80.8 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 845.2 & 105.5 & 662.3 & 66.58 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 818.9 & 128 & 631.7 & 95.43 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 11.22 & 4.344 & 8.14 & 3.341 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & 11.21 & 4.357 & 8.131 & 3.368 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 12.92 & 6.589 & 9.074 & 4.403 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 12.32 & 5.26 & 8.902 & 3.805 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & 12.68 & 5.424 & 9.433 & 3.999 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 11.58 & 4.615 & 8.473 & 3.494 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 11.51 & 4.411 & 8.446 & 3.307 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & 11.12 & 4.147 & 7.921 & 3.129 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 7.026 & 1.08 & 5.474 & 0.9279 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & 7.01 & 1.066 & 5.454 & 0.8961 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 7.268 & 1.154 & 5.689 & 1.012 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 7.374 & 1.223 & 5.827 & 1.052 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & 7.658 & 1.208 & 6.063 & 1.06 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 7.3 & 1.155 & 5.739 & 1.01 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 7.18 & 1.184 & 5.679 & 1.028 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & 6.977 & 1.034 & 5.39 & 0.8427 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 823.5 & 98.52 & 648 & 80.12 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & 823.2 & 97.63 & 648.6 & 80.27 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 835.7 & 165.6 & 652.3 & 110.4 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 864.5 & 108.7 & 677.4 & 82.55 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & 957.9 & 118.5 & 779.9 & 82.38 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 864.3 & 106.7 & 679.2 & 79.42 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 840 & 103.2 & 658.8 & 64.64 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 828.6 & 147.5 & 638.2 & 106.1 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 11.74 & 4.202 & 8.545 & 3.223 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & 11.74 & 4.217 & 8.536 & 3.253 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 14.01 & 6.217 & 9.86 & 4.085 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 12.89 & 5.121 & 9.329 & 3.671 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & 13.28 & 5.278 & 9.83 & 3.889 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 12.2 & 4.473 & 8.912 & 3.401 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 12.07 & 4.248 & 8.918 & 3.177 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & 11.65 & 3.969 & 8.314 & 2.971 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 7.125 & 1.112 & 5.561 & 0.9435 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & 7.152 & 1.114 & 5.611 & 0.9434 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 7.353 & 1.205 & 5.805 & 1.024 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 7.46 & 1.25 & 5.874 & 1.057 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & 7.725 & 1.257 & 6.081 & 1.095 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 7.415 & 1.139 & 5.787 & 0.9568 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 7.32 & 1.19 & 5.786 & 1.023 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & 7.074 & 1.046 & 5.469 & 0.8419 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 812.5 & 89.75 & 641.5 & 78.74 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & 811.7 & 89.5 & 642 & 78.02 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 853 & 153.1 & 666.2 & 108.5 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 868.3 & 105.8 & 680.9 & 89.54 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & 963.6 & 108.5 & 788.5 & 69.77 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 862.5 & 113.5 & 684.7 & 91.57 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 849.8 & 108 & 667 & 83.93 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 826.4 & 126.3 & 637.8 & 99.76 \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 06 ml plant geometry (columns 4/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}r2 & fold\_\allowbreak{}sd\_\allowbreak{}r2 & fold\_\allowbreak{}mean\_\allowbreak{}mape\_\allowbreak{}percent & fold\_\allowbreak{}sd\_\allowbreak{}mape\_\allowbreak{}percent \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 4/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}r2 & fold\_\allowbreak{}sd\_\allowbreak{}r2 & fold\_\allowbreak{}mean\_\allowbreak{}mape\_\allowbreak{}percent & fold\_\allowbreak{}sd\_\allowbreak{}mape\_\allowbreak{}percent \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.8103 & 0.07478 & 16.81 & 3.986 \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & 0.8104 & 0.07501 & 16.61 & 3.741 \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.7565 & 0.088 & 18.59 & 4.94 \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.7794 & 0.08066 & 18.33 & 3.965 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & 0.7603 & 0.08667 & 20.71 & 6.375 \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.7969 & 0.08781 & 17 & 3.528 \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.7963 & 0.08724 & 19.86 & 8.084 \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.8126 & 0.0756 & 16.04 & 3.6 \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.0841 & 0.2312 & 16.29 & 3.672 \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & 0.08901 & 0.2269 & 16.31 & 3.879 \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.02023 & 0.2529 & 16.76 & 3.369 \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.006186 & 0.2505 & 17.24 & 3.581 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & -0.09596 & 0.3104 & 18.12 & 4.046 \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.01301 & 0.2398 & 16.9 & 3.613 \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.04461 & 0.265 & 16.8 & 3.791 \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.09661 & 0.2239 & 16.04 & 3.6 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -0.2921 & 0.6956 & 38.05 & 18.61 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & -0.2901 & 0.6946 & 38.04 & 18.72 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -0.2645 & 0.4705 & 39.15 & 20.91 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.4828 & 0.854 & 41.41 & 21.58 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & -0.7969 & 0.9236 & 46.19 & 20.85 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -0.509 & 0.8952 & 41.49 & 21.42 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -0.4046 & 0.7686 & 40.66 & 21.31 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -0.2631 & 0.5868 & 37.98 & 18.34 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.8114 & 0.07387 & 16.78 & 3.961 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & 0.8115 & 0.07412 & 16.59 & 3.718 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.762 & 0.1062 & 18.28 & 4.39 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.7808 & 0.07909 & 18.33 & 3.948 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & 0.7687 & 0.08475 & 20.71 & 6.299 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.8017 & 0.08001 & 16.94 & 3.374 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.7979 & 0.08504 & 19.77 & 7.838 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.8137 & 0.0745 & 16.03 & 3.58 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.08715 & 0.2326 & 16.27 & 3.649 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & 0.09216 & 0.2281 & 16.3 & 3.856 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.02327 & 0.2538 & 16.74 & 3.343 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.003052 & 0.2514 & 17.24 & 3.557 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & -0.08977 & 0.309 & 18.06 & 3.998 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.01856 & 0.2372 & 16.93 & 3.464 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.04503 & 0.2655 & 16.84 & 3.774 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.09958 & 0.2253 & 16.03 & 3.58 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -0.3147 & 0.6651 & 39.28 & 19.24 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & -0.3151 & 0.6685 & 39.34 & 19.38 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -0.2545 & 0.4527 & 38.95 & 20.15 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.4854 & 0.8642 & 41.6 & 21.53 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & -0.7949 & 0.9375 & 46.43 & 21.12 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -0.474 & 0.8388 & 41.2 & 20.81 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -0.3795 & 0.7343 & 40.42 & 20.93 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -0.2883 & 0.601 & 38.76 & 18.81 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.8097 & 0.08146 & 16.65 & 4.336 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & 0.8099 & 0.08142 & 16.46 & 4.033 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.735 & 0.119 & 21.44 & 10.27 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.7789 & 0.08617 & 18.54 & 4.661 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & 0.7641 & 0.1018 & 20.72 & 7.528 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.7961 & 0.08947 & 17.15 & 4.035 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.7923 & 0.1081 & 20.07 & 9.907 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.812 & 0.0809 & 15.95 & 3.809 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.07233 & 0.2532 & 16.2 & 3.964 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & 0.06334 & 0.2646 & 16.45 & 4.278 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.01032 & 0.2849 & 16.75 & 3.667 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.01211 & 0.2589 & 17.03 & 3.695 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & -0.09529 & 0.3249 & 17.79 & 4.252 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -0.002807 & 0.258 & 16.76 & 3.675 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.01699 & 0.2884 & 16.89 & 4.27 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.08575 & 0.2403 & 15.95 & 3.809 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -0.1689 & 0.5698 & 36.21 & 17.08 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & -0.1677 & 0.572 & 36.68 & 17.88 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -0.2329 & 0.5352 & 38.66 & 23.43 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.3838 & 0.825 & 39.67 & 20.95 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & -0.6658 & 0.8551 & 44.45 & 20.66 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -0.3585 & 0.8046 & 39.25 & 19.93 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -0.3026 & 0.7199 & 38.71 & 20.15 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -0.1693 & 0.4853 & 36.41 & 17.75 \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 06 ml plant geometry (columns 5/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}spearman\_\allowbreak{}rho & fold\_\allowbreak{}sd\_\allowbreak{}spearman\_\allowbreak{}rho & oof\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage & fold\_\allowbreak{}mean\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 5/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}mean\_\allowbreak{}spearman\_\allowbreak{}rho & fold\_\allowbreak{}sd\_\allowbreak{}spearman\_\allowbreak{}rho & oof\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage & fold\_\allowbreak{}mean\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.9139 & 0.03911 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & 0.9141 & 0.03923 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.9018 & 0.0428 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.9087 & 0.04047 & 0.9636 & 0.9638 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & 0.8908 & 0.05145 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.9042 & 0.04196 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.9139 & 0.04726 & -- & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.9122 & 0.04252 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.5251 & 0.1184 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & 0.5301 & 0.1164 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.4968 & 0.1198 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.461 & 0.141 & 0.7787 & 0.7789 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & 0.4315 & 0.1467 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.4575 & 0.121 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.508 & 0.08816 & -- & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.5293 & 0.1218 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 0.4985 & 0.1104 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & 0.4989 & 0.1092 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 0.4641 & 0.1147 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.428 & 0.08357 & 0.7871 & 0.7872 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & 0.373 & 0.09698 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.4346 & 0.1087 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 0.4631 & 0.1017 & -- & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 0.485 & 0.1063 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.9149 & 0.03923 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & 0.9145 & 0.03945 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.9048 & 0.04325 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.9086 & 0.04048 & 0.9637 & 0.9639 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & 0.8929 & 0.05113 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.9083 & 0.04194 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.915 & 0.04619 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.9124 & 0.04266 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.5284 & 0.1183 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & 0.534 & 0.1156 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.4981 & 0.121 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.4652 & 0.1394 & 0.7793 & 0.7796 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & 0.4389 & 0.1459 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.465 & 0.1215 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.4997 & 0.09748 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.5325 & 0.1215 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 0.4986 & 0.1095 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & 0.5004 & 0.1125 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 0.4662 & 0.1136 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.4281 & 0.08054 & 0.7793 & 0.7793 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & 0.3707 & 0.09535 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.4252 & 0.1041 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 0.4657 & 0.117 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 0.478 & 0.1082 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.9181 & 0.03833 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & 0.918 & 0.03827 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.9028 & 0.0444 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.9149 & 0.03601 & 0.9632 & 0.9635 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & 0.9028 & 0.04018 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.9104 & 0.03974 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.9207 & 0.03885 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & 0.9176 & 0.03991 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.5391 & 0.1146 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & 0.5394 & 0.1143 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.5138 & 0.1195 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.4828 & 0.1302 & 0.7914 & 0.7919 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & 0.4607 & 0.1427 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.4915 & 0.1048 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.5096 & 0.1115 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.5423 & 0.1187 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 0.5 & 0.09822 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & 0.5052 & 0.09369 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 0.4512 & 0.1177 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.44 & 0.1042 & 0.7883 & 0.7883 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & 0.3767 & 0.09552 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.4507 & 0.1179 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 0.4731 & 0.1028 & -- & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 0.4995 & 0.0982 & -- & -- \\
+\end{longtable}
+\begin{longtable}{*{5}{>{\raggedright\arraybackslash}p{0.1640\linewidth}}}
+\caption{table 06 ml plant geometry (columns 6/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}sd\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage \\
+\midrule
+\endfirsthead
+\caption[]{table 06 ml plant geometry (columns 6/6)} \\
+\toprule
+popula\allowbreak{}tion & task & target & model & fold\_\allowbreak{}sd\_\allowbreak{}gpr\_\allowbreak{}95\_\allowbreak{}coverage \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+primary & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Ridge & -- \\
+primary & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.05588 \\
+primary & A1 & Vc\_\allowbreak{}L & KNN & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+primary & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & -- \\
+primary & A1 & Vc\_\allowbreak{}L & Log-log power law & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Ridge & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.07148 \\
+primary & A2 & Dc\_\allowbreak{}cm & KNN & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & -- \\
+primary & A2 & Dc\_\allowbreak{}cm & Log-log power law & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Ridge & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.0621 \\
+primary & A3 & Ac\_\allowbreak{}cm2 & KNN & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -- \\
+primary & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.05588 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A1 & Vc\_\allowbreak{}L & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.07089 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A2 & Dc\_\allowbreak{}cm & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.06269 \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}all\_\allowbreak{}plants & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.05667 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A1 & Vc\_\allowbreak{}L & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.06901 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A2 & Dc\_\allowbreak{}cm & Log-log power law & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Ridge & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.06 \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & KNN & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & -- \\
+sensit\allowbreak{}ivity\_\allowbreak{}exclud\allowbreak{}ing\_\allowbreak{}PLOT\_\allowbreak{}01 & A3 & Ac\_\allowbreak{}cm2 & Log-log power law & -- \\
+\end{longtable}
+\end{landscape}

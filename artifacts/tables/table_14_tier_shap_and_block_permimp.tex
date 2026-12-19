@@ -1,0 +1,108 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 14 tier shap and block permimp (columns 1/2)} \\
+\toprule
+analysis & feature\_\allowbreak{}set & model & feature & base\_\allowbreak{}mse & perm\_\allowbreak{}mse\_\allowbreak{}increase\_\allowbreak{}mean & perm\_\allowbreak{}mse\_\allowbreak{}increase\_\allowbreak{}sd & T1\_\allowbreak{}0g\_\allowbreak{}mean\_\allowbreak{}shap \\
+\midrule
+\endfirsthead
+\caption[]{table 14 tier shap and block permimp (columns 1/2)} \\
+\toprule
+analysis & feature\_\allowbreak{}set & model & feature & base\_\allowbreak{}mse & perm\_\allowbreak{}mse\_\allowbreak{}increase\_\allowbreak{}mean & perm\_\allowbreak{}mse\_\allowbreak{}increase\_\allowbreak{}sd & T1\_\allowbreak{}0g\_\allowbreak{}mean\_\allowbreak{}shap \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}VW\_\allowbreak{}cm & 126.3 & 81.24 & 54.51 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}HW\_\allowbreak{}cm & 126.3 & 69.17 & 51.97 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & 126.3 & 86.92 & 47 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}CAR & 126.3 & 114.7 & 60.93 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}VW\_\allowbreak{}cm & 128.5 & 63.66 & 40.53 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}HW\_\allowbreak{}cm & 128.5 & 23.25 & 34.92 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & 128.5 & 60.6 & 46.15 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}CAR & 128.5 & 238.7 & 97.43 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Hs\_\allowbreak{}cm & 338.3 & 44.83 & 78.61 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Dc\_\allowbreak{}cm & 338.3 & -114.8 & 15.09 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Htot\_\allowbreak{}cm & 338.3 & -59.12 & 35.56 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CR & 338.3 & -132.8 & 4.671 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VW\_\allowbreak{}cm & 338.3 & -124.3 & 10.44 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}HW\_\allowbreak{}cm & 338.3 & -131.8 & 0.02675 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & 338.3 & -132 & 1.045 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Vc\_\allowbreak{}L & 338.3 & -131.2 & 1.183 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CAR & 338.3 & 330.3 & 182.2 & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VHR & 338.3 & -124.4 & 10.92 & -- \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}VW\_\allowbreak{}cm & -- & 6.491 & -- & -11.16 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}HW\_\allowbreak{}cm & -- & 6.155 & -- & -10.7 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -- & 6.304 & -- & -10.44 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}CAR & -- & 5.828 & -- & -9.926 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Hs\_\allowbreak{}cm & -- & 2.255 & -- & -0.9641 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Dc\_\allowbreak{}cm & -- & 1.573 & -- & -2.599 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Htot\_\allowbreak{}cm & -- & 2.497 & -- & -4.038 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CR & -- & 0.2772 & -- & 0.2878 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VW\_\allowbreak{}cm & -- & 2.903 & -- & -5.482 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}HW\_\allowbreak{}cm & -- & 2.386 & -- & -4.591 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -- & 2.632 & -- & -4.803 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Vc\_\allowbreak{}L & -- & 2.212 & -- & -3.736 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CAR & -- & 4.867 & -- & -7.003 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VHR & -- & 2.816 & -- & -2.865 \\
+\end{longtable}
+\begin{longtable}{*{8}{>{\raggedright\arraybackslash}p{0.1025\linewidth}}}
+\caption{table 14 tier shap and block permimp (columns 2/2)} \\
+\toprule
+analysis & feature\_\allowbreak{}set & model & feature & T2\_\allowbreak{}5g\_\allowbreak{}mean\_\allowbreak{}shap & T3\_\allowbreak{}10g\_\allowbreak{}mean\_\allowbreak{}shap & T4\_\allowbreak{}15g\_\allowbreak{}mean\_\allowbreak{}shap & tier\_\allowbreak{}monoto\allowbreak{}nic\_\allowbreak{}spearman \\
+\midrule
+\endfirsthead
+\caption[]{table 14 tier shap and block permimp (columns 2/2)} \\
+\toprule
+analysis & feature\_\allowbreak{}set & model & feature & T2\_\allowbreak{}5g\_\allowbreak{}mean\_\allowbreak{}shap & T3\_\allowbreak{}10g\_\allowbreak{}mean\_\allowbreak{}shap & T4\_\allowbreak{}15g\_\allowbreak{}mean\_\allowbreak{}shap & tier\_\allowbreak{}monoto\allowbreak{}nic\_\allowbreak{}spearman \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}VW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}HW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}CAR & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}VW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}HW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F2\_\allowbreak{}Canopy2D & Ridge & mean\_\allowbreak{}CAR & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Hs\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Dc\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Htot\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CR & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}HW\_\allowbreak{}cm & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Vc\_\allowbreak{}L & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CAR & -- & -- & -- & -- \\
+replic\allowbreak{}ate\_\allowbreak{}block\_\allowbreak{}heldout\_\allowbreak{}perm\_\allowbreak{}import\allowbreak{}ance & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VHR & -- & -- & -- & -- \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}VW\_\allowbreak{}cm & 0.04073 & 2.783 & 8.339 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}HW\_\allowbreak{}cm & 0.06717 & 2.024 & 8.594 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -0.5439 & 2.162 & 9.072 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F2\_\allowbreak{}Canopy2D & PLSReg\allowbreak{}ressio\allowbreak{}n & mean\_\allowbreak{}CAR & 0.8991 & 5.444 & 2.82 & 0.8 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Hs\_\allowbreak{}cm & -3.183 & 0.9413 & 0.6414 & 0.6 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Dc\_\allowbreak{}cm & 0.1774 & 0.1713 & 2.649 & 0.8 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Htot\_\allowbreak{}cm & -0.9558 & 0.62 & 4.165 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CR & 0.5626 & -0.005159 & -0.09799 & -0.8 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VW\_\allowbreak{}cm & -0.08485 & 1.052 & 3.59 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}HW\_\allowbreak{}cm & -0.0982 & 0.618 & 3.128 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & -0.464 & 0.6935 & 3.659 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}Vc\_\allowbreak{}L & -0.4282 & 0.3236 & 3.901 & 1 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}CAR & 2.937 & 3.916 & 1.923 & 0.4 \\
+tier\_\allowbreak{}decomp\allowbreak{}osed\_\allowbreak{}oof\_\allowbreak{}shap & F3\_\allowbreak{}Canopy3D & Elasti\allowbreak{}cNet & mean\_\allowbreak{}VHR & 1.409 & 0.9652 & 0.5132 & 0.2 \\
+\end{longtable}
+\end{landscape}

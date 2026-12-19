@@ -1,0 +1,77 @@
+{
+  "stage": "04b_ml_yield_multiscale_and_tiers",
+  "passed": true,
+  "seed": 42,
+  "checks": {
+    "col36_lopo_complete": {
+      "passed": true,
+      "best_col36_W": {
+        "analysis": "col36_lopo_12fold",
+        "target": "weight_per_plant_g",
+        "feature_set": "F2_Canopy2D",
+        "model": "SVR_RBF",
+        "target_space": "native",
+        "n_units": 36,
+        "oof_r2": 0.37086571979640326,
+        "oof_rmse": 34.00878237640722,
+        "oof_mae": 22.173572332034286,
+        "pearson_r": 0.6182213881425311,
+        "plot_agg_r2": 0.7140040884198326,
+        "plot_agg_rmse": 14.531933045364164,
+        "extra_metric": null
+      },
+      "best_col36_plot_agg_W": {
+        "analysis": "col36_lopo_12fold",
+        "target": "weight_per_plant_g",
+        "feature_set": "F2_Canopy2D",
+        "model": "Allometry_OLS",
+        "target_space": "log",
+        "n_units": 36,
+        "oof_r2": 0.1158740004923664,
+        "oof_rmse": 40.31591206721477,
+        "oof_mae": 26.961302737322782,
+        "pearson_r": 0.44222888384383224,
+        "plot_agg_r2": 0.7271018050629646,
+        "plot_agg_rmse": 14.195274901857871,
+        "extra_metric": null
+      }
+    },
+    "replicate_balanced_3fold_complete": {
+      "passed": true,
+      "total_exact_balanced_splits": 216,
+      "best_block_transfer_W": {
+        "analysis": "replicate_balanced_3fold_block_cv",
+        "target": "weight_per_plant_g",
+        "feature_set": "F2_Canopy2D",
+        "model": "PLSRegression",
+        "target_space": "native",
+        "n_units": 12,
+        "oof_r2": 0.8176438389258007,
+        "oof_rmse": 11.594658909212542,
+        "oof_mae": 0.014591229898089308,
+        "pearson_r": 0.7939366780442804,
+        "plot_agg_r2": 0.8170922005820308,
+        "plot_agg_rmse": 0.8394864728625344,
+        "extra_metric": 216.0
+      }
+    },
+    "taskC_preharvest_tier_clf_complete": {
+      "passed": true,
+      "best_classifier": {
+        "analysis": "taskC_preharvest_tier_classification",
+        "target": "putative_N_tier_4x3",
+        "feature_set": "F3_Canopy3D",
+        "model": "LDA",
+        "target_space": "ordinal_4class",
+        "n_units": 12,
+        "oof_r2": 0.75,
+        "oof_rmse": 1.6666666666666667,
+        "oof_mae": 0.9166666666666666,
+        "pearson_r": 0.7933084690655559,
+        "plot_agg_r2": 9.0,
+        "plot_agg_rmse": null,
+        "extra_metric": null
+      }
+    }
+  }
+}

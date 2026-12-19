@@ -1,0 +1,176 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{7}{>{\raggedright\arraybackslash}p{0.1171\linewidth}}}
+\caption{table 06b plant geometry tier transfer (columns 1/4)} \\
+\toprule
+task & target & model & lopo\_\allowbreak{}12fold\_\allowbreak{}r2 & lopo\_\allowbreak{}12fold\_\allowbreak{}rmse & loto\_\allowbreak{}4fold\_\allowbreak{}r2 & loto\_\allowbreak{}4fold\_\allowbreak{}rmse \\
+\midrule
+\endfirsthead
+\caption[]{table 06b plant geometry tier transfer (columns 1/4)} \\
+\toprule
+task & target & model & lopo\_\allowbreak{}12fold\_\allowbreak{}r2 & lopo\_\allowbreak{}12fold\_\allowbreak{}rmse & loto\_\allowbreak{}4fold\_\allowbreak{}r2 & loto\_\allowbreak{}4fold\_\allowbreak{}rmse \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.889 & 12 & 0.8848 & 12.23 \\
+A1 & Vc\_\allowbreak{}L & Ridge & 0.889 & 12 & 0.8845 & 12.25 \\
+A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.8436 & 14.25 & 0.8428 & 14.29 \\
+A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.8627 & 13.35 & 0.8494 & 13.98 \\
+A1 & Vc\_\allowbreak{}L & KNN & 0.8478 & 14.06 & 0.8416 & 14.34 \\
+A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.8796 & 12.5 & 0.8738 & 12.8 \\
+A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.8836 & 12.29 & 0.8563 & 13.66 \\
+A1 & Vc\_\allowbreak{}L & Log-log power law & 0.8919 & 11.84 & 0.8901 & 11.95 \\
+A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.3731 & 7.109 & 0.3631 & 7.166 \\
+A2 & Dc\_\allowbreak{}cm & Ridge & 0.3764 & 7.091 & 0.3579 & 7.195 \\
+A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.3284 & 7.358 & 0.3035 & 7.494 \\
+A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.3073 & 7.473 & 0.2894 & 7.569 \\
+A2 & Dc\_\allowbreak{}cm & KNN & 0.2525 & 7.763 & 0.2644 & 7.701 \\
+A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.3203 & 7.403 & 0.3133 & 7.441 \\
+A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.3453 & 7.265 & 0.3152 & 7.431 \\
+A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.3829 & 7.053 & 0.3816 & 7.061 \\
+A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 0.3693 & 818 & 0.3246 & 846.5 \\
+A3 & Ac\_\allowbreak{}cm2 & Ridge & 0.3697 & 817.7 & 0.3204 & 849.1 \\
+A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 0.314 & 853.1 & 0.2006 & 920.9 \\
+A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.2876 & 869.4 & 0.251 & 891.4 \\
+A3 & Ac\_\allowbreak{}cm2 & KNN & 0.1204 & 966.1 & 0.0539 & 1002 \\
+A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.2786 & 874.8 & 0.2549 & 889.1 \\
+A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 0.3163 & 851.7 & 0.2749 & 877.1 \\
+A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 0.353 & 828.5 & 0.3093 & 856 \\
+\end{longtable}
+\begin{longtable}{*{7}{>{\raggedright\arraybackslash}p{0.1171\linewidth}}}
+\caption{table 06b plant geometry tier transfer (columns 2/4)} \\
+\toprule
+task & target & model & loto\_\allowbreak{}4fold\_\allowbreak{}mae & loto\_\allowbreak{}4fold\_\allowbreak{}mape\_\allowbreak{}percent & loto\_\allowbreak{}minus\_\allowbreak{}lopo\_\allowbreak{}r2 & T1\_\allowbreak{}0g\_\allowbreak{}loto\_\allowbreak{}r2 \\
+\midrule
+\endfirsthead
+\caption[]{table 06b plant geometry tier transfer (columns 2/4)} \\
+\toprule
+task & target & model & loto\_\allowbreak{}4fold\_\allowbreak{}mae & loto\_\allowbreak{}4fold\_\allowbreak{}mape\_\allowbreak{}percent & loto\_\allowbreak{}minus\_\allowbreak{}lopo\_\allowbreak{}r2 & T1\_\allowbreak{}0g\_\allowbreak{}loto\_\allowbreak{}r2 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 8.264 & 16.92 & -0.00429 & 0.7933 \\
+A1 & Vc\_\allowbreak{}L & Ridge & 8.252 & 16.5 & -0.004507 & 0.7933 \\
+A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 9.279 & 22.61 & -0.0008738 & 0.6941 \\
+A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 9.451 & 24.62 & -0.01326 & 0.6847 \\
+A1 & Vc\_\allowbreak{}L & KNN & 9.834 & 25.54 & -0.006189 & 0.674 \\
+A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 8.831 & 20.04 & -0.005762 & 0.7842 \\
+A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 9.478 & 25.4 & -0.02732 & 0.6615 \\
+A1 & Vc\_\allowbreak{}L & Log-log power law & 8.001 & 16.12 & -0.001852 & 0.7951 \\
+A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 5.508 & 16.37 & -0.01009 & 0.1573 \\
+A2 & Dc\_\allowbreak{}cm & Ridge & 5.54 & 16.63 & -0.0185 & 0.1197 \\
+A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 5.827 & 17.83 & -0.02491 & -0.1028 \\
+A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 5.93 & 17.7 & -0.01795 & 0.1151 \\
+A2 & Dc\_\allowbreak{}cm & KNN & 6.039 & 18.34 & 0.01186 & 0.01458 \\
+A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 5.869 & 17.63 & -0.006981 & 0.124 \\
+A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 5.847 & 17.75 & -0.03018 & 0.03702 \\
+A2 & Dc\_\allowbreak{}cm & Log-log power law & 5.404 & 16.12 & -0.001374 & 0.1672 \\
+A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 662.1 & 39.77 & -0.0447 & -1.547 \\
+A3 & Ac\_\allowbreak{}cm2 & Ridge & 665.9 & 40.86 & -0.04933 & -1.61 \\
+A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 716.2 & 45.51 & -0.1134 & -1.967 \\
+A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 685.9 & 42.93 & -0.03656 & -1.969 \\
+A3 & Ac\_\allowbreak{}cm2 & KNN & 802.2 & 49.66 & -0.06645 & -2.584 \\
+A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 698.6 & 43.23 & -0.02375 & -1.885 \\
+A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 684.1 & 42.92 & -0.04137 & -1.87 \\
+A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 666.2 & 41.48 & -0.04365 & -1.623 \\
+\end{longtable}
+\begin{longtable}{*{7}{>{\raggedright\arraybackslash}p{0.1171\linewidth}}}
+\caption{table 06b plant geometry tier transfer (columns 3/4)} \\
+\toprule
+task & target & model & T2\_\allowbreak{}5g\_\allowbreak{}loto\_\allowbreak{}r2 & T3\_\allowbreak{}10g\_\allowbreak{}loto\_\allowbreak{}r2 & T4\_\allowbreak{}15g\_\allowbreak{}loto\_\allowbreak{}r2 & T1\_\allowbreak{}0g\_\allowbreak{}loto\_\allowbreak{}rmse \\
+\midrule
+\endfirsthead
+\caption[]{table 06b plant geometry tier transfer (columns 3/4)} \\
+\toprule
+task & target & model & T2\_\allowbreak{}5g\_\allowbreak{}loto\_\allowbreak{}r2 & T3\_\allowbreak{}10g\_\allowbreak{}loto\_\allowbreak{}r2 & T4\_\allowbreak{}15g\_\allowbreak{}loto\_\allowbreak{}r2 & T1\_\allowbreak{}0g\_\allowbreak{}loto\_\allowbreak{}rmse \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 0.8627 & 0.7964 & 0.8304 & 6.366 \\
+A1 & Vc\_\allowbreak{}L & Ridge & 0.8632 & 0.7967 & 0.8291 & 6.366 \\
+A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 0.7515 & 0.7777 & 0.768 & 7.744 \\
+A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.7712 & 0.7874 & 0.7758 & 7.861 \\
+A1 & Vc\_\allowbreak{}L & KNN & 0.7893 & 0.8105 & 0.7258 & 7.994 \\
+A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.8502 & 0.7885 & 0.8053 & 6.504 \\
+A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 0.8387 & 0.7791 & 0.7728 & 8.146 \\
+A1 & Vc\_\allowbreak{}L & Log-log power law & 0.866 & 0.7929 & 0.8492 & 6.337 \\
+A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 0.1217 & 0.2239 & 0.1326 & 6.827 \\
+A2 & Dc\_\allowbreak{}cm & Ridge & 0.1268 & 0.2239 & 0.1352 & 6.977 \\
+A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 0.01016 & 0.2383 & 0.1375 & 7.81 \\
+A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & -0.0903 & 0.1975 & 0.007212 & 6.996 \\
+A2 & Dc\_\allowbreak{}cm & KNN & -0.139 & 0.201 & 0.006014 & 7.382 \\
+A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & -0.0001382 & 0.1917 & 0.05004 & 6.961 \\
+A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 0.03828 & 0.2274 & 0.06292 & 7.298 \\
+A2 & Dc\_\allowbreak{}cm & Log-log power law & 0.1259 & 0.2401 & 0.1955 & 6.787 \\
+A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 0.2031 & 0.1591 & 0.05022 & 819.6 \\
+A3 & Ac\_\allowbreak{}cm2 & Ridge & 0.205 & 0.1627 & 0.04514 & 829.7 \\
+A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 0.1887 & 0.1302 & -0.3334 & 884.7 \\
+A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 0.09816 & 0.0858 & -0.01696 & 884.9 \\
+A3 & Ac\_\allowbreak{}cm2 & KNN & -0.06466 & -0.1658 & -0.372 & 972.3 \\
+A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 0.09487 & 0.03278 & 0.02359 & 872.3 \\
+A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 0.2052 & 0.07653 & -0.008195 & 870.1 \\
+A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 0.1804 & 0.02025 & 0.137 & 831.7 \\
+\end{longtable}
+\begin{longtable}{*{4}{>{\raggedright\arraybackslash}p{0.2050\linewidth}}}
+\caption{table 06b plant geometry tier transfer (columns 4/4)} \\
+\toprule
+task & target & model & T4\_\allowbreak{}15g\_\allowbreak{}loto\_\allowbreak{}rmse \\
+\midrule
+\endfirsthead
+\caption[]{table 06b plant geometry tier transfer (columns 4/4)} \\
+\toprule
+task & target & model & T4\_\allowbreak{}15g\_\allowbreak{}loto\_\allowbreak{}rmse \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+A1 & Vc\_\allowbreak{}L & Linear/\allowbreak{}OLS & 15.86 \\
+A1 & Vc\_\allowbreak{}L & Ridge & 15.93 \\
+A1 & Vc\_\allowbreak{}L & SVR (\allowbreak{}RBF) & 18.56 \\
+A1 & Vc\_\allowbreak{}L & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 18.24 \\
+A1 & Vc\_\allowbreak{}L & KNN & 20.17 \\
+A1 & Vc\_\allowbreak{}L & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 17 \\
+A1 & Vc\_\allowbreak{}L & XGBReg\allowbreak{}ressor & 18.36 \\
+A1 & Vc\_\allowbreak{}L & Log-log power law & 14.96 \\
+A2 & Dc\_\allowbreak{}cm & Linear/\allowbreak{}OLS & 7.436 \\
+A2 & Dc\_\allowbreak{}cm & Ridge & 7.425 \\
+A2 & Dc\_\allowbreak{}cm & SVR (\allowbreak{}RBF) & 7.414 \\
+A2 & Dc\_\allowbreak{}cm & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 7.955 \\
+A2 & Dc\_\allowbreak{}cm & KNN & 7.96 \\
+A2 & Dc\_\allowbreak{}cm & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 7.781 \\
+A2 & Dc\_\allowbreak{}cm & XGBReg\allowbreak{}ressor & 7.728 \\
+A2 & Dc\_\allowbreak{}cm & Log-log power law & 7.161 \\
+A3 & Ac\_\allowbreak{}cm2 & Linear/\allowbreak{}OLS & 966.3 \\
+A3 & Ac\_\allowbreak{}cm2 & Ridge & 968.9 \\
+A3 & Ac\_\allowbreak{}cm2 & SVR (\allowbreak{}RBF) & 1145 \\
+A3 & Ac\_\allowbreak{}cm2 & Gaussi\allowbreak{}anProc\allowbreak{}essReg\allowbreak{}ressor & 999.9 \\
+A3 & Ac\_\allowbreak{}cm2 & KNN & 1161 \\
+A3 & Ac\_\allowbreak{}cm2 & Random\allowbreak{}Forest\allowbreak{}Regres\allowbreak{}sor & 979.7 \\
+A3 & Ac\_\allowbreak{}cm2 & XGBReg\allowbreak{}ressor & 995.6 \\
+A3 & Ac\_\allowbreak{}cm2 & Log-log power law & 921.1 \\
+\end{longtable}
+\end{landscape}

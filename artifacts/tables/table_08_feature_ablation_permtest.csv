@@ -1,0 +1,13 @@
+target,feature_set,winning_model,target_space,LOO_R2,permutations,permutations_completed,status,permutation_exceedances,p_perm,p_perm_plus_one,p_value_scope
+weight_per_plant_g,F2_Canopy2D,PLSRegression,native,0.7954430894877035,1000,1000,complete,0.0,0.0,0.000999000999000999,fixed observed-data winner; exploratory post-selection
+weight_per_plant_g,F4_CanopyDist,RandomForest,log,0.7296200389755921,1000,1000,complete,1.0,0.001,0.001998001998001998,fixed observed-data winner; exploratory post-selection
+weight_per_plant_g,F3_Canopy3D,ElasticNet,native,0.7217216699318347,1000,1000,complete,0.0,0.0,0.000999000999000999,fixed observed-data winner; exploratory post-selection
+weight_per_plant_g,F1_Height,SVR_RBF,native,0.6832221319600336,1000,1000,complete,3.0,0.003,0.003996003996003996,fixed observed-data winner; exploratory post-selection
+fruits_per_plant,F2_Canopy2D,Ridge,log,0.512154589917813,1000,1000,complete,4.0,0.004,0.004995004995004995,fixed observed-data winner; exploratory post-selection
+fruits_per_plant,F4_CanopyDist,RandomForest,native,0.47797051497930865,1000,1000,complete,2.0,0.002,0.002997002997002997,fixed observed-data winner; exploratory post-selection
+fruits_per_plant,F1_Height,RandomForest,native,0.46246198756579515,1000,1000,complete,2.0,0.002,0.002997002997002997,fixed observed-data winner; exploratory post-selection
+fruits_per_plant,F3_Canopy3D,PLSRegression,native,0.4302071829721221,1000,1000,complete,5.0,0.005,0.005994005994005994,fixed observed-data winner; exploratory post-selection
+mean_fruit_weight_g,F1_Height,Ridge,native,0.27351997641581616,1000,1000,complete,21.0,0.021,0.02197802197802198,fixed observed-data winner; exploratory post-selection
+mean_fruit_weight_g,F2_Canopy2D,RandomForest,log,0.140272575644958,1000,360,pending,,,,fixed observed-data winner; exploratory post-selection
+mean_fruit_weight_g,F3_Canopy3D,RandomForest,log,0.11349472728204546,1000,0,pending,,,,fixed observed-data winner; exploratory post-selection
+mean_fruit_weight_g,F4_CanopyDist,Allometry_OLS,log,0.059255575592153775,1000,0,pending,,,,fixed observed-data winner; exploratory post-selection

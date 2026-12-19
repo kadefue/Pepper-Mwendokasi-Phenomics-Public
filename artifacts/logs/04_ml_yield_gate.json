@@ -1,0 +1,18 @@
+{
+  "stage": "04_ml_yield",
+  "passed": false,
+  "seed": 42,
+  "checks": {
+    "complete_plot_disjoint_oof": {
+      "passed": true,
+      "oof_rows": 6825,
+      "expected_oof_rows": 6825
+    }
+  },
+  "progress": {
+    "completed_tests": 9,
+    "total_tests": 12,
+    "completed_permutations": 9360,
+    "total_permutations": 12000
+  }
+}

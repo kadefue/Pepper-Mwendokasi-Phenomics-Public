@@ -1,0 +1,54 @@
+{
+  "stage": "05_ml_explainability",
+  "passed": true,
+  "seed": 42,
+  "checks": {
+    "all_model_population_shapes_and_oof_ids": {
+      "passed": true,
+      "combinations": 369
+    },
+    "shap_additivity": {
+      "passed": true,
+      "max_absolute_error": 1.5927478216326563e-05,
+      "tolerance": 0.0001
+    },
+    "refitted_oof_predictions": {
+      "passed": true,
+      "max_absolute_error": 0.0,
+      "relative_tolerance": 1e-06,
+      "absolute_tolerance": 1e-06
+    },
+    "task_a_held_out_permutation": {
+      "passed": true,
+      "repeats": 50
+    },
+    "task_b_permutation": {
+      "passed": true,
+      "status": "undefined_singleton_test_fold"
+    },
+    "sensitivity_populations": {
+      "passed": true,
+      "populations": [
+        "primary",
+        "sensitivity_all_plants",
+        "sensitivity_excluding_PLOT_01"
+      ]
+    },
+    "plot_diagnostics": {
+      "passed": true,
+      "rows": 72
+    }
+  },
+  "stage_04_overall_passed_at_start": false,
+  "progress": {
+    "completed_combinations": 369,
+    "total_combinations": 369
+  },
+  "notes": [
+    "Stage 04 permutation significance may still be pending; its overall gate is independent.",
+    "Model selection, explanation, and sensitivity rank comparisons are exploratory.",
+    "Independent feature perturbations can break physical or algebraic feature relationships.",
+    "Influence statistics are in-sample, not OOF; residuals are observed minus OOF predicted.",
+    "XGBoost TreeSHAP includes KernelSHAP of the float32-versus-float64 prediction difference."
+  ]
+}

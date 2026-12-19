@@ -1,0 +1,343 @@
+{
+  "stage": "07_reproducibility_and_pack",
+  "status": "FAILED",
+  "passed": false,
+  "checks": {
+    "literal_stage_statuses": {
+      "passed": false,
+      "stages": {
+        "00": {
+          "status": null,
+          "passed": true
+        },
+        "01": {
+          "status": null,
+          "passed": true
+        },
+        "02": {
+          "status": null,
+          "passed": true
+        },
+        "03": {
+          "status": null,
+          "passed": true
+        },
+        "04": {
+          "status": null,
+          "passed": false
+        },
+        "04b": {
+          "status": null,
+          "passed": true
+        },
+        "05": {
+          "status": null,
+          "passed": true
+        },
+        "05b": {
+          "status": null,
+          "passed": true
+        },
+        "06": {
+          "status": null,
+          "passed": false
+        },
+        "08_treat": {
+          "status": null,
+          "passed": true
+        }
+      }
+    },
+    "native_stage_gates": {
+      "passed": false,
+      "stages": {
+        "00": {
+          "status": null,
+          "passed": true
+        },
+        "01": {
+          "status": null,
+          "passed": true
+        },
+        "02": {
+          "status": null,
+          "passed": true
+        },
+        "03": {
+          "status": null,
+          "passed": true
+        },
+        "04": {
+          "status": null,
+          "passed": false
+        },
+        "04b": {
+          "status": null,
+          "passed": true
+        },
+        "05": {
+          "status": null,
+          "passed": true
+        },
+        "05b": {
+          "status": null,
+          "passed": true
+        },
+        "06": {
+          "status": null,
+          "passed": false
+        },
+        "08_treat": {
+          "status": null,
+          "passed": true
+        }
+      }
+    },
+    "table_pairs": {
+      "passed": true,
+      "csv_count": 18,
+      "tex_count": 18,
+      "missing_tex": [],
+      "missing_csv": [],
+      "csv_metadata": {
+        "table_01_qc_audit.csv": {
+          "rows": 242,
+          "columns": 17,
+          "sha256": "a6a4834a36f0dfc254f4da27118d3c6bf02e8e699422469b34592970bafe3c8c"
+        },
+        "table_01_qc_heaping_audit.csv": {
+          "rows": 242,
+          "columns": 17,
+          "sha256": "a6a4834a36f0dfc254f4da27118d3c6bf02e8e699422469b34592970bafe3c8c"
+        },
+        "table_02_architecture_summary.csv": {
+          "rows": 30,
+          "columns": 11,
+          "sha256": "5f2a0232c7003b931cfe8f2d97f2abbab8418db1386b0bf3ab0b050695073fda"
+        },
+        "table_03_reml_variance.csv": {
+          "rows": 33,
+          "columns": 20,
+          "sha256": "d1a47a1a5d5d4d77943f150e228f03063bb688ca06411b278457501e9f633f02"
+        },
+        "table_03b_four_level_tier_variance.csv": {
+          "rows": 14,
+          "columns": 8,
+          "sha256": "1434a2a12ecf537e66ecda9d9694e36f9b044540080ab6c573fc2ecc8e9b94d0"
+        },
+        "table_04_harvest_decomposition.csv": {
+          "rows": 27,
+          "columns": 33,
+          "sha256": "84e38774c17fbad78a2dea639ec55cdebeb6563b26c6d22ed02105ea6b0971fe"
+        },
+        "table_05_orientation_diagnostic.csv": {
+          "rows": 6,
+          "columns": 8,
+          "sha256": "4d47f08dedd84000d2a35fdb732854e3380b338540311b8919800cf1661c25a5"
+        },
+        "table_06_ml_plant_geometry.csv": {
+          "rows": 72,
+          "columns": 25,
+          "sha256": "cc18765ec2f70f2ef2f190c2a765338a0bf124860d55cc012014af2c21d0e1a9"
+        },
+        "table_06_ml_plant_geometry_folds.csv": {
+          "rows": 840,
+          "columns": 14,
+          "sha256": "df9c181eb64df0ddd0e1077815850621d6fb0cac64fb7ec321ecb62ea328b550"
+        },
+        "table_06b_plant_geometry_tier_transfer.csv": {
+          "rows": 24,
+          "columns": 16,
+          "sha256": "e16f17034567372ad63893ec657b63c710193fef71fc311c8f8cd5fc64c0b325"
+        },
+        "table_07_ml_yield_benchmark.csv": {
+          "rows": 585,
+          "columns": 20,
+          "sha256": "f8d681ae6ab2e7799bfb7879dcd0cd48056bbedf1ea883dded257ef4cc651544"
+        },
+        "table_08_feature_ablation_permtest.csv": {
+          "rows": 12,
+          "columns": 12,
+          "sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f"
+        },
+        "table_09_sensitivity_eiv.csv": {
+          "rows": 417,
+          "columns": 29,
+          "sha256": "92fb1bc56aaebd92224a31a7047a194265f096bac369c936a1e70037a854f474"
+        },
+        "table_10_explainability_and_residuals.csv": {
+          "rows": 2766,
+          "columns": 37,
+          "sha256": "c26e4f526e7685dfbc357ddb94ad95bf2e9b6db662c8e7eedbf2e9d35d08ed7a"
+        },
+        "table_11_col_no_linkage_audit.csv": {
+          "rows": 12,
+          "columns": 16,
+          "sha256": "671f0e654b95e7a24c005dc1e632312fd979735ef182f4ec981ea68bf4072f5c"
+        },
+        "table_12_treatment_detection_4x3.csv": {
+          "rows": 16,
+          "columns": 17,
+          "sha256": "f1631a92d56980a9499f605a11efd9081f2a0ee6f7d4b969d852e9bc99b724a5"
+        },
+        "table_13_multiscale_col36_and_tier_ml.csv": {
+          "rows": 71,
+          "columns": 13,
+          "sha256": "2f29fc74379b3a94a9e770ec352e83cbc5e3dee10a1a26519e340c33e99050d4"
+        },
+        "table_14_tier_shap_and_block_permimp.csv": {
+          "rows": 32,
+          "columns": 12,
+          "sha256": "772a29ea3fd773de985aa40245c1f89631f074a45aca6206854b5e8d615c475c"
+        }
+      },
+      "new_tex_tables": []
+    },
+    "figure_pairs_600dpi": {
+      "passed": true,
+      "figures": [
+        {
+          "name": "fig_01_morogoro_study_area_map",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            9069,
+            3309
+          ],
+          "png_bytes": 1532660,
+          "pdf_bytes": 1334802
+        },
+        {
+          "name": "fig_02_architecture_reml_and_isotropy",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            7158,
+            3129
+          ],
+          "png_bytes": 901071,
+          "pdf_bytes": 108335
+        },
+        {
+          "name": "fig_03_census_harvest_and_tradeoff",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            7990,
+            3190
+          ],
+          "png_bytes": 885040,
+          "pdf_bytes": 126503
+        },
+        {
+          "name": "fig_04_ml_plant_geometry_n357",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            7257,
+            3310
+          ],
+          "png_bytes": 745210,
+          "pdf_bytes": 125778
+        },
+        {
+          "name": "fig_05_ml_yield_benchmark_heatmap_and_ablation",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            8769,
+            3552
+          ],
+          "png_bytes": 987003,
+          "pdf_bytes": 165943
+        },
+        {
+          "name": "fig_06_ml_parity_uncertainty_and_permutation",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            10269,
+            3369
+          ],
+          "png_bytes": 1067520,
+          "pdf_bytes": 139790
+        },
+        {
+          "name": "fig_07_oof_explainability_shap",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            7869,
+            3309
+          ],
+          "png_bytes": 549327,
+          "pdf_bytes": 146039
+        },
+        {
+          "name": "fig_08_col_linkage_and_treatment_detection",
+          "passed": true,
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "pixels": [
+            8218,
+            6189
+          ],
+          "png_bytes": 1655479,
+          "pdf_bytes": 231045
+        }
+      ]
+    },
+    "no_active_yield_job": {
+      "passed": false,
+      "pids": [
+        1370696
+      ]
+    },
+    "figures_match_current_ablation": {
+      "passed": true,
+      "figure_snapshot_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f",
+      "current_table_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f"
+    },
+    "end_to_end_identical_metrics": {
+      "passed": false,
+      "reason": "A complete from-scratch rerun has not been compared."
+    },
+    "manuscript_abstract_word_limit": {
+      "passed": true,
+      "words": 109
+    },
+    "checksum_manifest": {
+      "passed": true,
+      "categories": [
+        "raw_excel",
+        "geojson",
+        "clean_datasets",
+        "tables",
+        "figures"
+      ]
+    }
+  }
+}

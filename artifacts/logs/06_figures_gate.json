@@ -1,0 +1,203 @@
+{
+  "stage": "06_hd_publication_figures",
+  "passed": false,
+  "seed": 42,
+  "checks": {
+    "figure_pairs_and_png_600dpi": {
+      "passed": true,
+      "figures": [
+        {
+          "name": "fig_01_morogoro_study_area_map",
+          "png_bytes": 1532660,
+          "pdf_bytes": 1334802,
+          "png_dimensions_pixels": [
+            9069,
+            3309
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_02_architecture_reml_and_isotropy",
+          "png_bytes": 901071,
+          "pdf_bytes": 108335,
+          "png_dimensions_pixels": [
+            7158,
+            3129
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_03_census_harvest_and_tradeoff",
+          "png_bytes": 885040,
+          "pdf_bytes": 126503,
+          "png_dimensions_pixels": [
+            7990,
+            3190
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_04_ml_plant_geometry_n357",
+          "png_bytes": 745210,
+          "pdf_bytes": 125778,
+          "png_dimensions_pixels": [
+            7257,
+            3310
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_05_ml_yield_benchmark_heatmap_and_ablation",
+          "png_bytes": 987003,
+          "pdf_bytes": 165943,
+          "png_dimensions_pixels": [
+            8769,
+            3552
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_06_ml_parity_uncertainty_and_permutation",
+          "png_bytes": 1067520,
+          "pdf_bytes": 139790,
+          "png_dimensions_pixels": [
+            10269,
+            3369
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_07_oof_explainability_shap",
+          "png_bytes": 549327,
+          "pdf_bytes": 146039,
+          "png_dimensions_pixels": [
+            7869,
+            3309
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        },
+        {
+          "name": "fig_08_col_linkage_and_treatment_detection",
+          "png_bytes": 1655479,
+          "pdf_bytes": 231045,
+          "png_dimensions_pixels": [
+            8218,
+            6189
+          ],
+          "png_dpi": [
+            599.9988,
+            599.9988
+          ],
+          "both_over_100_kb": true,
+          "pdf_single_page_and_no_type3_fonts": true,
+          "pdf_no_raster_images": true
+        }
+      ]
+    },
+    "file_size_over_100_kb": {
+      "passed": true
+    },
+    "annotation_and_tick_overlap_checks": {
+      "passed": true,
+      "figures_checked": 8
+    },
+    "latex_tables_02_to_14": {
+      "passed": true,
+      "paths": [
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_02_architecture_summary.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_03_reml_variance.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_03b_four_level_tier_variance.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_04_harvest_decomposition.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_05_orientation_diagnostic.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_06_ml_plant_geometry.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_06b_plant_geometry_tier_transfer.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_07_ml_yield_benchmark.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_08_feature_ablation_permtest.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_09_sensitivity_eiv.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_10_explainability_and_residuals.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_11_col_no_linkage_audit.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_12_treatment_detection_4x3.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_13_multiscale_col36_and_tier_ml.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_14_tier_shap_and_block_permimp.tex"
+      ]
+    },
+    "spatial_data": {
+      "passed": true,
+      "region_layer": "/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps/gadm41_TZA_1.json",
+      "region_name_column": "NAME_1",
+      "district_layers_used": 0,
+      "site_covered": true
+    },
+    "completed_primary_permutation": {
+      "passed": true,
+      "permutation_model": "PLSRegression",
+      "permutation_feature_set": "F2_Canopy2D",
+      "observed_r2": 0.7954430894877035,
+      "exceedances": 0,
+      "p_perm": 0.0,
+      "p_perm_plus_one": 0.000999000999000999,
+      "slope_identity_error": 6.661338147750939e-16
+    },
+    "verified_explainability": {
+      "passed": true,
+      "shap_model": "ElasticNet",
+      "shap_target_space": "native",
+      "task_b_permutation": "defined_via_4plot_replicate_balanced_blocks"
+    }
+  },
+  "data_limitations": [
+    "No district or ward boundary was verified in the geographic inventory.",
+    "Task B held-out permutation importance is undefined for singleton test folds.",
+    "6 of 12 Stage 04 permutation tests were incomplete when figures were generated.",
+    "Model-family and target winners are selected on the same OOF results; permutation p-values are exploratory."
+  ],
+  "stage_04_overall_passed_at_start": false,
+  "table_08_snapshot_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f",
+  "publication_completeness": {
+    "passed": false,
+    "reason": "Incomplete Stage 04 significance tests and undefined Task B permutation importance are disclosed."
+  },
+  "error": "ValueError: Figure QC or requested scientific completeness is not satisfied; see gate"
+}

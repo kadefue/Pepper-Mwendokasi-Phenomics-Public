@@ -1,0 +1,212 @@
+{
+  "stage": "00",
+  "passed": true,
+  "checks": {
+    "python_version": {
+      "passed": true,
+      "detail": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]"
+    },
+    "required_packages": {
+      "passed": true,
+      "detail": "Unavailable or broken: []"
+    },
+    "workbook_files": {
+      "passed": true,
+      "detail": "Missing: []"
+    },
+    "workbooks_readable": {
+      "passed": true,
+      "detail": "Errors: []"
+    },
+    "matching_plot_sheets": {
+      "passed": true,
+      "detail": "{\"dimensions\": {\"missing\": [], \"unexpected\": [], \"count\": 12}, \"harvest\": {\"missing\": [], \"unexpected\": [], \"count\": 12}}"
+    },
+    "data_block_headers": {
+      "passed": true,
+      "detail": "Unexpected headers: []"
+    },
+    "numeric_data_blocks": {
+      "passed": true,
+      "detail": "Non-numeric cells (0): []"
+    },
+    "col_no_linkage_verified": {
+      "passed": true,
+      "detail": "36/146 sampled Col NOs matched 1-to-1 across 12 plots (3 randomly sampled columns per plot vs all harvested columns)"
+    },
+    "tanzania_geojson_covers_site": {
+      "passed": true,
+      "detail": "Qualifying layers: ['/home/epal/Pepper Mwendokasi Phenomics/data/tanzania_maps/gadm41_TZA_1.json']; inventory errors: []"
+    }
+  },
+  "col_no_linkage": {
+    "PLOT_01": {
+      "dimension_sampled_col_nos": [
+        6,
+        10,
+        13
+      ],
+      "harvest_total_cols": 13,
+      "harvest_col_range": [
+        1,
+        13
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_02": {
+      "dimension_sampled_col_nos": [
+        3,
+        7,
+        10
+      ],
+      "harvest_total_cols": 13,
+      "harvest_col_range": [
+        1,
+        13
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_03": {
+      "dimension_sampled_col_nos": [
+        2,
+        5,
+        8
+      ],
+      "harvest_total_cols": 11,
+      "harvest_col_range": [
+        1,
+        11
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_04": {
+      "dimension_sampled_col_nos": [
+        3,
+        4,
+        7
+      ],
+      "harvest_total_cols": 11,
+      "harvest_col_range": [
+        1,
+        11
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_05": {
+      "dimension_sampled_col_nos": [
+        2,
+        3,
+        8
+      ],
+      "harvest_total_cols": 13,
+      "harvest_col_range": [
+        1,
+        13
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_06": {
+      "dimension_sampled_col_nos": [
+        1,
+        5,
+        12
+      ],
+      "harvest_total_cols": 12,
+      "harvest_col_range": [
+        1,
+        12
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_07": {
+      "dimension_sampled_col_nos": [
+        1,
+        5,
+        9
+      ],
+      "harvest_total_cols": 11,
+      "harvest_col_range": [
+        1,
+        11
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_08": {
+      "dimension_sampled_col_nos": [
+        4,
+        7,
+        12
+      ],
+      "harvest_total_cols": 12,
+      "harvest_col_range": [
+        1,
+        12
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_09": {
+      "dimension_sampled_col_nos": [
+        3,
+        10,
+        13
+      ],
+      "harvest_total_cols": 13,
+      "harvest_col_range": [
+        1,
+        13
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_10": {
+      "dimension_sampled_col_nos": [
+        3,
+        7,
+        10
+      ],
+      "harvest_total_cols": 13,
+      "harvest_col_range": [
+        1,
+        13
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_11": {
+      "dimension_sampled_col_nos": [
+        4,
+        7,
+        9
+      ],
+      "harvest_total_cols": 12,
+      "harvest_col_range": [
+        1,
+        12
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    },
+    "PLOT_12": {
+      "dimension_sampled_col_nos": [
+        2,
+        4,
+        12
+      ],
+      "harvest_total_cols": 12,
+      "harvest_col_range": [
+        1,
+        12
+      ],
+      "missing_in_harvest": [],
+      "matched": true
+    }
+  }
+}

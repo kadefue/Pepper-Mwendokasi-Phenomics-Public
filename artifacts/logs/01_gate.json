@@ -1,0 +1,156 @@
+{
+  "stage": "01",
+  "passed": true,
+  "checks": {
+    "stage_00": {
+      "passed": true,
+      "actual": "passed"
+    },
+    "plant_count_all": {
+      "passed": true,
+      "actual": 358,
+      "expected": 358
+    },
+    "plant_count_primary": {
+      "passed": true,
+      "actual": 357,
+      "expected": 357
+    },
+    "Hs_outlier_count": {
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    "harvest_row_count": {
+      "passed": true,
+      "actual": 146,
+      "expected": 146
+    },
+    "harvest_plant_total": {
+      "passed": true,
+      "actual": 6339,
+      "expected": 6339
+    },
+    "harvest_fruit_total": {
+      "passed": true,
+      "actual": 47040,
+      "expected": 47040
+    },
+    "harvest_weight_g_total": {
+      "passed": true,
+      "actual": 374628.0,
+      "expected": 374628
+    },
+    "expected_outlier": {
+      "passed": true,
+      "actual": [
+        {
+          "plant_uid": "PLOT_06_R01_P06",
+          "Hs_cm": 55
+        }
+      ],
+      "expected": [
+        {
+          "plant_uid": "PLOT_06_R01_P06",
+          "Hs_cm": 55
+        }
+      ]
+    },
+    "plant_core_finite": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "harvest_core_finite": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "height_geometry": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "crown_ratio": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "plant_uid_unique": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "harvest_row_unique": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "plot_primary_plots": {
+      "passed": true,
+      "actual": 12,
+      "expected": 12
+    },
+    "plot_sensitivity_plots": {
+      "passed": true,
+      "actual": 12,
+      "expected": 12
+    },
+    "plants_all_complete_finite": {
+      "passed": true,
+      "actual": {
+        "missing": 0,
+        "nonfinite": 0
+      },
+      "expected": {
+        "missing": 0,
+        "nonfinite": 0
+      }
+    },
+    "plants_primary_complete_finite": {
+      "passed": true,
+      "actual": {
+        "missing": 0,
+        "nonfinite": 0
+      },
+      "expected": {
+        "missing": 0,
+        "nonfinite": 0
+      }
+    },
+    "harvest_rows_complete_finite": {
+      "passed": true,
+      "actual": {
+        "missing": 0,
+        "nonfinite": 0
+      },
+      "expected": {
+        "missing": 0,
+        "nonfinite": 0
+      }
+    },
+    "plot_primary_complete_finite": {
+      "passed": true,
+      "actual": {
+        "missing": 0,
+        "nonfinite": 0
+      },
+      "expected": {
+        "missing": 0,
+        "nonfinite": 0
+      }
+    },
+    "plot_sensitivity_complete_finite": {
+      "passed": true,
+      "actual": {
+        "missing": 0,
+        "nonfinite": 0
+      },
+      "expected": {
+        "missing": 0,
+        "nonfinite": 0
+      }
+    }
+  },
+  "seed": 42
+}

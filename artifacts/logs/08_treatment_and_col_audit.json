@@ -1,0 +1,283 @@
+{
+  "stage": "08_col_linkage_and_treatment_detection",
+  "passed": true,
+  "seed": 42,
+  "col_no_linkage": {
+    "exact_1to1_matched": 36,
+    "total_harvested_cols": 146,
+    "representativeness": {
+      "n_matched_cols": 36,
+      "n_total_harvest_cols": 146,
+      "sampling_fraction_pct": 24.65753424657534,
+      "paired_t_stat": 0.062550100214339,
+      "paired_t_p": 0.9512468833194216,
+      "wilcoxon_stat": 19.0,
+      "wilcoxon_p": 0.12939453125,
+      "pearson_r": 0.8554567510738319,
+      "pearson_p": 0.00038782961562397044,
+      "mean_bias_g_plant": 0.3348511355422774,
+      "col36_lnAc_lnW_r": 0.7028318066788432,
+      "col36_lnAc_lnW_p": 1.7599201914927461e-06
+    },
+    "col36_direct_correlations": {
+      "mean_Ac_cm2": {
+        "pearson_r_W": 0.5185146159165274,
+        "p_W": 0.0011965503979667299,
+        "pearson_r_ln_W": 0.7028318066788432,
+        "p_ln_W": 1.7599201914927461e-06,
+        "spearman_rho_W": 0.7462033462033463,
+        "p_spearman_W": 1.7493446363343465e-07,
+        "pearson_r_N": 0.4664965400526307,
+        "p_N": 0.004132237857468261
+      },
+      "mean_Vc_L": {
+        "pearson_r_W": 0.5012554215605617,
+        "p_W": 0.001844581582000085,
+        "pearson_r_ln_W": 0.6833986131105692,
+        "p_ln_W": 4.358782295312295e-06,
+        "spearman_rho_W": 0.7287001287001288,
+        "p_spearman_W": 4.6798918054448097e-07,
+        "pearson_r_N": 0.4691342028744691,
+        "p_N": 0.003898093212257476
+      },
+      "mean_Htot_cm": {
+        "pearson_r_W": 0.5568567516749083,
+        "p_W": 0.0004197660246036624,
+        "pearson_r_ln_W": 0.5971465677072926,
+        "p_ln_W": 0.0001206811586836022,
+        "spearman_rho_W": 0.6933127502609904,
+        "p_spearman_W": 2.7683304830134733e-06,
+        "pearson_r_N": 0.528092984931293,
+        "p_N": 0.0009317103302865307
+      },
+      "mean_Dc_cm": {
+        "pearson_r_W": 0.5058152950161207,
+        "p_W": 0.0016488688186282916,
+        "pearson_r_ln_W": 0.5575213570983637,
+        "p_ln_W": 0.00041174905576994746,
+        "spearman_rho_W": 0.5737820978481657,
+        "p_spearman_W": 0.0002535860978103708,
+        "pearson_r_N": 0.49638223424628425,
+        "p_N": 0.0020759827389031094
+      },
+      "mean_Hs_cm": {
+        "pearson_r_W": 0.26413881672988304,
+        "p_W": 0.11954308243214831,
+        "pearson_r_ln_W": 0.2381131631858412,
+        "p_ln_W": 0.16197288974971832,
+        "spearman_rho_W": 0.31616890852251706,
+        "p_spearman_W": 0.06030245777800761,
+        "pearson_r_N": 0.2071123726115636,
+        "p_N": 0.22550745839598
+      }
+    }
+  },
+  "treatment_detection_4x3": {
+    "method": "Exact global minimum within-cluster SSE across all 15,400 balanced 4x3 partitions",
+    "features_used": [
+      "mean_Ac_cm2",
+      "mean_Vc_L",
+      "mean_Htot_cm",
+      "weight_per_plant_g",
+      "fruits_per_plant"
+    ],
+    "optimal_sse": 7.835483179810502,
+    "silhouette_joint": 0.27511849720894627,
+    "silhouette_w_ac": 0.4005145354779646,
+    "identical_to_w_ac_partition": true,
+    "canopy_only_agreement_out_of_12": 10,
+    "pca_explained_variance_ratio": [
+      0.7153951671040699,
+      0.14057247945424378,
+      0.10376561665343406,
+      0.03273355551779536,
+      0.006685509451052853,
+      0.0007170760829842754,
+      0.00013059573641984782,
+      7.491037441651592e-33
+    ],
+    "loo_preharvest_canopy_classifier": {
+      "2D_canopy": {
+        "loo_accuracy": 0.5,
+        "correct_out_of_12": 6,
+        "within_1_tier_accuracy": 1.0
+      },
+      "3D_canopy": {
+        "loo_accuracy": 0.75,
+        "correct_out_of_12": 9,
+        "within_1_tier_accuracy": 1.0
+      }
+    },
+    "tiers": [
+      {
+        "record_type": "tier_summary",
+        "detected_tier": "T1",
+        "putative_N_g": 0,
+        "n_replicates": 3,
+        "plot_ids": "PLOT_01, PLOT_04, PLOT_09",
+        "mean_Ac_cm2": 1215.359461616815,
+        "sd_Ac_cm2": 48.31723282496825,
+        "mean_Vc_L": 24.947534324104083,
+        "sd_Vc_L": 2.992280359608161,
+        "mean_Htot_cm": 52.88738104066247,
+        "sd_Htot_cm": 2.1494770380653803,
+        "mean_W_g_plant": 23.110639693743366,
+        "sd_W_g_plant": 11.293569963966474,
+        "mean_N_fruits_plant": 3.5610575108531104,
+        "sd_N_fruits_plant": 2.128113364834761,
+        "mean_MFW_g": 6.982426287760236,
+        "sd_MFW_g": 1.3193796073868065
+      },
+      {
+        "record_type": "tier_summary",
+        "detected_tier": "T2",
+        "putative_N_g": 5,
+        "n_replicates": 3,
+        "plot_ids": "PLOT_08, PLOT_10, PLOT_12",
+        "mean_Ac_cm2": 2070.9229172813743,
+        "sd_Ac_cm2": 414.32939869282967,
+        "mean_Vc_L": 51.37178392153374,
+        "sd_Vc_L": 9.661147595301438,
+        "mean_Htot_cm": 57.961904761904755,
+        "sd_Htot_cm": 1.9168603865426925,
+        "mean_W_g_plant": 46.09456086616189,
+        "sd_W_g_plant": 16.186563482348735,
+        "mean_N_fruits_plant": 5.784163664989195,
+        "sd_N_fruits_plant": 1.5251493231837991,
+        "mean_MFW_g": 7.8453649476857095,
+        "sd_MFW_g": 0.7711121373575444
+      },
+      {
+        "record_type": "tier_summary",
+        "detected_tier": "T3",
+        "putative_N_g": 10,
+        "n_replicates": 3,
+        "plot_ids": "PLOT_03, PLOT_06, PLOT_11",
+        "mean_Ac_cm2": 2315.8879166305546,
+        "sd_Ac_cm2": 187.96668263993888,
+        "mean_Vc_L": 58.524290202222886,
+        "sd_Vc_L": 5.491326990407395,
+        "mean_Htot_cm": 61.3911877394636,
+        "sd_Htot_cm": 1.6429587418974947,
+        "mean_W_g_plant": 81.69899714265335,
+        "sd_W_g_plant": 0.6456733103037758,
+        "mean_N_fruits_plant": 9.921789831233786,
+        "sd_N_fruits_plant": 1.9831646773055416,
+        "mean_MFW_g": 8.431248062146066,
+        "sd_MFW_g": 1.4794684373442368
+      },
+      {
+        "record_type": "tier_summary",
+        "detected_tier": "T4",
+        "putative_N_g": 15,
+        "n_replicates": 3,
+        "plot_ids": "PLOT_02, PLOT_05, PLOT_07",
+        "mean_Ac_cm2": 2892.752335486701,
+        "sd_Ac_cm2": 198.00075142985563,
+        "mean_Vc_L": 83.46310508917632,
+        "sd_Vc_L": 12.045802088846136,
+        "mean_Htot_cm": 66.54444444444444,
+        "sd_Htot_cm": 4.296553312874214,
+        "mean_W_g_plant": 85.8619472468775,
+        "sd_W_g_plant": 1.8701632235578878,
+        "mean_N_fruits_plant": 10.524585716823436,
+        "sd_N_fruits_plant": 1.3401668260180146,
+        "mean_MFW_g": 8.24054509701802,
+        "sd_MFW_g": 0.9862182556796216
+      }
+    ],
+    "plot_separation_indices": {
+      "mean_Hs_cm": {
+        "F_3_8": 1.4593093570274895,
+        "p_descriptive": 0.2967630253791938,
+        "eta_squared": 0.3536882785181352,
+        "kruskal_H": 2.6923076923076934,
+        "p_kruskal_descriptive": 0.44153610468375193
+      },
+      "mean_Dc_cm": {
+        "F_3_8": 11.308417102092477,
+        "p_descriptive": 0.003002731270802277,
+        "eta_squared": 0.8091842087824965,
+        "kruskal_H": 9.358974358974365,
+        "p_kruskal_descriptive": 0.024879945028018657
+      },
+      "mean_Htot_cm": {
+        "F_3_8": 13.46346954636794,
+        "p_descriptive": 0.0017122494377588705,
+        "eta_squared": 0.8346779821665866,
+        "kruskal_H": 9.666666666666679,
+        "p_kruskal_descriptive": 0.021622837607703175
+      },
+      "mean_Ac_cm2": {
+        "F_3_8": 23.43687877634844,
+        "p_descriptive": 0.0002568301213819187,
+        "eta_squared": 0.8978427404626668,
+        "kruskal_H": 9.666666666666679,
+        "p_kruskal_descriptive": 0.021622837607703175
+      },
+      "mean_Vc_L": {
+        "F_3_8": 25.05036573360922,
+        "p_descriptive": 0.00020257288186379017,
+        "eta_squared": 0.9037896038740378,
+        "kruskal_H": 9.461538461538467,
+        "p_kruskal_descriptive": 0.023744066476719852
+      },
+      "weight_per_plant_g": {
+        "F_3_8": 27.35964380525857,
+        "p_descriptive": 0.00014755398829512526,
+        "eta_squared": 0.9111889997553969,
+        "kruskal_H": 9.974358974358971,
+        "p_kruskal_descriptive": 0.01878535576146058
+      },
+      "fruits_per_plant": {
+        "F_3_8": 10.636318705182989,
+        "p_descriptive": 0.0036403518073861974,
+        "eta_squared": 0.799543742090435,
+        "kruskal_H": 9.051282051282051,
+        "p_kruskal_descriptive": 0.028616776874435913
+      },
+      "mean_fruit_weight_g": {
+        "F_3_8": 0.9027757444119037,
+        "p_descriptive": 0.4811416789825378,
+        "eta_squared": 0.25291786235573827,
+        "kruskal_H": 2.948717948717956,
+        "p_kruskal_descriptive": 0.39959962835893315
+      }
+    },
+    "col36_separation_indices": {
+      "weight_per_plant_g": {
+        "F_3_32": 10.841638508900784,
+        "p_descriptive": 4.514083981460972e-05
+      },
+      "fruits_per_plant": {
+        "F_3_32": 8.636557866182383,
+        "p_descriptive": 0.00024168058907719076
+      },
+      "mean_fruit_weight_g": {
+        "F_3_32": 0.03271591428815223,
+        "p_descriptive": 0.9918963131757739
+      },
+      "mean_Ac_cm2": {
+        "F_3_32": 20.83323504508956,
+        "p_descriptive": 1.1392679451052345e-07
+      },
+      "mean_Vc_L": {
+        "F_3_32": 16.62120969470593,
+        "p_descriptive": 1.090839983419454e-06
+      },
+      "mean_Htot_cm": {
+        "F_3_32": 12.833931832562797,
+        "p_descriptive": 1.1339331585053034e-05
+      }
+    },
+    "scientific_caveat": "Because nominal N treatment labels (0g, 5g, 10g, 15g) were not stored in the cleaned workbook headers, T1-T4 represent unsupervised balanced 4x3 phenotypic-yield response tiers mapped onto putative N doses under a monotonic response assumption; final dose attribution requires confirmation against the original field randomization map."
+  },
+  "figure_08": {
+    "width_px": 8218,
+    "height_px": 6189,
+    "dpi": [
+      600.0,
+      600.0
+    ]
+  }
+}

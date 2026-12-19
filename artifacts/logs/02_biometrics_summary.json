@@ -1,0 +1,836 @@
+{
+  "stage": "02",
+  "seed": 42,
+  "isotropy": {
+    "primary": {
+      "n": 357,
+      "difference_definition": "VW_cm - HW_cm",
+      "mean_difference_cm": 0.06442577030812324,
+      "mean_difference_95ci_cm": [
+        -0.7824960472442961,
+        0.9113475878605426
+      ],
+      "paired_t_statistic": 0.1496040581811492,
+      "paired_t_pvalue": 0.8811617233161646,
+      "wilcoxon_statistic": 26046.0,
+      "wilcoxon_pvalue": 0.8685615044433928,
+      "pearson_r": 0.82226535542951,
+      "pearson_pvalue": 6.368475904808007e-89,
+      "spearman_rho": 0.810997298109951,
+      "spearman_pvalue": 1.1758502018525832e-84,
+      "median_CAR": 1.0,
+      "CAR_distribution": {
+        "mean": 1.0047487800207018,
+        "sd": 0.16308581668733357,
+        "min": 0.5454545454545454,
+        "p25": 0.9090909090909091,
+        "median": 1.0,
+        "p75": 1.105263157894737,
+        "max": 1.5384615384615385,
+        "iqr": 0.1961722488038279,
+        "skewness": 0.24295761277821354
+      }
+    },
+    "sensitivity_all_plants": {
+      "n": 358,
+      "difference_definition": "VW_cm - HW_cm",
+      "mean_difference_cm": 0.05865921787709497,
+      "mean_difference_95ci_cm": [
+        -0.7859616522830416,
+        0.9032800880372315
+      ],
+      "paired_t_statistic": 0.13658323204695538,
+      "paired_t_pvalue": 0.8914372205565504,
+      "wilcoxon_statistic": 26236.0,
+      "wilcoxon_pvalue": 0.881957245551663,
+      "pearson_r": 0.8229529604771191,
+      "pearson_pvalue": 1.9398772001245165e-89,
+      "spearman_rho": 0.8120630528367571,
+      "spearman_pvalue": 2.784263451310194e-85,
+      "median_CAR": 1.0,
+      "CAR_distribution": {
+        "mean": 1.0045803321559637,
+        "sd": 0.16288842925911645,
+        "min": 0.5454545454545454,
+        "p25": 0.90975935828877,
+        "median": 1.0,
+        "p75": 1.1046826625386998,
+        "max": 1.5384615384615385,
+        "iqr": 0.19492330424992987,
+        "skewness": 0.24613195695663204
+      }
+    },
+    "sensitivity_excluding_PLOT_01": {
+      "n": 326,
+      "difference_definition": "VW_cm - HW_cm",
+      "mean_difference_cm": 0.4110429447852761,
+      "mean_difference_95ci_cm": [
+        -0.4816348577216239,
+        1.3037207472921761
+      ],
+      "paired_t_statistic": 0.90585954335505,
+      "paired_t_pvalue": 0.36568127299355435,
+      "wilcoxon_statistic": 20322.5,
+      "wilcoxon_pvalue": 0.3508178301726398,
+      "pearson_r": 0.8159159420125913,
+      "pearson_pvalue": 4.3666843402064996e-79,
+      "spearman_rho": 0.8042765182333073,
+      "spearman_pvalue": 3.217063494896437e-75,
+      "median_CAR": 1.0,
+      "CAR_distribution": {
+        "mean": 1.0121989049813562,
+        "sd": 0.1632631443733716,
+        "min": 0.5454545454545454,
+        "p25": 0.9169520547945205,
+        "median": 1.0,
+        "p75": 1.1111111111111112,
+        "max": 1.5384615384615385,
+        "iqr": 0.1941590563165907,
+        "skewness": 0.22994064903568673
+      }
+    }
+  },
+  "harvest": {
+    "primary": {
+      "n_rows": 146,
+      "n_plots": 12,
+      "total_plants": 6339,
+      "random_intercept_models": {
+        "weight_per_plant_g": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 3.848850550223024,
+          "plot_variance_log_scale": 0.3981379957965059,
+          "within_plot_row_variance_log_scale": 0.1667539303716936,
+          "icc": 0.7048038347745091,
+          "within_plot_row_cv_percent_lognormal": 42.598533689597616,
+          "reml_log_likelihood": -97.07644453846478
+        },
+        "fruits_per_plant": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 1.7919336958902705,
+          "plot_variance_log_scale": 0.36937739348616133,
+          "within_plot_row_variance_log_scale": 0.17723489138005055,
+          "icc": 0.6757575775607928,
+          "within_plot_row_cv_percent_lognormal": 44.0353834675174,
+          "reml_log_likelihood": -100.77484952464931
+        },
+        "mean_fruit_weight_g": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 2.0571133160047967,
+          "plot_variance_log_scale": 0.020417102542543197,
+          "within_plot_row_variance_log_scale": 0.030884331451802832,
+          "icc": 0.3979830767458349,
+          "within_plot_row_cv_percent_lognormal": 17.710505457430585,
+          "reml_log_likelihood": 31.780871692259893
+        }
+      },
+      "variance_decomposition": [
+        {
+          "level": "total_rows",
+          "n": 146,
+          "variance_denominator": 145,
+          "var_ln_W": 0.5407641329571485,
+          "var_ln_N": 0.5273084276312674,
+          "var_ln_MFW": 0.049762612868405644,
+          "cov_ln_N_ln_MFW": -0.01815345377126221,
+          "two_cov_ln_N_ln_MFW": -0.03630690754252442,
+          "var_ln_N_percent_of_var_ln_W": 97.51172378014438,
+          "var_ln_MFW_percent_of_var_ln_W": 9.202276895895563,
+          "two_cov_percent_of_var_ln_W": -6.714000676039931,
+          "closure_error": 1.1102230246251565e-16
+        },
+        {
+          "level": "within_plot_demeaned_rows",
+          "n": 146,
+          "variance_denominator": 145,
+          "var_ln_W": 0.15411100627406804,
+          "var_ln_N": 0.16380364296063968,
+          "var_ln_MFW": 0.02854167740517691,
+          "cov_ln_N_ln_MFW": -0.01911715704587428,
+          "two_cov_ln_N_ln_MFW": -0.03823431409174856,
+          "var_ln_N_percent_of_var_ln_W": 106.28938641107464,
+          "var_ln_MFW_percent_of_var_ln_W": 18.52020702169639,
+          "two_cov_percent_of_var_ln_W": -24.809593432771045,
+          "closure_error": 0.0
+        },
+        {
+          "level": "between_plot_means",
+          "n": 12,
+          "variance_denominator": 11,
+          "var_ln_W": 0.4114199277283535,
+          "var_ln_N": 0.3831997402808596,
+          "var_ln_MFW": 0.022960210151747214,
+          "cov_ln_N_ln_MFW": 0.002629988647873257,
+          "two_cov_ln_N_ln_MFW": 0.005259977295746514,
+          "var_ln_N_percent_of_var_ln_W": 93.1407825568122,
+          "var_ln_MFW_percent_of_var_ln_W": 5.580723879497412,
+          "two_cov_percent_of_var_ln_W": 1.278493563690356,
+          "closure_error": -1.6653345369377348e-16
+        }
+      ],
+      "mundlak_model": {
+        "formula": "ln_MFW ~ ln_N_plot_mean + ln_N_within + (1 | plot_id)",
+        "n_rows": 146,
+        "n_plots": 12,
+        "converged": true,
+        "terms": {
+          "Intercept": {
+            "estimate": 2.0455230657513646,
+            "standard_error": 0.14588744035587797,
+            "z": 14.021241724177992,
+            "p_value": 1.1557460574532487e-44,
+            "ci_95": [
+              1.7595889368571085,
+              2.331457194645621
+            ]
+          },
+          "ln_N_plot_mean": {
+            "estimate": 0.006440104999777351,
+            "standard_error": 0.07730545136647868,
+            "z": 0.08330725564549152,
+            "p_value": 0.9336072311806023,
+            "ci_95": [
+              -0.14507579548713356,
+              0.15795600548668826
+            ]
+          },
+          "ln_N_within": {
+            "estimate": -0.11670776486007661,
+            "standard_error": 0.03475105201539131,
+            "z": -3.358395159041128,
+            "p_value": 0.0007839645367099063,
+            "ci_95": [
+              -0.18481857523512163,
+              -0.04859695448503158
+            ]
+          }
+        },
+        "plot_intercept_variance": 0.022888593097417705,
+        "within_plot_row_variance": 0.028683191428313874,
+        "reml_log_likelihood": 33.13029306665254
+      }
+    },
+    "sensitivity_all_plants": {
+      "n_rows": 146,
+      "n_plots": 12,
+      "total_plants": 6339,
+      "random_intercept_models": {
+        "weight_per_plant_g": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 3.848850550223024,
+          "plot_variance_log_scale": 0.3981379957965059,
+          "within_plot_row_variance_log_scale": 0.1667539303716936,
+          "icc": 0.7048038347745091,
+          "within_plot_row_cv_percent_lognormal": 42.598533689597616,
+          "reml_log_likelihood": -97.07644453846478
+        },
+        "fruits_per_plant": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 1.7919336958902705,
+          "plot_variance_log_scale": 0.36937739348616133,
+          "within_plot_row_variance_log_scale": 0.17723489138005055,
+          "icc": 0.6757575775607928,
+          "within_plot_row_cv_percent_lognormal": 44.0353834675174,
+          "reml_log_likelihood": -100.77484952464931
+        },
+        "mean_fruit_weight_g": {
+          "n_rows": 146,
+          "n_plots": 12,
+          "converged": true,
+          "intercept_log_scale": 2.0571133160047967,
+          "plot_variance_log_scale": 0.020417102542543197,
+          "within_plot_row_variance_log_scale": 0.030884331451802832,
+          "icc": 0.3979830767458349,
+          "within_plot_row_cv_percent_lognormal": 17.710505457430585,
+          "reml_log_likelihood": 31.780871692259893
+        }
+      },
+      "variance_decomposition": [
+        {
+          "level": "total_rows",
+          "n": 146,
+          "variance_denominator": 145,
+          "var_ln_W": 0.5407641329571485,
+          "var_ln_N": 0.5273084276312674,
+          "var_ln_MFW": 0.049762612868405644,
+          "cov_ln_N_ln_MFW": -0.01815345377126221,
+          "two_cov_ln_N_ln_MFW": -0.03630690754252442,
+          "var_ln_N_percent_of_var_ln_W": 97.51172378014438,
+          "var_ln_MFW_percent_of_var_ln_W": 9.202276895895563,
+          "two_cov_percent_of_var_ln_W": -6.714000676039931,
+          "closure_error": 1.1102230246251565e-16
+        },
+        {
+          "level": "within_plot_demeaned_rows",
+          "n": 146,
+          "variance_denominator": 145,
+          "var_ln_W": 0.15411100627406804,
+          "var_ln_N": 0.16380364296063968,
+          "var_ln_MFW": 0.02854167740517691,
+          "cov_ln_N_ln_MFW": -0.01911715704587428,
+          "two_cov_ln_N_ln_MFW": -0.03823431409174856,
+          "var_ln_N_percent_of_var_ln_W": 106.28938641107464,
+          "var_ln_MFW_percent_of_var_ln_W": 18.52020702169639,
+          "two_cov_percent_of_var_ln_W": -24.809593432771045,
+          "closure_error": 0.0
+        },
+        {
+          "level": "between_plot_means",
+          "n": 12,
+          "variance_denominator": 11,
+          "var_ln_W": 0.4114199277283535,
+          "var_ln_N": 0.3831997402808596,
+          "var_ln_MFW": 0.022960210151747214,
+          "cov_ln_N_ln_MFW": 0.002629988647873257,
+          "two_cov_ln_N_ln_MFW": 0.005259977295746514,
+          "var_ln_N_percent_of_var_ln_W": 93.1407825568122,
+          "var_ln_MFW_percent_of_var_ln_W": 5.580723879497412,
+          "two_cov_percent_of_var_ln_W": 1.278493563690356,
+          "closure_error": -1.6653345369377348e-16
+        }
+      ],
+      "mundlak_model": {
+        "formula": "ln_MFW ~ ln_N_plot_mean + ln_N_within + (1 | plot_id)",
+        "n_rows": 146,
+        "n_plots": 12,
+        "converged": true,
+        "terms": {
+          "Intercept": {
+            "estimate": 2.0455230657513646,
+            "standard_error": 0.14588744035587797,
+            "z": 14.021241724177992,
+            "p_value": 1.1557460574532487e-44,
+            "ci_95": [
+              1.7595889368571085,
+              2.331457194645621
+            ]
+          },
+          "ln_N_plot_mean": {
+            "estimate": 0.006440104999777351,
+            "standard_error": 0.07730545136647868,
+            "z": 0.08330725564549152,
+            "p_value": 0.9336072311806023,
+            "ci_95": [
+              -0.14507579548713356,
+              0.15795600548668826
+            ]
+          },
+          "ln_N_within": {
+            "estimate": -0.11670776486007661,
+            "standard_error": 0.03475105201539131,
+            "z": -3.358395159041128,
+            "p_value": 0.0007839645367099063,
+            "ci_95": [
+              -0.18481857523512163,
+              -0.04859695448503158
+            ]
+          }
+        },
+        "plot_intercept_variance": 0.022888593097417705,
+        "within_plot_row_variance": 0.028683191428313874,
+        "reml_log_likelihood": 33.13029306665254
+      }
+    },
+    "sensitivity_excluding_PLOT_01": {
+      "n_rows": 133,
+      "n_plots": 11,
+      "total_plants": 5772,
+      "random_intercept_models": {
+        "weight_per_plant_g": {
+          "n_rows": 133,
+          "n_plots": 11,
+          "converged": true,
+          "intercept_log_scale": 3.9834097047340715,
+          "plot_variance_log_scale": 0.20043005548582993,
+          "within_plot_row_variance_log_scale": 0.16592187884987533,
+          "icc": 0.5470970307534028,
+          "within_plot_row_cv_percent_lognormal": 42.483041039588656,
+          "reml_log_likelihood": -84.92089307768498
+        },
+        "fruits_per_plant": {
+          "n_rows": 133,
+          "n_plots": 11,
+          "converged": true,
+          "intercept_log_scale": 1.9390647271805952,
+          "plot_variance_log_scale": 0.12258894953731435,
+          "within_plot_row_variance_log_scale": 0.16594027539351297,
+          "icc": 0.4248753295847383,
+          "within_plot_row_cv_percent_lognormal": 42.485596920000255,
+          "reml_log_likelihood": -82.66972483936831
+        },
+        "mean_fruit_weight_g": {
+          "n_rows": 133,
+          "n_plots": 11,
+          "converged": true,
+          "intercept_log_scale": 2.0444283836963923,
+          "plot_variance_log_scale": 0.021168098769366057,
+          "within_plot_row_variance_log_scale": 0.024416236858969684,
+          "icc": 0.46437221202381035,
+          "within_plot_row_cv_percent_lognormal": 15.72156290521835,
+          "reml_log_likelihood": 43.0864180566293
+        }
+      },
+      "variance_decomposition": [
+        {
+          "level": "total_rows",
+          "n": 133,
+          "variance_denominator": 132,
+          "var_ln_W": 0.3446583600405554,
+          "var_ln_N": 0.2743476119357329,
+          "var_ln_MFW": 0.043906680252054256,
+          "cov_ln_N_ln_MFW": 0.01320203392638403,
+          "two_cov_ln_N_ln_MFW": 0.02640406785276806,
+          "var_ln_N_percent_of_var_ln_W": 79.59987156657128,
+          "var_ln_MFW_percent_of_var_ln_W": 12.739189105085927,
+          "two_cov_percent_of_var_ln_W": 7.66093932834275,
+          "closure_error": -1.6653345369377348e-16
+        },
+        {
+          "level": "within_plot_demeaned_rows",
+          "n": 133,
+          "variance_denominator": 132,
+          "var_ln_W": 0.15332813501746756,
+          "var_ln_N": 0.15331985739443896,
+          "var_ln_MFW": 0.022567348221570013,
+          "cov_ln_N_ln_MFW": -0.011279535299270742,
+          "two_cov_ln_N_ln_MFW": -0.022559070598541484,
+          "var_ln_N_percent_of_var_ln_W": 99.99460136717397,
+          "var_ln_MFW_percent_of_var_ln_W": 14.718334778544772,
+          "two_cov_percent_of_var_ln_W": -14.712936145718784,
+          "closure_error": -8.326672684688674e-17
+        },
+        {
+          "level": "between_plot_means",
+          "n": 11,
+          "variance_denominator": 10,
+          "var_ln_W": 0.21502295990932263,
+          "var_ln_N": 0.13744127065808562,
+          "var_ln_MFW": 0.023175921774526195,
+          "cov_ln_N_ln_MFW": 0.02720288373835535,
+          "two_cov_ln_N_ln_MFW": 0.0544057674767107,
+          "var_ln_N_percent_of_var_ln_W": 63.91934643446727,
+          "var_ln_MFW_percent_of_var_ln_W": 10.778347477078595,
+          "two_cov_percent_of_var_ln_W": 25.302306088454074,
+          "closure_error": -1.3877787807814457e-16
+        }
+      ],
+      "mundlak_model": {
+        "formula": "ln_MFW ~ ln_N_plot_mean + ln_N_within + (1 | plot_id)",
+        "n_rows": 133,
+        "n_plots": 11,
+        "converged": true,
+        "terms": {
+          "Intercept": {
+            "estimate": 1.6599331238565929,
+            "standard_error": 0.23692758811940592,
+            "z": 7.006077835984325,
+            "p_value": 2.4509160023396197e-12,
+            "ci_95": [
+              1.1955635841986172,
+              2.1243026635145683
+            ]
+          },
+          "ln_N_plot_mean": {
+            "estimate": 0.19830432720084815,
+            "standard_error": 0.12021322661330562,
+            "z": 1.6496048961296172,
+            "p_value": 0.09902377294697494,
+            "ci_95": [
+              -0.037309267426582804,
+              0.4339179218282791
+            ]
+          },
+          "ln_N_within": {
+            "estimate": -0.07356865243001365,
+            "standard_error": 0.0342302191718967,
+            "z": -2.1492311241294693,
+            "p_value": 0.031616083217930024,
+            "ci_95": [
+              -0.14065864918984367,
+              -0.0064786556701836445
+            ]
+          }
+        },
+        "plot_intercept_variance": 0.017815992134321366,
+        "within_plot_row_variance": 0.0237132837261508,
+        "reml_log_likelihood": 43.00831362830348
+      }
+    }
+  },
+  "orientation_diagnostic": [
+    {
+      "population": "primary",
+      "orientation": "direct",
+      "n_rows": 36,
+      "n_plots": 12,
+      "within_plot_pearson_r": -0.022571517443662977,
+      "fixed_effects_t": -0.10827678046902733,
+      "df": 23,
+      "fixed_effects_p_value": 0.9147151977188491
+    },
+    {
+      "population": "primary",
+      "orientation": "reversed",
+      "n_rows": 36,
+      "n_plots": 12,
+      "within_plot_pearson_r": 0.435371747352574,
+      "fixed_effects_t": 2.319319937586875,
+      "df": 23,
+      "fixed_effects_p_value": 0.02961177466221603
+    },
+    {
+      "population": "sensitivity_all_plants",
+      "orientation": "direct",
+      "n_rows": 36,
+      "n_plots": 12,
+      "within_plot_pearson_r": -0.010439234242988886,
+      "fixed_effects_t": -0.0500675368563939,
+      "df": 23,
+      "fixed_effects_p_value": 0.9605008377659879
+    },
+    {
+      "population": "sensitivity_all_plants",
+      "orientation": "reversed",
+      "n_rows": 36,
+      "n_plots": 12,
+      "within_plot_pearson_r": 0.4397645355002446,
+      "fixed_effects_t": 2.3482973417156567,
+      "df": 23,
+      "fixed_effects_p_value": 0.027826563606207957
+    },
+    {
+      "population": "sensitivity_excluding_PLOT_01",
+      "orientation": "direct",
+      "n_rows": 33,
+      "n_plots": 11,
+      "within_plot_pearson_r": -0.03977255319972676,
+      "fixed_effects_t": -0.1824050619876534,
+      "df": 21,
+      "fixed_effects_p_value": 0.8570142322744383
+    },
+    {
+      "population": "sensitivity_excluding_PLOT_01",
+      "orientation": "reversed",
+      "n_rows": 33,
+      "n_plots": 11,
+      "within_plot_pearson_r": 0.42757285353732283,
+      "fixed_effects_t": 2.1675070586170126,
+      "df": 21,
+      "fixed_effects_p_value": 0.04183780300526964
+    }
+  ],
+  "four_tier_design": {
+    "tier_assignments": {
+      "PLOT_01": {
+        "tier_idx": 0,
+        "detected_tier": "T1",
+        "putative_N_g": 0
+      },
+      "PLOT_02": {
+        "tier_idx": 3,
+        "detected_tier": "T4",
+        "putative_N_g": 15
+      },
+      "PLOT_03": {
+        "tier_idx": 2,
+        "detected_tier": "T3",
+        "putative_N_g": 10
+      },
+      "PLOT_04": {
+        "tier_idx": 0,
+        "detected_tier": "T1",
+        "putative_N_g": 0
+      },
+      "PLOT_05": {
+        "tier_idx": 3,
+        "detected_tier": "T4",
+        "putative_N_g": 15
+      },
+      "PLOT_06": {
+        "tier_idx": 2,
+        "detected_tier": "T3",
+        "putative_N_g": 10
+      },
+      "PLOT_07": {
+        "tier_idx": 3,
+        "detected_tier": "T4",
+        "putative_N_g": 15
+      },
+      "PLOT_08": {
+        "tier_idx": 1,
+        "detected_tier": "T2",
+        "putative_N_g": 5
+      },
+      "PLOT_09": {
+        "tier_idx": 0,
+        "detected_tier": "T1",
+        "putative_N_g": 0
+      },
+      "PLOT_10": {
+        "tier_idx": 1,
+        "detected_tier": "T2",
+        "putative_N_g": 5
+      },
+      "PLOT_11": {
+        "tier_idx": 2,
+        "detected_tier": "T3",
+        "putative_N_g": 10
+      },
+      "PLOT_12": {
+        "tier_idx": 1,
+        "detected_tier": "T2",
+        "putative_N_g": 5
+      }
+    },
+    "four_level_variance_partition": [
+      {
+        "domain": "architecture",
+        "trait": "Hs_cm",
+        "tier_share_of_plot_var_pct": 35.36882785181352,
+        "tier_percent_of_total": 14.560649643366272,
+        "replicate_plot_percent_of_total": 26.607380307673456,
+        "col_percent_of_total": 16.7048695679879,
+        "plant_percent_of_total": 42.12710048097237,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "Dc_cm",
+        "tier_share_of_plot_var_pct": 80.91842087824965,
+        "tier_percent_of_total": 18.216916274993412,
+        "replicate_plot_percent_of_total": 4.295777469244004,
+        "col_percent_of_total": 21.19386382750525,
+        "plant_percent_of_total": 56.29344242825733,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "Htot_cm",
+        "tier_share_of_plot_var_pct": 83.46779821665868,
+        "tier_percent_of_total": 21.71331227189543,
+        "replicate_plot_percent_of_total": 4.300686822143021,
+        "col_percent_of_total": 19.993701398668986,
+        "plant_percent_of_total": 53.99229950729255,
+        "total_percent_check": 99.99999999999999
+      },
+      {
+        "domain": "architecture",
+        "trait": "CR",
+        "tier_share_of_plot_var_pct": 55.5265577862872,
+        "tier_percent_of_total": 14.512159278492394,
+        "replicate_plot_percent_of_total": 11.623369119193203,
+        "col_percent_of_total": 21.988340313767775,
+        "plant_percent_of_total": 51.876131288546624,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "VW_cm",
+        "tier_share_of_plot_var_pct": 90.13545865026835,
+        "tier_percent_of_total": 30.806709031538187,
+        "replicate_plot_percent_of_total": 3.3715261412258326,
+        "col_percent_of_total": 11.178114503913099,
+        "plant_percent_of_total": 54.64365032332287,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "HW_cm",
+        "tier_share_of_plot_var_pct": 90.96312754385116,
+        "tier_percent_of_total": 31.261809389642302,
+        "replicate_plot_percent_of_total": 3.1057527575274135,
+        "col_percent_of_total": 10.179388232763609,
+        "plant_percent_of_total": 55.45304962006669,
+        "total_percent_check": 100.00000000000001
+      },
+      {
+        "domain": "architecture",
+        "trait": "Ac_cm2",
+        "tier_share_of_plot_var_pct": 89.7842740462667,
+        "tier_percent_of_total": 30.306619163476782,
+        "replicate_plot_percent_of_total": 3.4483111797362067,
+        "col_percent_of_total": 14.782262684362005,
+        "plant_percent_of_total": 51.462806972425014,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "Vc_L",
+        "tier_share_of_plot_var_pct": 90.37896038740382,
+        "tier_percent_of_total": 27.59237812575639,
+        "replicate_plot_percent_of_total": 2.9372694907722425,
+        "col_percent_of_total": 21.40265813862837,
+        "plant_percent_of_total": 48.06769424484299,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "ln(Htot_cm)",
+        "tier_share_of_plot_var_pct": 85.64982658788911,
+        "tier_percent_of_total": 22.215721240343893,
+        "replicate_plot_percent_of_total": 3.7221260681353012,
+        "col_percent_of_total": 20.013582879521362,
+        "plant_percent_of_total": 54.04856981199945,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "ln(Ac_cm2)",
+        "tier_share_of_plot_var_pct": 91.81404154859909,
+        "tier_percent_of_total": 36.20262769357721,
+        "replicate_plot_percent_of_total": 3.2277547217469245,
+        "col_percent_of_total": 8.290629271102283,
+        "plant_percent_of_total": 52.27898831357357,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "architecture",
+        "trait": "ln(Vc_L)",
+        "tier_share_of_plot_var_pct": 94.64401872030366,
+        "tier_percent_of_total": 36.209379474536995,
+        "replicate_plot_percent_of_total": 2.049117960514461,
+        "col_percent_of_total": 12.834389264769548,
+        "plant_percent_of_total": 48.90711330017899,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "harvest_census",
+        "trait": "ln(weight_per_plant_g)",
+        "tier_share_of_plot_var_pct": 78.92205836777046,
+        "tier_percent_of_total": 55.62456938590226,
+        "replicate_plot_percent_of_total": 14.855814091548654,
+        "col_percent_of_total": 29.519616522549086,
+        "plant_percent_of_total": 0.0,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "harvest_census",
+        "trait": "ln(fruits_per_plant)",
+        "tier_share_of_plot_var_pct": 65.23430308208201,
+        "tier_percent_of_total": 44.082574624614296,
+        "replicate_plot_percent_of_total": 23.49318313146499,
+        "col_percent_of_total": 32.424242243920716,
+        "plant_percent_of_total": 0.0,
+        "total_percent_check": 100.0
+      },
+      {
+        "domain": "harvest_census",
+        "trait": "ln(mean_fruit_weight_g)",
+        "tier_share_of_plot_var_pct": 21.864249494807513,
+        "tier_percent_of_total": 8.701601284682061,
+        "replicate_plot_percent_of_total": 31.096706389901428,
+        "col_percent_of_total": 60.20169232541651,
+        "plant_percent_of_total": 0.0,
+        "total_percent_check": 100.0
+      }
+    ],
+    "within_tier_isotropy": {
+      "T1": {
+        "n_plants": 90,
+        "median_CAR": 0.9539682539682539,
+        "paired_t_pvalue": 0.008947996335191132,
+        "pearson_r": 0.7251621243329428
+      },
+      "T2": {
+        "n_plants": 88,
+        "median_CAR": 1.0,
+        "paired_t_pvalue": 0.9532007920315948,
+        "pearson_r": 0.6741545612721397
+      },
+      "T3": {
+        "n_plants": 89,
+        "median_CAR": 1.0303030303030303,
+        "paired_t_pvalue": 0.15853851035492564,
+        "pearson_r": 0.7647624305668255
+      },
+      "T4": {
+        "n_plants": 90,
+        "median_CAR": 1.0142424242424242,
+        "paired_t_pvalue": 0.3026909036940177,
+        "pearson_r": 0.7588050243746814
+      }
+    }
+  },
+  "sensitivity_comparison": {
+    "sensitivity_all_plants": {
+      "paired_t_pvalue": 0.8914372205565504,
+      "median_CAR": 1.0,
+      "weight_per_plant_icc": 0.7048038347745091,
+      "max_absolute_plot_variance_percent_change_pp": 5.800566597837282
+    },
+    "sensitivity_excluding_PLOT_01": {
+      "paired_t_pvalue": 0.36568127299355435,
+      "median_CAR": 1.0,
+      "weight_per_plant_icc": 0.5470970307534028,
+      "max_absolute_plot_variance_percent_change_pp": 4.623958296279355
+    }
+  },
+  "methods_and_interpretation": {
+    "populations": "Primary excludes Hs > 45 cm; sensitivity_all_plants includes that plant; sensitivity_excluding_PLOT_01 uses primary plants and removes PLOT_01 from both datasets.",
+    "isotropy": "Two-sided paired t-test and Wilcoxon compare VW minus HW. Pearson and Spearman are plant-level correlations. Evaluated both overall and within each of the 4 detected nitrogen-response tiers (3 plot replicates per tier).",
+    "nested_reml": "Intercept-only Gaussian REML uses plot-block Cholesky covariance V=plot*J+row*ZZ'+plant*I, jointly optimizing nonnegative variance components. Row groups correspond 1-to-1 to the verified Col NO index shared between the dimension workbook (3 randomly sampled columns per plot) and Harvest 01 (all columns). Plot-mean reliability is plot/(plot+row/3+plant/30). Four-level decomposition further splits plot variance into between-tier (4 putative N treatments) vs replicate-within-tier.",
+    "harvest": "Columns (Col NO) are unweighted census units, not individual plants. Variance identities use sample covariances with n-1 at each separate scale: all columns, within-plot demeaned columns, and equally weighted plot means. Mundlak separates within-plot count-size trade-offs from between-plot vigor.",
+    "orientation": "Harvest Col NO is confirmed to be the exact same physical column index as Row 2 COL NO in plant dimensions (3 randomly chosen columns per plot vs all harvested columns). Legacy reversal comparison is retained for archival transparency.",
+    "sensitivity": "The gate thresholds apply to the primary analysis. Compare sensitivity estimates directly; passing the primary gate does not establish robustness to excluding PLOT_01."
+  },
+  "passed": true,
+  "checks": {
+    "paired_t_pvalue_above_0_50": {
+      "passed": true,
+      "actual": 0.8811617233161646,
+      "threshold": 0.5
+    },
+    "median_CAR_equals_1": {
+      "passed": true,
+      "actual": 1.0
+    },
+    "variance_identity_closure": {
+      "passed": true,
+      "max_absolute_error_by_population": {
+        "primary": 1.6653345369377348e-16,
+        "sensitivity_all_plants": 1.6653345369377348e-16,
+        "sensitivity_excluding_PLOT_01": 1.6653345369377348e-16
+      },
+      "threshold": 1e-10
+    },
+    "weight_per_plant_icc": {
+      "passed": true,
+      "actual": 0.7048038347745091,
+      "range": [
+        0.68,
+        0.73
+      ]
+    },
+    "nested_reml": {
+      "passed": true,
+      "fits": 33,
+      "max_percent_sum_error": 1.4210854715202004e-14
+    },
+    "orientation_matches": {
+      "passed": true,
+      "n_rows": {
+        "primary_direct": 36,
+        "primary_reversed": 36,
+        "sensitivity_all_plants_direct": 36,
+        "sensitivity_all_plants_reversed": 36,
+        "sensitivity_excluding_PLOT_01_direct": 33,
+        "sensitivity_excluding_PLOT_01_reversed": 33
+      }
+    },
+    "four_level_tier_variance_closure": {
+      "passed": true,
+      "traits_decomposed": 14,
+      "max_percent_sum_error": 1.4210854715202004e-14
+    }
+  }
+}

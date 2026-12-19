@@ -1,0 +1,3666 @@
+{
+  "stage": "03_ml_plant_geometry",
+  "passed": true,
+  "checks": {
+    "plot_disjoint_outer_and_inner_folds": {
+      "passed": true,
+      "outer_folds": {
+        "primary": 12,
+        "sensitivity_all_plants": 12,
+        "sensitivity_excluding_PLOT_01": 11
+      },
+      "inner_folds_per_outer": 5
+    },
+    "complete_oof_predictions": {
+      "passed": true,
+      "oof_rows": 24984,
+      "benchmark_rows": 72
+    },
+    "A1_oof_r2_above_0_70": {
+      "passed": true,
+      "best_model": "Log-log power law",
+      "best_oof_r2": 0.8919495837294832,
+      "threshold": 0.7,
+      "interpretation": "At least one prespecified model exceeds the threshold; best-model selection is descriptive on these OOF results."
+    },
+    "loto_cross_regime_transfer": {
+      "passed": true,
+      "best_A1_loto_model": "Log-log power law",
+      "best_A1_loto_r2": 0.8900979489468263,
+      "best_A1_loto_rmse": 11.945234264589534,
+      "best_A1_loto_minus_lopo_r2": -0.0018516347826569302
+    }
+  },
+  "seed": 42,
+  "splits": {
+    "primary": [
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_01"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_02"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_03"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_04"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_06",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_05"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_06"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_07"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_08"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_09"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_10"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_11"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11"
+        ],
+        "test_plots": [
+          "PLOT_12"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_06"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      }
+    ],
+    "sensitivity_all_plants": [
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_01"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_02"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_03"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_04"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_02"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_05"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_06"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_07"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_08"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_08"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_07"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_09"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_07"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_10"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_07"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_11"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_04",
+              "PLOT_12"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_07"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_01",
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11"
+        ],
+        "test_plots": [
+          "PLOT_12"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_01",
+              "PLOT_02"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_01",
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_08"
+            ]
+          }
+        ]
+      }
+    ],
+    "sensitivity_excluding_PLOT_01": [
+      {
+        "train_plots": [
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_02"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_03"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_04"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_05"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_06"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_07",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_07"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_08"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_10",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_09"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_11",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_10"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_12"
+        ],
+        "test_plots": [
+          "PLOT_11"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_12"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_12"
+            ]
+          }
+        ]
+      },
+      {
+        "train_plots": [
+          "PLOT_02",
+          "PLOT_03",
+          "PLOT_04",
+          "PLOT_05",
+          "PLOT_06",
+          "PLOT_07",
+          "PLOT_08",
+          "PLOT_09",
+          "PLOT_10",
+          "PLOT_11"
+        ],
+        "test_plots": [
+          "PLOT_12"
+        ],
+        "inner_folds": [
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10"
+            ],
+            "validation_plots": [
+              "PLOT_05",
+              "PLOT_11"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_03",
+              "PLOT_10"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_07",
+              "PLOT_08",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_02",
+              "PLOT_09"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_04",
+              "PLOT_05",
+              "PLOT_07",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_06",
+              "PLOT_08"
+            ]
+          },
+          {
+            "train_plots": [
+              "PLOT_02",
+              "PLOT_03",
+              "PLOT_05",
+              "PLOT_06",
+              "PLOT_08",
+              "PLOT_09",
+              "PLOT_10",
+              "PLOT_11"
+            ],
+            "validation_plots": [
+              "PLOT_04",
+              "PLOT_07"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "methods": {
+    "cv": "LeaveOneGroupOut by plot, with five-fold GroupKFold hyperparameter search inside each outer training set; negative MSE scoring.",
+    "metrics": "Pooled OOF metrics and equally weighted held-out plot metrics; fold SD uses ddof=1. MAPE is 100*mean(abs(error)/observed).",
+    "power_law": "Univariate ln(y) on ln(Ac_cm2) for A1/A2 or ln(Htot_cm) for A3; Duan smearing is estimated independently in each training fit.",
+    "gpr_intervals": "Mean +/- 1.95996 predictive standard deviations including fitted WhiteKernel observation noise; empirical coverage, not guaranteed calibration.",
+    "sensitivity": "All 358 plants; and primary plants excluding PLOT_01. Each scenario is independently nested and plot-disjoint.",
+    "interpretation": "Vc_L is derived from canopy area and measured depth, so A1 shares mathematical inputs with its target; it is not independent sensor-measured volume. A3 uses measured canopy depth and derived Htot and CR, not total height alone.",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "sklearn": "1.10.0",
+      "xgboost": "3.4.1"
+    }
+  }
+}
