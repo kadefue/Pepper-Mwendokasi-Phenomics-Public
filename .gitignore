@@ -40,7 +40,6 @@ Thumbs.db
 ~$*.xlsx
 ~$*.xls
 ~$*.docx
-*.parquet
 
 
 # Temporary files
