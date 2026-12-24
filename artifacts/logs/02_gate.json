@@ -47,7 +47,7 @@
     "four_level_tier_variance_closure": {
       "passed": true,
       "traits_decomposed": 14,
-      "max_percent_sum_error": 1.4210854715202004e-14
+      "max_percent_sum_error": 2.842170943040401e-14
     }
   },
   "seed": 42

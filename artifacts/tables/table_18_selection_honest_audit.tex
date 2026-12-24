@@ -1,0 +1,418 @@
+% Requires booktabs, longtable, pdflscape, and array packages.
+% Values are rounded to four significant figures; -- denotes missing or undefined.
+\begin{landscape}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\sloppy
+\begin{longtable}{*{6}{>{\raggedright\arraybackslash}p{0.1367\linewidth}}}
+\caption{table 18 selection honest audit (columns 1/5)} \\
+\toprule
+analysis & target & pool & scheme & r2 & rmse \\
+\midrule
+\endfirsthead
+\caption[]{table 18 selection honest audit (columns 1/5)} \\
+\toprule
+analysis & target & pool & scheme & r2 & rmse \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & ALL & LOO & 0.7954 & 12.29 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F1\_\allowbreak{}Height & LOO & 0.5355 & 18.52 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F1\_\allowbreak{}Height & LOBO & 0.3392 & 22.09 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & LOO & 0.743 & 13.78 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & LOBO & 0.8128 & 11.76 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & LOO & 0.6519 & 16.03 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & LOBO & 0.7864 & 12.56 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & LOO & 0.4143 & 20.8 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & LOBO & 0.5034 & 19.15 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & ALL & LOO & 0.6277 & 16.58 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & ALL & LOBO & 0.4035 & 20.99 \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & - & LOO & 0.725 & 14.25 \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & - & LOO & 0.7194 & 14.39 \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & - & LOO & 0.1062 & 12.83 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}VW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}HW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}CAR & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}Vc\_\allowbreak{}L & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & mean\_\allowbreak{}Htot\_\allowbreak{}cm & - & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D|Elasti\allowbreak{}cNet|native & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log & LOO & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & fruits\_\allowbreak{}per\_\allowbreak{}plant & ALL & LOO & 0.5122 & 2.259 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & F1\_\allowbreak{}Height & LOO & 0.1197 & 3.035 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & F2\_\allowbreak{}Canopy2D & LOO & 0.2275 & 2.843 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & F3\_\allowbreak{}Canopy3D & LOO & -0.05884 & 3.328 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & F4\_\allowbreak{}Canopy\allowbreak{}Dist & LOO & 0.405 & 2.495 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & ALL & LOO & 0.1603 & 2.964 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & ALL & LOBO & -6.141 & 8.643 \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & - & LOO & 0.5333 & 2.21 \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & - & LOO & 0.4307 & 2.441 \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & fruits\_\allowbreak{}per\_\allowbreak{}plant & - & LOO & -0.429 & 2.398 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}VW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}HW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}CAR & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}Vc\_\allowbreak{}L & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & mean\_\allowbreak{}Htot\_\allowbreak{}cm & - & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & F1\_\allowbreak{}Height|Random\allowbreak{}Forest|native & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|native & LOO & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & ALL & LOO & 0.2735 & 0.9439 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F1\_\allowbreak{}Height & LOO & 0.2735 & 0.9439 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D & LOO & -0.5667 & 1.386 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D & LOO & -1.358 & 1.7 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist & LOO & -0.5207 & 1.366 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & ALL & LOO & -1.416 & 1.721 \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & ALL & LOBO & -0.814 & 1.491 \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & - & LOO & -0.04803 & 1.134 \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & - & LOO & -0.09956 & 1.161 \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & - & LOO & -0.1839 & 1.019 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}Ac\_\allowbreak{}cm2 & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}VW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}HW\_\allowbreak{}cm & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}CAR & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}Vc\_\allowbreak{}L & - & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & mean\_\allowbreak{}Htot\_\allowbreak{}cm & - & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|log & LOO & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Allome\allowbreak{}try\_\allowbreak{}OLS|log & LOO & -- & -- \\
+\end{longtable}
+\begin{longtable}{*{6}{>{\raggedright\arraybackslash}p{0.1367\linewidth}}}
+\caption{table 18 selection honest audit (columns 2/5)} \\
+\toprule
+analysis & target & detail & n\_\allowbreak{}candid\allowbreak{}ates & mae & modal\_\allowbreak{}select\allowbreak{}ion \\
+\midrule
+\endfirsthead
+\caption[]{table 18 selection honest audit (columns 2/5)} \\
+\toprule
+analysis & target & detail & n\_\allowbreak{}candid\allowbreak{}ates & mae & modal\_\allowbreak{}select\allowbreak{}ion \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native & 65 & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F1\_\allowbreak{}Height|Random\allowbreak{}Forest|log": 5, "F1\_\allowbreak{}Height|Ridge|native": 1, "F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native": 6\} & 16 & 14.47 & F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F1\_\allowbreak{}Height|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F1\_\allowbreak{}Height|Random\allowbreak{}Forest|log": 1, "F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|log": 1\} & 16 & 19.4 & F1\_\allowbreak{}Height|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F2\_\allowbreak{}Canopy2D|Elasti\allowbreak{}cNet|native": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 8, "F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log": 1, "F2\_\allowbreak{}Canopy2D|Ridge|native": 2\} & 16 & 12.25 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|log": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 2\} & 16 & 10.6 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F3\_\allowbreak{}Canopy3D|Elasti\allowbreak{}cNet|native": 1, "F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 8, "F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|log": 1, "F3\_\allowbreak{}Canopy3D|Ridge|native": 2\} & 17 & 14.74 & F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F3\_\allowbreak{}Canopy3D|Elasti\allowbreak{}cNet|native": 1, "F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 2\} & 17 & 10.23 & F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F4\_\allowbreak{}Canopy\allowbreak{}Dist|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log": 9, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|SVR\_\allowbreak{}RBF|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|XGBoost|native": 1\} & 16 & 15.64 & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F4\_\allowbreak{}Canopy\allowbreak{}Dist|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Ridge|native": 2\} & 16 & 16.91 & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Ridge|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 7, "F2\_\allowbreak{}Canopy2D|Ridge|native": 2, "F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F3\_\allowbreak{}Canopy3D|Ridge|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log": 1\} & 65 & 14.67 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"F1\_\allowbreak{}Height|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Ridge|native": 1\} & 65 & 18.44 & F1\_\allowbreak{}Height|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & group means of the 4 corner vs 8 non-corner plots, held-out plot excluded & -- & 11.64 & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & OLS on corner dummy + ln(\allowbreak{}mean canopy area) & -- & 11.5 & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & R2 of saved OOF predic\allowbreak{}tions restri\allowbreak{}cted to 8 non-corner plots & -- & 11.36 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & fruits\_\allowbreak{}per\_\allowbreak{}plant & F2\_\allowbreak{}Canopy2D|Ridge|log & 65 & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F1\_\allowbreak{}Height|Elasti\allowbreak{}cNet|native": 1, "F1\_\allowbreak{}Height|Random\allowbreak{}Forest|log": 6, "F1\_\allowbreak{}Height|Random\allowbreak{}Forest|native": 3, "F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native": 2\} & 16 & 2.69 & F1\_\allowbreak{}Height|Random\allowbreak{}Forest|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 7, "F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log": 1, "F2\_\allowbreak{}Canopy2D|Ridge|native": 3, "F2\_\allowbreak{}Canopy2D|SVR\_\allowbreak{}RBF|native": 1\} & 16 & 2.335 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F3\_\allowbreak{}Canopy3D|Elasti\allowbreak{}cNet|native": 1, "F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 8, "F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|log": 1, "F3\_\allowbreak{}Canopy3D|Ridge|native": 1, "F3\_\allowbreak{}Canopy3D|XGBoost|native": 1\} & 17 & 2.644 & F3\_\allowbreak{}Canopy3D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F4\_\allowbreak{}Canopy\allowbreak{}Dist|Allome\allowbreak{}try\_\allowbreak{}OLS|log": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log": 9, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|native": 1\} & 16 & 1.949 & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F1\_\allowbreak{}Height|Elasti\allowbreak{}cNet|native": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 6, "F2\_\allowbreak{}Canopy2D|Ridge|native": 3, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Random\allowbreak{}Forest|log": 2\} & 65 & 2.473 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native": 1, "F2\_\allowbreak{}Canopy2D|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1\} & 65 & 5.466 & F1\_\allowbreak{}Height|SVR\_\allowbreak{}RBF|native \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & group means of the 4 corner vs 8 non-corner plots, held-out plot excluded & -- & 1.808 & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & OLS on corner dummy + ln(\allowbreak{}mean canopy area) & -- & 1.957 & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & fruits\_\allowbreak{}per\_\allowbreak{}plant & R2 of saved OOF predic\allowbreak{}tions restri\allowbreak{}cted to 8 non-corner plots & -- & 1.835 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & F1\_\allowbreak{}Height|Ridge|native & 65 & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F1\_\allowbreak{}Height|Ridge|native": 12\} & 16 & 0.7335 & F1\_\allowbreak{}Height|Ridge|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F2\_\allowbreak{}Canopy2D|GPR|log": 3, "F2\_\allowbreak{}Canopy2D|GPR|native": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log": 4, "F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|native": 1, "F2\_\allowbreak{}Canopy2D|SVR\_\allowbreak{}RBF|log": 2\} & 16 & 1.147 & F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F3\_\allowbreak{}Canopy3D|Allome\allowbreak{}try\_\allowbreak{}OLS|log": 2, "F3\_\allowbreak{}Canopy3D|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|log": 6, "F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|native": 2, "F3\_\allowbreak{}Canopy3D|Ridge|log": 1\} & 17 & 1.306 & F3\_\allowbreak{}Canopy3D|Random\allowbreak{}Forest|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F4\_\allowbreak{}Canopy\allowbreak{}Dist|Allome\allowbreak{}try\_\allowbreak{}OLS|log": 6, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Elasti\allowbreak{}cNet|log": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|XGBoost|log": 3, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|XGBoost|native": 1\} & 16 & 1.231 & F4\_\allowbreak{}Canopy\allowbreak{}Dist|Allome\allowbreak{}try\_\allowbreak{}OLS|log \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F1\_\allowbreak{}Height|Ridge|native": 5, "F2\_\allowbreak{}Canopy2D|GPR|log": 2, "F2\_\allowbreak{}Canopy2D|GPR|native": 1, "F2\_\allowbreak{}Canopy2D|Random\allowbreak{}Forest|log": 1, "F3\_\allowbreak{}Canopy3D|Ridge|log": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|Huber\_\allowbreak{}LogLin\allowbreak{}ear|log": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|XGBoost|log": 1\} & 65 & 1.344 & F1\_\allowbreak{}Height|Ridge|native \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"F2\_\allowbreak{}Canopy2D|GPR|native": 1, "F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native": 1, "F4\_\allowbreak{}Canopy\allowbreak{}Dist|SVR\_\allowbreak{}RBF|log": 1\} & 65 & 1.355 & F2\_\allowbreak{}Canopy2D|PLSReg\allowbreak{}ressio\allowbreak{}n|native \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & group means of the 4 corner vs 8 non-corner plots, held-out plot excluded & -- & 1.023 & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & OLS on corner dummy + ln(\allowbreak{}mean canopy area) & -- & 1.078 & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & R2 of saved OOF predic\allowbreak{}tions restri\allowbreak{}cted to 8 non-corner plots & -- & 0.762 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & reported winner minus compar\allowbreak{}ator; plot bootst\allowbreak{}rap of OOF & -- & -- & -- \\
+\end{longtable}
+\begin{longtable}{*{6}{>{\raggedright\arraybackslash}p{0.1367\linewidth}}}
+\caption{table 18 selection honest audit (columns 3/5)} \\
+\toprule
+analysis & target & per\_\allowbreak{}block\_\allowbreak{}r2 & noncor\allowbreak{}ner\_\allowbreak{}target\_\allowbreak{}sd & pearson\_\allowbreak{}r & pearson\_\allowbreak{}p \\
+\midrule
+\endfirsthead
+\caption[]{table 18 selection honest audit (columns 3/5)} \\
+\toprule
+analysis & target & per\_\allowbreak{}block\_\allowbreak{}r2 & noncor\allowbreak{}ner\_\allowbreak{}target\_\allowbreak{}sd & pearson\_\allowbreak{}r & pearson\_\allowbreak{}p \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"Bottom": 0.4294310545033305, "Middle": -0.053360887436257, "Top": -0.21738324308120283\} & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"Bottom": 0.9237726261778273, "Middle": 0.30441390796235557, "Top": 0.6982846030168143\} & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"Bottom": 0.9066235203760793, "Middle": 0.29163069268714636, "Top": 0.6167136070195713\} & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"Bottom": 0.7697731839194332, "Middle": -0.9608713997826814, "Top": 0.3459047030738963\} & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & \{"Bottom": 0.4294310545033305, "Middle": -0.9608713997826814, "Top": 0.6982846030168143\} & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & 14.5 & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.4979 & 0.2093 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.5095 & 0.1971 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.4503 & 0.2629 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.239 & 0.5686 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.4657 & 0.2448 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & 0.5543 & 0.1539 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & \{"Bottom": -0.23641517009483315, "Middle": -0.6606501906629394, "Top": -65.71742531181127\} & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & 2.145 & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.2127 & 0.613 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.1969 & 0.6403 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.1865 & 0.6584 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.05525 & 0.8966 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.3028 & 0.466 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & 0.4679 & 0.2423 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & \{"Bottom": -0.4012039182104574, "Middle": -13.644120903801436, "Top": -0.2997956614482713\} & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & 1.001 & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & 0.329 & 0.4262 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & 0.3803 & 0.3527 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & 0.2974 & 0.4744 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & 0.3398 & 0.4103 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & 0.1149 & 0.7865 \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -0.01268 & 0.9762 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+\end{longtable}
+\begin{longtable}{*{6}{>{\raggedright\arraybackslash}p{0.1367\linewidth}}}
+\caption{table 18 selection honest audit (columns 4/5)} \\
+\toprule
+analysis & target & spearman\_\allowbreak{}rho & spearman\_\allowbreak{}p & n\_\allowbreak{}plots & delta\_\allowbreak{}r2 \\
+\midrule
+\endfirsthead
+\caption[]{table 18 selection honest audit (columns 4/5)} \\
+\toprule
+analysis & target & spearman\_\allowbreak{}rho & spearman\_\allowbreak{}p & n\_\allowbreak{}plots & delta\_\allowbreak{}r2 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & 0.6667 & 0.07099 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & 0.6429 & 0.08556 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & 0.619 & 0.1017 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -0.119 & 0.7789 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & 0.5952 & 0.1195 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & 0.6905 & 0.05799 & 8 & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & 0.07049 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & 0.1122 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & 0.07372 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- & 0.06582 \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.2381 & 0.5702 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.1905 & 0.6514 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.2143 & 0.6103 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.04762 & 0.9108 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.1429 & 0.7358 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & 0.5476 & 0.16 & 8 & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & -0.02117 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & 0.04969 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & 0.08195 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- & 0.03418 \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.4048 & 0.3199 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.381 & 0.3518 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.3571 & 0.3851 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.2381 & 0.5702 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.2857 & 0.4927 & 8 & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & 0.2143 & 0.6103 & 8 & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & 0.3215 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & 0.1332 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & 0.16 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- & 0.2143 \\
+\end{longtable}
+\begin{longtable}{*{5}{>{\raggedright\arraybackslash}p{0.1640\linewidth}}}
+\caption{table 18 selection honest audit (columns 5/5)} \\
+\toprule
+analysis & target & ci\_\allowbreak{}low & ci\_\allowbreak{}high & boot\_\allowbreak{}prop\_\allowbreak{}le\_\allowbreak{}0 \\
+\midrule
+\endfirsthead
+\caption[]{table 18 selection honest audit (columns 5/5)} \\
+\toprule
+analysis & target & ci\_\allowbreak{}low & ci\_\allowbreak{}high & boot\_\allowbreak{}prop\_\allowbreak{}le\_\allowbreak{}0 \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Continued on next page} \\
+\midrule
+\endfoot
+\bottomrule
+\endlastfoot
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -0.152 & 0.4253 & 0.2746 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -0.1662 & 0.3015 & 0.1604 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -0.1006 & 0.3249 & 0.2106 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & weight\_\allowbreak{}per\_\allowbreak{}plant\_\allowbreak{}g & -0.08542 & 0.2484 & 0.1896 \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & fruits\_\allowbreak{}per\_\allowbreak{}plant & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -0.4008 & 0.4494 & 0.5604 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -0.4521 & 0.4854 & 0.386 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -0.04806 & 0.4454 & 0.115 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & fruits\_\allowbreak{}per\_\allowbreak{}plant & -0.2566 & 0.2516 & 0.3556 \\
+reported\_\allowbreak{}post\_\allowbreak{}select\allowbreak{}ion\_\allowbreak{}winner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+select\allowbreak{}ion\_\allowbreak{}honest\_\allowbreak{}cv & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+corner\_\allowbreak{}indica\allowbreak{}tor\_\allowbreak{}only\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+corner\_\allowbreak{}plus\_\allowbreak{}log\_\allowbreak{}canopy\_\allowbreak{}area\_\allowbreak{}OLS\_\allowbreak{}LOO & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+reported\_\allowbreak{}winner\_\allowbreak{}within\_\allowbreak{}noncor\allowbreak{}ner & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+noncor\allowbreak{}ner\_\allowbreak{}correl\allowbreak{}ation & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -- & -- & -- \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -0.1595 & 1.274 & 0.086 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -0.5691 & 0.9395 & 0.3074 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -0.2941 & 0.6023 & 0.1902 \\
+paired\_\allowbreak{}bootst\allowbreak{}rap\_\allowbreak{}delta\_\allowbreak{}r2 & mean\_\allowbreak{}fruit\_\allowbreak{}weight\_\allowbreak{}g & -0.5629 & 1.422 & 0.2508 \\
+\end{longtable}
+\end{landscape}

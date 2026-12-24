@@ -4,99 +4,107 @@
   "passed": false,
   "checks": {
     "literal_stage_statuses": {
-      "passed": false,
+      "passed": true,
       "stages": {
         "00": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "01": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "02": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "03": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "04": {
-          "status": null,
-          "passed": false
+          "status": "PASSED",
+          "passed": true
         },
         "04b": {
-          "status": null,
+          "status": "PASSED",
+          "passed": true
+        },
+        "04c": {
+          "status": "PASSED",
           "passed": true
         },
         "05": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "05b": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "06": {
-          "status": null,
-          "passed": false
+          "status": "PASSED",
+          "passed": true
         },
         "08_treat": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         }
       }
     },
     "native_stage_gates": {
-      "passed": false,
+      "passed": true,
       "stages": {
         "00": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "01": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "02": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "03": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "04": {
-          "status": null,
-          "passed": false
+          "status": "PASSED",
+          "passed": true
         },
         "04b": {
-          "status": null,
+          "status": "PASSED",
+          "passed": true
+        },
+        "04c": {
+          "status": "PASSED",
           "passed": true
         },
         "05": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "05b": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         },
         "06": {
-          "status": null,
-          "passed": false
+          "status": "PASSED",
+          "passed": true
         },
         "08_treat": {
-          "status": null,
+          "status": "PASSED",
           "passed": true
         }
       }
     },
     "table_pairs": {
       "passed": true,
-      "csv_count": 18,
-      "tex_count": 18,
+      "csv_count": 22,
+      "tex_count": 22,
       "missing_tex": [],
       "missing_csv": [],
       "csv_metadata": {
@@ -122,8 +130,8 @@
         },
         "table_03b_four_level_tier_variance.csv": {
           "rows": 14,
-          "columns": 8,
-          "sha256": "1434a2a12ecf537e66ecda9d9694e36f9b044540080ab6c573fc2ecc8e9b94d0"
+          "columns": 11,
+          "sha256": "0ea2f8dc47c76730f6d031da040f72ae8749345ba865adcc58dbe63f24de2c2b"
         },
         "table_04_harvest_decomposition.csv": {
           "rows": 27,
@@ -147,8 +155,8 @@
         },
         "table_06b_plant_geometry_tier_transfer.csv": {
           "rows": 24,
-          "columns": 16,
-          "sha256": "e16f17034567372ad63893ec657b63c710193fef71fc311c8f8cd5fc64c0b325"
+          "columns": 22,
+          "sha256": "a5f22cee94cbfe822a36306fb040f4b3d86c6f6e51ec7406d202d0696fe8e5b2"
         },
         "table_07_ml_yield_benchmark.csv": {
           "rows": 585,
@@ -158,7 +166,7 @@
         "table_08_feature_ablation_permtest.csv": {
           "rows": 12,
           "columns": 12,
-          "sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f"
+          "sha256": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69"
         },
         "table_09_sensitivity_eiv.csv": {
           "rows": 417,
@@ -181,14 +189,34 @@
           "sha256": "f1631a92d56980a9499f605a11efd9081f2a0ee6f7d4b969d852e9bc99b724a5"
         },
         "table_13_multiscale_col36_and_tier_ml.csv": {
-          "rows": 71,
+          "rows": 100,
           "columns": 13,
-          "sha256": "2f29fc74379b3a94a9e770ec352e83cbc5e3dee10a1a26519e340c33e99050d4"
+          "sha256": "320ce98fe48503a45fb4deded978ffae6bb30eed3b9476e830074455876014f4"
         },
         "table_14_tier_shap_and_block_permimp.csv": {
           "rows": 32,
-          "columns": 12,
-          "sha256": "772a29ea3fd773de985aa40245c1f89631f074a45aca6206854b5e8d615c475c"
+          "columns": 14,
+          "sha256": "3f32c14f5383c1a81907e132a6b7c9dbffc7222a57f3c8d9c3e3abf4a2adcc2e"
+        },
+        "table_15_nitrogen_anova_summary.csv": {
+          "rows": 14,
+          "columns": 52,
+          "sha256": "c09acb85008b3984bae7145b3cf8818d1172f64b8a14fbf14649bb071f7fc5bb"
+        },
+        "table_16_nitrogen_tukey_pairwise.csv": {
+          "rows": 84,
+          "columns": 11,
+          "sha256": "ca17b0a978e7c35f26b34deb0750ff5cc70a3515978ae76a98aa449d7f40be62"
+        },
+        "table_17_nested_mixed_anova.csv": {
+          "rows": 10,
+          "columns": 23,
+          "sha256": "1d187885b7c4de18cc898956335f1f30c55583d5f7c67a9365ceb2b5cd720817"
+        },
+        "table_18_selection_honest_audit.csv": {
+          "rows": 64,
+          "columns": 21,
+          "sha256": "0a6f427e2412f9aefebda2fca3011ef8c765bc8538ad182bc0a885f135ff1c37"
         }
       },
       "new_tex_tables": []
@@ -263,8 +291,8 @@
             8769,
             3552
           ],
-          "png_bytes": 987003,
-          "pdf_bytes": 165943
+          "png_bytes": 993557,
+          "pdf_bytes": 166071
         },
         {
           "name": "fig_06_ml_parity_uncertainty_and_permutation",
@@ -291,8 +319,8 @@
             7869,
             3309
           ],
-          "png_bytes": 549327,
-          "pdf_bytes": 146039
+          "png_bytes": 555699,
+          "pdf_bytes": 146193
         },
         {
           "name": "fig_08_col_linkage_and_treatment_detection",
@@ -311,15 +339,13 @@
       ]
     },
     "no_active_yield_job": {
-      "passed": false,
-      "pids": [
-        1370696
-      ]
+      "passed": true,
+      "pids": []
     },
     "figures_match_current_ablation": {
       "passed": true,
-      "figure_snapshot_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f",
-      "current_table_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f"
+      "figure_snapshot_sha256": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69",
+      "current_table_sha256": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69"
     },
     "end_to_end_identical_metrics": {
       "passed": false,
@@ -327,7 +353,7 @@
     },
     "manuscript_abstract_word_limit": {
       "passed": true,
-      "words": 109
+      "words": 113
     },
     "checksum_manifest": {
       "passed": true,

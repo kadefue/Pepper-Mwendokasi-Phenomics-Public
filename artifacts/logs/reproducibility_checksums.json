@@ -1,6 +1,6 @@
 {
   "algorithm": "SHA-256",
-  "captured_utc": "2026-12-19T09:19:37.923886+00:00",
+  "captured_utc": "2026-12-22T19:44:40.898531+00:00",
   "categories": {
     "raw_excel": {
       "data/Pepper_Farm_Random_Plant_Dimension.xlsx": {
@@ -82,12 +82,12 @@
         "bytes": 25434
       },
       "artifacts/tables/table_03b_four_level_tier_variance.csv": {
-        "sha256": "1434a2a12ecf537e66ecda9d9694e36f9b044540080ab6c573fc2ecc8e9b94d0",
-        "bytes": 1848
+        "sha256": "0ea2f8dc47c76730f6d031da040f72ae8749345ba865adcc58dbe63f24de2c2b",
+        "bytes": 2694
       },
       "artifacts/tables/table_03b_four_level_tier_variance.tex": {
-        "sha256": "fca675b698e9702a1ac50e52f13b89f362c4bd43c55867b8c42e40f3552adc91",
-        "bytes": 4031
+        "sha256": "2d39183d0d926a3db4609092cf84f8fc713e4eb86a66f3f8f2bb7818783fb39a",
+        "bytes": 5807
       },
       "artifacts/tables/table_04_harvest_decomposition.csv": {
         "sha256": "84e38774c17fbad78a2dea639ec55cdebeb6563b26c6d22ed02105ea6b0971fe",
@@ -122,12 +122,12 @@
         "bytes": 461380
       },
       "artifacts/tables/table_06b_plant_geometry_tier_transfer.csv": {
-        "sha256": "e16f17034567372ad63893ec657b63c710193fef71fc311c8f8cd5fc64c0b325",
-        "bytes": 6740
+        "sha256": "a5f22cee94cbfe822a36306fb040f4b3d86c6f6e51ec7406d202d0696fe8e5b2",
+        "bytes": 9613
       },
       "artifacts/tables/table_06b_plant_geometry_tier_transfer.tex": {
-        "sha256": "74bb612534f8e2ebcf891c9c4653ce91505693b12407e0e7c573b35d82733d6c",
-        "bytes": 11719
+        "sha256": "3bd6f49c97f48811d5ad166cb9f6eaf6b2d423b0ea49f1ee2b9c47e9dc6c1ae2",
+        "bytes": 15412
       },
       "artifacts/tables/table_07_ml_yield_benchmark.csv": {
         "sha256": "f8d681ae6ab2e7799bfb7879dcd0cd48056bbedf1ea883dded257ef4cc651544",
@@ -138,12 +138,12 @@
         "bytes": 632825
       },
       "artifacts/tables/table_08_feature_ablation_permtest.csv": {
-        "sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f",
-        "bytes": 2030
+        "sha256": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69",
+        "bytes": 2196
       },
       "artifacts/tables/table_08_feature_ablation_permtest.tex": {
-        "sha256": "9b9a7b45ffa534226a4962f4bd13dac8930c61631136166cfa20cf0bcac872a5",
-        "bytes": 6655
+        "sha256": "2dcf1231741236d80826a01e8724a2d92fd581156a235fdf080edf0d1d7220cc",
+        "bytes": 6724
       },
       "artifacts/tables/table_09_sensitivity_eiv.csv": {
         "sha256": "92fb1bc56aaebd92224a31a7047a194265f096bac369c936a1e70037a854f474",
@@ -178,25 +178,57 @@
         "bytes": 6403
       },
       "artifacts/tables/table_13_multiscale_col36_and_tier_ml.csv": {
-        "sha256": "2f29fc74379b3a94a9e770ec352e83cbc5e3dee10a1a26519e340c33e99050d4",
-        "bytes": 12937
+        "sha256": "320ce98fe48503a45fb4deded978ffae6bb30eed3b9476e830074455876014f4",
+        "bytes": 17747
       },
       "artifacts/tables/table_13_multiscale_col36_and_tier_ml.tex": {
-        "sha256": "287eed3d27f5488e566278887d9736d57f9549d3b3f1013251806111c4b81b42",
-        "bytes": 35314
+        "sha256": "9f39022684be93a103c3e7aaee0159e61b8086357295c425ba2d4d8760849921",
+        "bytes": 53813
       },
       "artifacts/tables/table_14_tier_shap_and_block_permimp.csv": {
-        "sha256": "772a29ea3fd773de985aa40245c1f89631f074a45aca6206854b5e8d615c475c",
-        "bytes": 4928
+        "sha256": "3f32c14f5383c1a81907e132a6b7c9dbffc7222a57f3c8d9c3e3abf4a2adcc2e",
+        "bytes": 5689
       },
       "artifacts/tables/table_14_tier_shap_and_block_permimp.tex": {
-        "sha256": "d37769fe56c1e8c8861730f8bc71a21f0b123623c0d206d6df569bebe36fd22a",
-        "bytes": 16622
+        "sha256": "010784ca78c864ec5662cb5e249c73794522fd5acfdce7a7914d2edc98c8944d",
+        "bytes": 24153
+      },
+      "artifacts/tables/table_15_nitrogen_anova_summary.csv": {
+        "sha256": "c09acb85008b3984bae7145b3cf8818d1172f64b8a14fbf14649bb071f7fc5bb",
+        "bytes": 12105
+      },
+      "artifacts/tables/table_15_nitrogen_anova_summary.tex": {
+        "sha256": "27902e6960b16e57b74888e9409b166a69b54614740afb73a716a55dd77fe31c",
+        "bytes": 9692
+      },
+      "artifacts/tables/table_16_nitrogen_tukey_pairwise.csv": {
+        "sha256": "ca17b0a978e7c35f26b34deb0750ff5cc70a3515978ae76a98aa449d7f40be62",
+        "bytes": 12529
+      },
+      "artifacts/tables/table_16_nitrogen_tukey_pairwise.tex": {
+        "sha256": "563feac38407ea5141c39e21156f9212c23aee8d1244aff5062dceec67058c99",
+        "bytes": 13274
+      },
+      "artifacts/tables/table_17_nested_mixed_anova.csv": {
+        "sha256": "1d187885b7c4de18cc898956335f1f30c55583d5f7c67a9365ceb2b5cd720817",
+        "bytes": 3653
+      },
+      "artifacts/tables/table_17_nested_mixed_anova.tex": {
+        "sha256": "2a9dd4eefae934f442b0d7d9202121917f68bdcf5e2aafd8c44d626dc3701c57",
+        "bytes": 5641
+      },
+      "artifacts/tables/table_18_selection_honest_audit.csv": {
+        "sha256": "0a6f427e2412f9aefebda2fca3011ef8c765bc8538ad182bc0a885f135ff1c37",
+        "bytes": 14761
+      },
+      "artifacts/tables/table_18_selection_honest_audit.tex": {
+        "sha256": "0ce338e3ab099a9e7fda4e5d1268d0e652db94643af291d592c247ddb07508da",
+        "bytes": 63527
       }
     },
     "figures": {
       "artifacts/figures/fig_01_morogoro_study_area_map.pdf": {
-        "sha256": "1f16ad2a9749f64d198b67bee70c6e22c27bfe2b6ef2cafde0e74dcc43821809",
+        "sha256": "9f3096a6b7ff5663469a52fed8726f0373e84d351214e7dc99c908e593e1fa54",
         "bytes": 1334802
       },
       "artifacts/figures/fig_01_morogoro_study_area_map.png": {
@@ -204,7 +236,7 @@
         "bytes": 1532660
       },
       "artifacts/figures/fig_02_architecture_reml_and_isotropy.pdf": {
-        "sha256": "2857db58d0885fb12543b0bb1cd40262e8a83c91f92d3d2cdd9de439313828af",
+        "sha256": "9197b186b1d681394da5c9af8c75144359dca704c556937173462ae83e4ea5ae",
         "bytes": 108335
       },
       "artifacts/figures/fig_02_architecture_reml_and_isotropy.png": {
@@ -212,7 +244,7 @@
         "bytes": 901071
       },
       "artifacts/figures/fig_03_census_harvest_and_tradeoff.pdf": {
-        "sha256": "24e9f6bc69881a08af8538b143b299000ac2f5b7557b0b9422ba675826ad7416",
+        "sha256": "23d4f3ac5bd1928671a41cc98cbe427b10731f6e145f4011e478c67d6ef5e7a2",
         "bytes": 126503
       },
       "artifacts/figures/fig_03_census_harvest_and_tradeoff.png": {
@@ -220,7 +252,7 @@
         "bytes": 885040
       },
       "artifacts/figures/fig_04_ml_plant_geometry_n357.pdf": {
-        "sha256": "bcedc7f9f006b3cbd9033accb8b40b85e7f02a0896bfec23faa206f9f75d5ea0",
+        "sha256": "24da0aae1b22990ddc754ed25e54c10583921a801802f19af9706d59af5401d5",
         "bytes": 125778
       },
       "artifacts/figures/fig_04_ml_plant_geometry_n357.png": {
@@ -228,15 +260,15 @@
         "bytes": 745210
       },
       "artifacts/figures/fig_05_ml_yield_benchmark_heatmap_and_ablation.pdf": {
-        "sha256": "a6dad478354e9a89ea2224701ea56fc9840d3952e92796758e0346eeca978cf0",
-        "bytes": 165943
+        "sha256": "d667ea0673d8cc351ef518f07d62f49b3a41f297ae1c278eaaaed9c288667411",
+        "bytes": 166071
       },
       "artifacts/figures/fig_05_ml_yield_benchmark_heatmap_and_ablation.png": {
-        "sha256": "0e3396f6bf62308822b99e21f3f769aca319be91c340beb849d1b3da582a524a",
-        "bytes": 987003
+        "sha256": "0b79671849f9eb3debd8089c0d0d34deef30a798dfcb0d856f94964c8a98868c",
+        "bytes": 993557
       },
       "artifacts/figures/fig_06_ml_parity_uncertainty_and_permutation.pdf": {
-        "sha256": "b48bdc60f303ed938ca69b3e1b49d23d3f9ea31f3c6900ddc9b52d8700150836",
+        "sha256": "6e1db45f2870fd35d182f1cc7ed0fc8f55425482385d88345c038d7f972bc28e",
         "bytes": 139790
       },
       "artifacts/figures/fig_06_ml_parity_uncertainty_and_permutation.png": {
@@ -244,25 +276,35 @@
         "bytes": 1067520
       },
       "artifacts/figures/fig_07_oof_explainability_shap.pdf": {
-        "sha256": "c8a8d19d23b5102b568043929a791d6f666d7866dd02e2345ffc78067d3b12c6",
-        "bytes": 146039
+        "sha256": "ff7b9f8532de249e6dead15b401200ca0d5c18f2f0c584847cca65823e2e755d",
+        "bytes": 146193
       },
       "artifacts/figures/fig_07_oof_explainability_shap.png": {
-        "sha256": "d3116084270a8e5ca9fbdb158955f461f211ab7984a2f1b099dacfd112f98328",
-        "bytes": 549327
+        "sha256": "5d7b156e22dcbcf6a53278ba331f20783a5c52788c868fe14a104165cc9fef53",
+        "bytes": 555699
       },
       "artifacts/figures/fig_08_col_linkage_and_treatment_detection.pdf": {
-        "sha256": "7189e13695b5ddc43e0f06b71b28382b283730039d6439fe572af6dbb3f8d290",
+        "sha256": "7efcc2eaa230f766f300d12ee905b49b47c1c8be61a88b414ff181c80832abc2",
         "bytes": 231045
       },
       "artifacts/figures/fig_08_col_linkage_and_treatment_detection.png": {
         "sha256": "78c9059c562e0355b0977f666ea0a6ed135bb4975e4b2f92ed28b5a834242a97",
         "bytes": 1655479
+      },
+      "artifacts/figures/fig_08_nitrogen_anova.pdf": {
+        "sha256": "6af254f5c29d13fd2eba573e1888d54a57447acc43852e06c90375beec16c0ba",
+        "bytes": 52859
+      },
+      "artifacts/figures/fig_08_nitrogen_anova.png": {
+        "sha256": "82dc230acf76acd240935f8b1d725f75b18d815a19bdff57c9707b367e6c4de5",
+        "bytes": 1601088
+      },
+      "artifacts/figures/fue_farm_01_drone_orthomosaic_hd.png": {
+        "sha256": "8f5507d20e439b3c70004d8a6408e08804426933e28db7a92835cb55e768737c",
+        "bytes": 19509408
       }
     }
   },
-  "active_yield_job_pids": [
-    1370696
-  ],
-  "warning": "Live Stage 04 may update table checksums after this snapshot."
+  "active_yield_job_pids": [],
+  "warning": null
 }

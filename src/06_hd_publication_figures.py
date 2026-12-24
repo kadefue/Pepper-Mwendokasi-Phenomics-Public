@@ -59,6 +59,7 @@ TABLE_NAMES = [
     "table_09_sensitivity_eiv", "table_10_explainability_and_residuals",
     "table_11_col_no_linkage_audit", "table_12_treatment_detection_4x3",
     "table_13_multiscale_col36_and_tier_ml", "table_14_tier_shap_and_block_permimp",
+    "table_18_selection_honest_audit",
 ]
 
 
@@ -511,6 +512,13 @@ def select_predictions(data, row):
     return selection
 
 
+def load_permutation_distribution(key):
+    checkpoint = MODELS / "taskB_permutation_checkpoint.npz"
+    archive_path = checkpoint if checkpoint.exists() else MODELS / "taskB_permutation_distributions.npz"
+    with np.load(archive_path, allow_pickle=False) as archive:
+        return np.asarray(archive[key], dtype=float)
+
+
 def figure_parity_and_permutation(data):
     bench = best_benchmark(data)
     allometry = bench[bench["model"].str.startswith("Allometry")].sort_values("LOO_R2", ascending=False).iloc[0]
@@ -544,8 +552,7 @@ def figure_parity_and_permutation(data):
                                         winner["model"], winner["target_space"])
     require(permutation is not None, "The primary biomass winner does not have 1,000 completed permutations")
     key = f"weight_per_plant_g__{winner['feature_set']}"
-    with np.load(MODELS / "taskB_permutation_checkpoint.npz", allow_pickle=False) as archive:
-        null = np.asarray(archive[key], dtype=float)
+    null = load_permutation_distribution(key)
     require(null.shape == (1000,) and np.isfinite(null).all(), "Incomplete permutation null distribution")
     exceedances = int(np.sum(null >= winner["LOO_R2"]))
     require(exceedances == int(permutation["permutation_exceedances"]), "Permutation results disagree")

@@ -1,18 +1,43 @@
 {
   "stage": "04_ml_yield",
-  "passed": false,
+  "passed": true,
   "seed": 42,
   "checks": {
     "complete_plot_disjoint_oof": {
       "passed": true,
       "oof_rows": 6825,
       "expected_oof_rows": 6825
+    },
+    "best_weight_permutation": {
+      "passed": true,
+      "feature_set": "F2_Canopy2D",
+      "model": "PLSRegression",
+      "target_space": "native",
+      "LOO_R2": 0.7954430894877035,
+      "p_perm": 0.0,
+      "p_perm_plus_one": 0.000999000999000999,
+      "interpretation": "Post-selection exploratory p-value; not adjusted for choosing the winner."
     }
   },
   "progress": {
-    "completed_tests": 9,
+    "completed_tests": 12,
     "total_tests": 12,
-    "completed_permutations": 9360,
+    "completed_permutations": 12000,
     "total_permutations": 12000
+  },
+  "ensemble_comparison": {
+    "best_tree_oof_r2": 0.7403656774208724,
+    "best_other_oof_r2": 0.7954430894877035,
+    "tree_outperforms": false,
+    "scope": "Best primary-target model in each category, selected on the same OOF results; descriptive."
+  },
+  "methods": {
+    "nested_cv": "Outer LOO by plot; inner LOO uses only the outer training plots. All transformations, smearing, and searches are fitted within each training fold. Inner selection minimizes original-scale MSE.",
+    "target_spaces": "Allometry and Huber use log features and log targets. Other families use native features with both native and Duan-smeared log targets. Undefined log-R2 from nonpositive native predictions is explicitly flagged, not clipped.",
+    "gpr": "ConstantKernel times RBF or Matern(3/2), plus WhiteKernel; fixed kernel candidates selected in inner CV. Log-target GPR intervals use back-transformed Gaussian quantiles and fold-local Duan smearing.",
+    "aicc": "Full-data descriptive Gaussian log-target AICc, with effective design rank and estimated residual variance. Huber values are Gaussian residual pseudo-AICc, not a robust-likelihood AICc; insufficient degrees of freedom are flagged.",
+    "permutations": "1000 seed-42 plot-level shuffles; the observed-data winning family is held fixed and its hyperparameters are retuned under each shuffle. Raw p is exceedances/1000; plus-one p also reported. Winner selection is not repeated, so these p-values are exploratory and post-selection.",
+    "eiv": "Naive slope of log plot mean target on log plot mean predictor divided by Stage 02 3x10 REML reliability. 5000 plot bootstrap percentile intervals condition on fixed estimated reliability; reliability of mean(log x) approximates that of log(mean x).",
+    "sensitivity": "Full model retraining with 358 plants or with PLOT_01 excluded; inner LOO has 10 folds for the 11-plot sensitivity."
   }
 }

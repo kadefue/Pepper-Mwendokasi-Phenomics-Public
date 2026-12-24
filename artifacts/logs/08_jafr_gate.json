@@ -1,0 +1,348 @@
+{
+  "stage": "08_jafr_submission_package",
+  "passed": true,
+  "seed": 42,
+  "output_directory": "/home/epal/Pepper Mwendokasi Phenomics/artifacts/jafr_submission",
+  "files_generated": [
+    "JAFR_Manuscript.docx",
+    "JAFR_Highlights.docx",
+    "JAFR_Declaration_of_Competing_Interests.docx",
+    "JAFR_Graphical_Abstract.pdf",
+    "JAFR_Graphical_Abstract.tiff",
+    "JAFR_Cover_Letter.docx",
+    "JAFR_Supplementary_Material.docx",
+    "figures/Figure_1.pdf",
+    "figures/Figure_1.png",
+    "figures/Figure_2.pdf",
+    "figures/Figure_2.png",
+    "figures/Figure_3.pdf",
+    "figures/Figure_3.png",
+    "figures/Figure_4.pdf",
+    "figures/Figure_4.png",
+    "figures/Figure_5.pdf",
+    "figures/Figure_5.png",
+    "figures/Figure_6.pdf",
+    "figures/Figure_6.png",
+    "figures/Figure_7.pdf",
+    "figures/Figure_7.png",
+    "figures/Figure_8.pdf",
+    "figures/Figure_8.png"
+  ],
+  "checks": {
+    "01_dynamic_verified_data_only": {
+      "passed": true,
+      "verified_sources_count": 30,
+      "source_hashes": {
+        "env_manifest.json": "dc70364657f52c822af1d0fe1aa50c9b5c4c9f03f8ddf48272a16c968005bbaa",
+        "geo_inventory.json": "179d6588c31b908a1c1b2063835c20572053e553fcecf9d139c8ad32d7bb2544",
+        "00_gate.json": "ee1e3e5df6d4d0c8f29ba5fe82dda04e1d1d7724c91042eb78ca3f77d252c761",
+        "01_gate.json": "9bbb09f6c1943a209eee4075b775c84164f1b32b37e2727b917e9b25f9fc4e6f",
+        "02_gate.json": "ce2b184d9b26034766968f7ff34de7402e75caaa45517b4e7e51da844f5b6c56",
+        "02_biometrics_summary.json": "36307f91dffdf7b7bf5bf3828b0eafa802b35d583e8796abe6116fab865effe0",
+        "03_ml_plant_gate.json": "63b04c5d040f5104d3c41ef8ced8adf8ea273c2ebf22f842874067796e1ee8b0",
+        "04_ml_yield_gate.json": "a45e225bbb765ed32bc98d2666aeb176b91933d937fc216f28ed9f0938939b5a",
+        "04b_ml_multiscale_gate.json": "da1feaa8ae02da4b4817fae23a41cf2dda42084055559c1ac79f1c4b410a5682",
+        "05_explain_gate.json": "b165b72b7fe5282e66b52c350e79258f222c549d0c4606fcf8e91458694f3c66",
+        "05b_tier_explain_gate.json": "630de2c08086bade53d1e76e76a35c82fca70d786c094f0862e9f4af8de3df9a",
+        "09_anova_gate.json": "929ade25a63a16f1fb73d9828c3652440bc5e0512883305d0813983c370e29b8",
+        "04c_selection_audit_gate.json": "35dd334a6edc1c492092cb8fc7e73067f980dbf9a74cab9d56d6f2f81317aee9",
+        "table_01_qc_audit.csv": "a6a4834a36f0dfc254f4da27118d3c6bf02e8e699422469b34592970bafe3c8c",
+        "table_02_architecture_summary.csv": "5f2a0232c7003b931cfe8f2d97f2abbab8418db1386b0bf3ab0b050695073fda",
+        "table_03_reml_variance.csv": "d1a47a1a5d5d4d77943f150e228f03063bb688ca06411b278457501e9f633f02",
+        "table_03b_four_level_tier_variance.csv": "0ea2f8dc47c76730f6d031da040f72ae8749345ba865adcc58dbe63f24de2c2b",
+        "table_04_harvest_decomposition.csv": "84e38774c17fbad78a2dea639ec55cdebeb6563b26c6d22ed02105ea6b0971fe",
+        "table_06_ml_plant_geometry.csv": "cc18765ec2f70f2ef2f190c2a765338a0bf124860d55cc012014af2c21d0e1a9",
+        "table_06b_plant_geometry_tier_transfer.csv": "a5f22cee94cbfe822a36306fb040f4b3d86c6f6e51ec7406d202d0696fe8e5b2",
+        "table_07_ml_yield_benchmark.csv": "f8d681ae6ab2e7799bfb7879dcd0cd48056bbedf1ea883dded257ef4cc651544",
+        "table_08_feature_ablation_permtest.csv": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69",
+        "table_09_sensitivity_eiv.csv": "92fb1bc56aaebd92224a31a7047a194265f096bac369c936a1e70037a854f474",
+        "table_10_explainability_and_residuals.csv": "c26e4f526e7685dfbc357ddb94ad95bf2e9b6db662c8e7eedbf2e9d35d08ed7a",
+        "table_13_multiscale_col36_and_tier_ml.csv": "320ce98fe48503a45fb4deded978ffae6bb30eed3b9476e830074455876014f4",
+        "table_14_tier_shap_and_block_permimp.csv": "3f32c14f5383c1a81907e132a6b7c9dbffc7222a57f3c8d9c3e3abf4a2adcc2e",
+        "table_15_nitrogen_anova_summary.csv": "c09acb85008b3984bae7145b3cf8818d1172f64b8a14fbf14649bb071f7fc5bb",
+        "table_16_nitrogen_tukey_pairwise.csv": "ca17b0a978e7c35f26b34deb0750ff5cc70a3515978ae76a98aa449d7f40be62",
+        "table_17_nested_mixed_anova.csv": "1d187885b7c4de18cc898956335f1f30c55583d5f7c67a9365ceb2b5cd720817",
+        "table_18_selection_honest_audit.csv": "0a6f427e2412f9aefebda2fca3011ef8c765bc8538ad182bc0a885f135ff1c37"
+      }
+    },
+    "02_abstract_word_limit_and_unnumbered": {
+      "passed": true,
+      "word_count": 225,
+      "limit": 250,
+      "unnumbered": true,
+      "no_citations_in_abstract": true
+    },
+    "03_keywords_count_and_word_rules": {
+      "passed": true,
+      "count": 7,
+      "keywords": [
+        "Capsicum chinense",
+        "Canopy allometry",
+        "Machine learning",
+        "Yield estimation",
+        "Model selection bias",
+        "Agricultural robotics",
+        "Morogoro"
+      ],
+      "forbidden_word_hits": []
+    },
+    "04_highlights_count_and_85char_limit": {
+      "passed": true,
+      "bullet_count": 5,
+      "max_chars": 80,
+      "lengths": [
+        74,
+        72,
+        64,
+        80,
+        77
+      ],
+      "bullets": [
+        "Phenotyped 357 plants and census-harvested 6,339 plants in a 4\u00d73 NPK RCBD.",
+        "NPK effects undetected (p = 0.969); outer corner plots yielded 68% less.",
+        "Canopy features predicted plot biomass with nested-CV R\u00b2 = 0.63.",
+        "A corner indicator alone gave R\u00b2 = 0.72; canopy added little within non-corners.",
+        "Canopy size is a coarse vigor screen, not yet a within-field yield predictor."
+      ]
+    },
+    "05_manuscript_ooxml_formatting": {
+      "passed": true,
+      "continuous_line_numbering": true,
+      "single_column": true,
+      "underline_runs": 0,
+      "strikethrough_runs": 0,
+      "inline_bold_paragraphs": [],
+      "manuscript_table_shading": 0,
+      "manuscript_vertical_borders": [],
+      "supplementary_table_shading": 0,
+      "supplementary_vertical_borders": []
+    },
+    "06_zero_bad_placeholders": {
+      "passed": true,
+      "hits_by_file": {
+        "JAFR_Manuscript.docx": [],
+        "JAFR_Highlights.docx": [],
+        "JAFR_Declaration_of_Competing_Interests.docx": [],
+        "JAFR_Cover_Letter.docx": [],
+        "JAFR_Supplementary_Material.docx": []
+      }
+    },
+    "07_exact_verbatim_metadata_and_disclaimers": {
+      "passed": true,
+      "checked_items": [
+        "title",
+        "author",
+        "affiliation",
+        "coordinates",
+        "plot_dimensions",
+        "plot_spacing",
+        "funding_fsnet",
+        "funding_twas",
+        "sponsor_role",
+        "coi_statement",
+        "map_disclaimer",
+        "coi_separate_file"
+      ],
+      "missing": [],
+      "forbidden_phrases_found": []
+    },
+    "08_citation_reference_bijection": {
+      "passed": true,
+      "recent_2023_2026_count": 10,
+      "n_references": 32,
+      "n_unique_cited": 32,
+      "ref_nums_consecutive": true,
+      "first_appearance_consecutive": true,
+      "exact_bijection": true,
+      "uncited_refs": [],
+      "missing_refs": []
+    },
+    "09_artwork_resolution_and_rules": {
+      "passed": true,
+      "graphical_abstract": {
+        "tiff": "/home/epal/Pepper Mwendokasi Phenomics/artifacts/jafr_submission/JAFR_Graphical_Abstract.tiff",
+        "pdf": "/home/epal/Pepper Mwendokasi Phenomics/artifacts/jafr_submission/JAFR_Graphical_Abstract.pdf",
+        "width_px": 3516,
+        "height_px": 1826,
+        "dpi": [
+          300.0,
+          300.0
+        ],
+        "horizontal": true,
+        "passed": true
+      },
+      "figure_1_zoomed_morogoro_only": true,
+      "figures": [
+        {
+          "figure": "Figure_1",
+          "width_px": 9309,
+          "height_px": 3309,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_2",
+          "width_px": 7132,
+          "height_px": 3129,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_3",
+          "width_px": 7989,
+          "height_px": 5589,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_4",
+          "width_px": 7630,
+          "height_px": 3189,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_5",
+          "width_px": 7054,
+          "height_px": 3190,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_6",
+          "width_px": 8229,
+          "height_px": 3429,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_7",
+          "width_px": 9669,
+          "height_px": 3189,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        },
+        {
+          "figure": "Figure_8",
+          "width_px": 7747,
+          "height_px": 3189,
+          "dpi": [
+            600.0,
+            600.0
+          ],
+          "pdf_single_page": true,
+          "no_internal_top_title": true,
+          "passed": true
+        }
+      ]
+    },
+    "10_clean_terminology_and_anova": {
+      "passed": true,
+      "forbidden_term_hits": {},
+      "anova_results_present": true
+    },
+    "11_consecutive_tables_figures_panels": {
+      "passed": true,
+      "main_tables_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "supp_tables_order": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "main_figs_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "subpanel_orders": {
+        "Fig_1": [
+          "A",
+          "B",
+          "C"
+        ],
+        "Fig_2": [
+          "A",
+          "B"
+        ],
+        "Fig_3": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "Fig_4": [
+          "A",
+          "B"
+        ],
+        "Fig_5": [
+          "A",
+          "B"
+        ],
+        "Fig_6": [
+          "A",
+          "B"
+        ],
+        "Fig_7": [
+          "A",
+          "B",
+          "C"
+        ],
+        "Fig_8": [
+          "A",
+          "B"
+        ]
+      },
+      "subpanel_violations": []
+    }
+  }
+}

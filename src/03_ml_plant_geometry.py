@@ -245,11 +245,14 @@ def evaluate_population(population, frame):
 
 
 def evaluate_loto_cross_regime(primary_frame, lopo_predictions_primary, tier_assignments):
-    """Novel Leave-One-Treatment-Tier-Out (4-fold LOTO) cross-nitrogen-regime transfer + per-tier OOF audit."""
+    """True Leave-One-NPK-Treatment-Out (4-fold LOTO across official 0, 5, 10, 15 g NPK 15-15-15)
+    AND Physical Leave-One-RCBD-Block-Out (3-fold LOBO across Bottom, Middle, Top blocks)."""
     frame = primary_frame.copy().reset_index(drop=True)
     frame["detected_tier"] = frame["plot_id"].map(lambda pid: tier_assignments[pid]["detected_tier"])
     frame["putative_N_g"] = frame["plot_id"].map(lambda pid: int(tier_assignments[pid]["putative_N_g"]))
+    frame["rcbd_block"] = frame["plot_id"].map(lambda pid: str(tier_assignments[pid]["block"]))
     tier_groups = frame["detected_tier"].to_numpy()
+    block_groups = frame["rcbd_block"].to_numpy()
     plot_groups = frame["plot_id"].to_numpy()
 
     loto_rows = []
@@ -259,6 +262,7 @@ def evaluate_loto_cross_regime(primary_frame, lopo_predictions_primary, tier_ass
             features = [task["power_x"]] if model_name == "Log-log power law" else task["features"]
             x = frame[features]
             y = frame[target]
+            # 1. 4-fold Leave-One-NPK-Treatment-Out (0, 5, 10, 15 g NPK)
             oof_pred = np.full(len(frame), np.nan, dtype=float)
             tier_fold_r2 = {}
             tier_fold_rmse = {}
@@ -277,7 +281,25 @@ def evaluate_loto_cross_regime(primary_frame, lopo_predictions_primary, tier_ass
                 tier_fold_r2[held_tier] = fm["r2"]
                 tier_fold_rmse[held_tier] = fm["rmse"]
             pooled_loto = metrics(y.to_numpy(dtype=float), oof_pred)
-            # Compare against LOPO pooled R2 and per-tier LOPO RMSE
+
+            # 2. 3-fold Physical Leave-One-RCBD-Block-Out (Bottom, Middle, Top)
+            oof_lobo = np.full(len(frame), np.nan, dtype=float)
+            blk_fold_r2 = {}
+            for train_idx, test_idx in LeaveOneGroupOut().split(frame, groups=block_groups):
+                held_blk = str(block_groups[test_idx][0])
+                inner_plots = plot_groups[train_idx]
+                inner_cv = list(GroupKFold(n_splits=4).split(frame.iloc[train_idx], groups=inner_plots))
+                search_b = GridSearchCV(
+                    pipeline_for(model_name, estimator), grid, cv=inner_cv,
+                    scoring="neg_mean_squared_error", refit=True, error_score="raise", n_jobs=1,
+                )
+                search_b.fit(x.iloc[train_idx], y.iloc[train_idx])
+                pred_b = search_b.predict(x.iloc[test_idx])
+                oof_lobo[test_idx] = pred_b
+                blk_fold_r2[held_blk] = metrics(y.iloc[test_idx].to_numpy(dtype=float), pred_b)["r2"]
+            pooled_lobo = metrics(y.to_numpy(dtype=float), oof_lobo)
+
+            # Compare against LOPO pooled R2
             lopo_sub = lopo_predictions_primary[
                 (lopo_predictions_primary["task"] == task_name) & (lopo_predictions_primary["model"] == model_name)
             ].copy()
@@ -293,12 +315,18 @@ def evaluate_loto_cross_regime(primary_frame, lopo_predictions_primary, tier_ass
                 "loto_4fold_mae": pooled_loto["mae"],
                 "loto_4fold_mape_percent": pooled_loto["mape_percent"],
                 "loto_minus_lopo_r2": pooled_loto["r2"] - lopo_pooled["r2"],
+                "lobo_3fold_r2": pooled_lobo["r2"],
+                "lobo_3fold_rmse": pooled_lobo["rmse"],
+                "lobo_minus_lopo_r2": pooled_lobo["r2"] - lopo_pooled["r2"],
                 "T1_0g_loto_r2": tier_fold_r2["T1"],
                 "T2_5g_loto_r2": tier_fold_r2["T2"],
                 "T3_10g_loto_r2": tier_fold_r2["T3"],
                 "T4_15g_loto_r2": tier_fold_r2["T4"],
                 "T1_0g_loto_rmse": tier_fold_rmse["T1"],
                 "T4_15g_loto_rmse": tier_fold_rmse["T4"],
+                "Bottom_lobo_r2": blk_fold_r2["Bottom"],
+                "Middle_lobo_r2": blk_fold_r2["Middle"],
+                "Top_lobo_r2": blk_fold_r2["Top"],
             })
     return pd.DataFrame(loto_rows)
 

@@ -532,73 +532,124 @@
   "four_tier_design": {
     "tier_assignments": {
       "PLOT_01": {
-        "tier_idx": 0,
-        "detected_tier": "T1",
-        "putative_N_g": 0
-      },
-      "PLOT_02": {
         "tier_idx": 3,
         "detected_tier": "T4",
-        "putative_N_g": 15
+        "putative_N_g": 15,
+        "npk_g": 15,
+        "block": "Bottom",
+        "symbol": "XXX",
+        "is_corner": true
+      },
+      "PLOT_02": {
+        "tier_idx": 1,
+        "detected_tier": "T2",
+        "putative_N_g": 5,
+        "npk_g": 5,
+        "block": "Bottom",
+        "symbol": "X",
+        "is_corner": false
       },
       "PLOT_03": {
         "tier_idx": 2,
         "detected_tier": "T3",
-        "putative_N_g": 10
+        "putative_N_g": 10,
+        "npk_g": 10,
+        "block": "Bottom",
+        "symbol": "XX",
+        "is_corner": false
       },
       "PLOT_04": {
         "tier_idx": 0,
         "detected_tier": "T1",
-        "putative_N_g": 0
+        "putative_N_g": 0,
+        "npk_g": 0,
+        "block": "Bottom",
+        "symbol": "-",
+        "is_corner": true
       },
       "PLOT_05": {
-        "tier_idx": 3,
-        "detected_tier": "T4",
-        "putative_N_g": 15
-      },
-      "PLOT_06": {
         "tier_idx": 2,
         "detected_tier": "T3",
-        "putative_N_g": 10
+        "putative_N_g": 10,
+        "npk_g": 10,
+        "block": "Middle",
+        "symbol": "XX",
+        "is_corner": false
+      },
+      "PLOT_06": {
+        "tier_idx": 0,
+        "detected_tier": "T1",
+        "putative_N_g": 0,
+        "npk_g": 0,
+        "block": "Middle",
+        "symbol": "-",
+        "is_corner": false
       },
       "PLOT_07": {
         "tier_idx": 3,
         "detected_tier": "T4",
-        "putative_N_g": 15
+        "putative_N_g": 15,
+        "npk_g": 15,
+        "block": "Middle",
+        "symbol": "XXX",
+        "is_corner": false
       },
       "PLOT_08": {
         "tier_idx": 1,
         "detected_tier": "T2",
-        "putative_N_g": 5
+        "putative_N_g": 5,
+        "npk_g": 5,
+        "block": "Middle",
+        "symbol": "X",
+        "is_corner": false
       },
       "PLOT_09": {
-        "tier_idx": 0,
-        "detected_tier": "T1",
-        "putative_N_g": 0
+        "tier_idx": 1,
+        "detected_tier": "T2",
+        "putative_N_g": 5,
+        "npk_g": 5,
+        "block": "Top",
+        "symbol": "X",
+        "is_corner": true
       },
       "PLOT_10": {
-        "tier_idx": 1,
-        "detected_tier": "T2",
-        "putative_N_g": 5
+        "tier_idx": 3,
+        "detected_tier": "T4",
+        "putative_N_g": 15,
+        "npk_g": 15,
+        "block": "Top",
+        "symbol": "XXX",
+        "is_corner": false
       },
       "PLOT_11": {
-        "tier_idx": 2,
-        "detected_tier": "T3",
-        "putative_N_g": 10
+        "tier_idx": 0,
+        "detected_tier": "T1",
+        "putative_N_g": 0,
+        "npk_g": 0,
+        "block": "Top",
+        "symbol": "-",
+        "is_corner": false
       },
       "PLOT_12": {
-        "tier_idx": 1,
-        "detected_tier": "T2",
-        "putative_N_g": 5
+        "tier_idx": 2,
+        "detected_tier": "T3",
+        "putative_N_g": 10,
+        "npk_g": 10,
+        "block": "Top",
+        "symbol": "XX",
+        "is_corner": true
       }
     },
     "four_level_variance_partition": [
       {
         "domain": "architecture",
         "trait": "Hs_cm",
-        "tier_share_of_plot_var_pct": 35.36882785181352,
-        "tier_percent_of_total": 14.560649643366272,
-        "replicate_plot_percent_of_total": 26.607380307673456,
+        "tier_share_of_plot_var_pct": 8.460916390556573,
+        "block_share_of_plot_var_pct": 5.333459899883073,
+        "corner_share_of_plot_var_pct": 27.456485038738847,
+        "tier_percent_of_total": 3.483192593796759,
+        "block_percent_of_total": 2.195680369010557,
+        "replicate_plot_percent_of_total": 35.48915698823241,
         "col_percent_of_total": 16.7048695679879,
         "plant_percent_of_total": 42.12710048097237,
         "total_percent_check": 100.0
@@ -606,9 +657,12 @@
       {
         "domain": "architecture",
         "trait": "Dc_cm",
-        "tier_share_of_plot_var_pct": 80.91842087824965,
-        "tier_percent_of_total": 18.216916274993412,
-        "replicate_plot_percent_of_total": 4.295777469244004,
+        "tier_share_of_plot_var_pct": 25.44817090484902,
+        "block_share_of_plot_var_pct": 33.497303418899484,
+        "corner_share_of_plot_var_pct": 43.63901870012504,
+        "tier_percent_of_total": 5.729068779318792,
+        "block_percent_of_total": 7.541145331274811,
+        "replicate_plot_percent_of_total": 9.242479633643814,
         "col_percent_of_total": 21.19386382750525,
         "plant_percent_of_total": 56.29344242825733,
         "total_percent_check": 100.0
@@ -616,9 +670,12 @@
       {
         "domain": "architecture",
         "trait": "Htot_cm",
-        "tier_share_of_plot_var_pct": 83.46779821665868,
-        "tier_percent_of_total": 21.71331227189543,
-        "replicate_plot_percent_of_total": 4.300686822143021,
+        "tier_share_of_plot_var_pct": 12.25564159136328,
+        "block_share_of_plot_var_pct": 30.933782782610113,
+        "corner_share_of_plot_var_pct": 62.33323560175646,
+        "tier_percent_of_total": 3.1881824925458435,
+        "block_percent_of_total": 8.047113972820018,
+        "replicate_plot_percent_of_total": 14.778702628672589,
         "col_percent_of_total": 19.993701398668986,
         "plant_percent_of_total": 53.99229950729255,
         "total_percent_check": 99.99999999999999
@@ -626,9 +683,12 @@
       {
         "domain": "architecture",
         "trait": "CR",
-        "tier_share_of_plot_var_pct": 55.5265577862872,
-        "tier_percent_of_total": 14.512159278492394,
-        "replicate_plot_percent_of_total": 11.623369119193203,
+        "tier_share_of_plot_var_pct": 32.31341822875996,
+        "block_share_of_plot_var_pct": 19.091170012485335,
+        "corner_share_of_plot_var_pct": 8.325618007648924,
+        "tier_percent_of_total": 8.445282597440473,
+        "block_percent_of_total": 4.989578160063542,
+        "replicate_plot_percent_of_total": 12.700667640181583,
         "col_percent_of_total": 21.988340313767775,
         "plant_percent_of_total": 51.876131288546624,
         "total_percent_check": 100.0
@@ -636,9 +696,12 @@
       {
         "domain": "architecture",
         "trait": "VW_cm",
-        "tier_share_of_plot_var_pct": 90.13545865026835,
-        "tier_percent_of_total": 30.806709031538187,
-        "replicate_plot_percent_of_total": 3.3715261412258326,
+        "tier_share_of_plot_var_pct": 5.738490748912566,
+        "block_share_of_plot_var_pct": 17.690093150816832,
+        "corner_share_of_plot_var_pct": 85.37260888334252,
+        "tier_percent_of_total": 1.961314863530644,
+        "block_percent_of_total": 6.046161639367197,
+        "replicate_plot_percent_of_total": 26.170758669866178,
         "col_percent_of_total": 11.178114503913099,
         "plant_percent_of_total": 54.64365032332287,
         "total_percent_check": 100.0
@@ -646,19 +709,25 @@
       {
         "domain": "architecture",
         "trait": "HW_cm",
-        "tier_share_of_plot_var_pct": 90.96312754385116,
-        "tier_percent_of_total": 31.261809389642302,
-        "replicate_plot_percent_of_total": 3.1057527575274135,
+        "tier_share_of_plot_var_pct": 6.36856753385378,
+        "block_share_of_plot_var_pct": 19.094411801814555,
+        "corner_share_of_plot_var_pct": 81.02023335242669,
+        "tier_percent_of_total": 2.1887214050816715,
+        "block_percent_of_total": 6.562283842625125,
+        "replicate_plot_percent_of_total": 25.61655689946292,
         "col_percent_of_total": 10.179388232763609,
         "plant_percent_of_total": 55.45304962006669,
-        "total_percent_check": 100.00000000000001
+        "total_percent_check": 100.00000000000003
       },
       {
         "domain": "architecture",
         "trait": "Ac_cm2",
-        "tier_share_of_plot_var_pct": 89.7842740462667,
-        "tier_percent_of_total": 30.306619163476782,
-        "replicate_plot_percent_of_total": 3.4483111797362067,
+        "tier_share_of_plot_var_pct": 6.3932458766086455,
+        "block_share_of_plot_var_pct": 18.389784266583792,
+        "corner_share_of_plot_var_pct": 81.4257506021141,
+        "tier_percent_of_total": 2.158035692319585,
+        "block_percent_of_total": 6.207458869452501,
+        "replicate_plot_percent_of_total": 25.389435781440906,
         "col_percent_of_total": 14.782262684362005,
         "plant_percent_of_total": 51.462806972425014,
         "total_percent_check": 100.0
@@ -666,9 +735,12 @@
       {
         "domain": "architecture",
         "trait": "Vc_L",
-        "tier_share_of_plot_var_pct": 90.37896038740382,
-        "tier_percent_of_total": 27.59237812575639,
-        "replicate_plot_percent_of_total": 2.9372694907722425,
+        "tier_share_of_plot_var_pct": 12.185578385952404,
+        "block_share_of_plot_var_pct": 25.473188627082944,
+        "corner_share_of_plot_var_pct": 69.00613460060897,
+        "tier_percent_of_total": 3.7202141412671463,
+        "block_percent_of_total": 7.77687472454207,
+        "replicate_plot_percent_of_total": 19.032558750719417,
         "col_percent_of_total": 21.40265813862837,
         "plant_percent_of_total": 48.06769424484299,
         "total_percent_check": 100.0
@@ -676,9 +748,12 @@
       {
         "domain": "architecture",
         "trait": "ln(Htot_cm)",
-        "tier_share_of_plot_var_pct": 85.64982658788911,
-        "tier_percent_of_total": 22.215721240343893,
-        "replicate_plot_percent_of_total": 3.7221260681353012,
+        "tier_share_of_plot_var_pct": 11.096825016880263,
+        "block_share_of_plot_var_pct": 29.55003096871758,
+        "corner_share_of_plot_var_pct": 65.79620683320923,
+        "tier_percent_of_total": 2.8782775289675233,
+        "block_percent_of_total": 7.664641912274281,
+        "replicate_plot_percent_of_total": 15.394927867237392,
         "col_percent_of_total": 20.013582879521362,
         "plant_percent_of_total": 54.04856981199945,
         "total_percent_check": 100.0
@@ -686,9 +761,12 @@
       {
         "domain": "architecture",
         "trait": "ln(Ac_cm2)",
-        "tier_share_of_plot_var_pct": 91.81404154859909,
-        "tier_percent_of_total": 36.20262769357721,
-        "replicate_plot_percent_of_total": 3.2277547217469245,
+        "tier_share_of_plot_var_pct": 5.750882714918984,
+        "block_share_of_plot_var_pct": 18.487201638955185,
+        "corner_share_of_plot_var_pct": 84.72553936085338,
+        "tier_percent_of_total": 2.2675950467493307,
+        "block_percent_of_total": 7.289574304132102,
+        "replicate_plot_percent_of_total": 29.87321306444271,
         "col_percent_of_total": 8.290629271102283,
         "plant_percent_of_total": 52.27898831357357,
         "total_percent_check": 100.0
@@ -696,9 +774,12 @@
       {
         "domain": "architecture",
         "trait": "ln(Vc_L)",
-        "tier_share_of_plot_var_pct": 94.64401872030366,
-        "tier_percent_of_total": 36.209379474536995,
-        "replicate_plot_percent_of_total": 2.049117960514461,
+        "tier_share_of_plot_var_pct": 9.434293067110024,
+        "block_share_of_plot_var_pct": 22.668958530971903,
+        "corner_share_of_plot_var_pct": 76.92951121542808,
+        "tier_percent_of_total": 3.6094187710955254,
+        "block_percent_of_total": 8.672802918124763,
+        "replicate_plot_percent_of_total": 25.976275745831163,
         "col_percent_of_total": 12.834389264769548,
         "plant_percent_of_total": 48.90711330017899,
         "total_percent_check": 100.0
@@ -706,9 +787,12 @@
       {
         "domain": "harvest_census",
         "trait": "ln(weight_per_plant_g)",
-        "tier_share_of_plot_var_pct": 78.92205836777046,
-        "tier_percent_of_total": 55.62456938590226,
-        "replicate_plot_percent_of_total": 14.855814091548654,
+        "tier_share_of_plot_var_pct": 5.106663023967091,
+        "block_share_of_plot_var_pct": 16.588722188939904,
+        "corner_share_of_plot_var_pct": 76.70886769859386,
+        "tier_percent_of_total": 3.599195682193197,
+        "block_percent_of_total": 11.691795012773834,
+        "replicate_plot_percent_of_total": 55.18939278248388,
         "col_percent_of_total": 29.519616522549086,
         "plant_percent_of_total": 0.0,
         "total_percent_check": 100.0
@@ -716,9 +800,12 @@
       {
         "domain": "harvest_census",
         "trait": "ln(fruits_per_plant)",
-        "tier_share_of_plot_var_pct": 65.23430308208201,
-        "tier_percent_of_total": 44.082574624614296,
-        "replicate_plot_percent_of_total": 23.49318313146499,
+        "tier_share_of_plot_var_pct": 8.612568100594206,
+        "block_share_of_plot_var_pct": 23.469930061578665,
+        "corner_share_of_plot_var_pct": 61.26968760805899,
+        "tier_percent_of_total": 5.820008156234899,
+        "block_percent_of_total": 15.85998308393363,
+        "replicate_plot_percent_of_total": 45.89576651591075,
         "col_percent_of_total": 32.424242243920716,
         "plant_percent_of_total": 0.0,
         "total_percent_check": 100.0
@@ -726,9 +813,12 @@
       {
         "domain": "harvest_census",
         "trait": "ln(mean_fruit_weight_g)",
-        "tier_share_of_plot_var_pct": 21.864249494807513,
-        "tier_percent_of_total": 8.701601284682061,
-        "replicate_plot_percent_of_total": 31.096706389901428,
+        "tier_share_of_plot_var_pct": 12.06917116257029,
+        "block_share_of_plot_var_pct": 7.046089837820457,
+        "corner_share_of_plot_var_pct": 25.979086181200778,
+        "tier_percent_of_total": 4.803325873051829,
+        "block_percent_of_total": 2.8042245126833465,
+        "replicate_plot_percent_of_total": 32.19075728884832,
         "col_percent_of_total": 60.20169232541651,
         "plant_percent_of_total": 0.0,
         "total_percent_check": 100.0
@@ -736,28 +826,40 @@
     ],
     "within_tier_isotropy": {
       "T1": {
-        "n_plants": 90,
-        "median_CAR": 0.9539682539682539,
-        "paired_t_pvalue": 0.008947996335191132,
-        "pearson_r": 0.7251621243329428
-      },
-      "T2": {
         "n_plants": 88,
         "median_CAR": 1.0,
-        "paired_t_pvalue": 0.9532007920315948,
-        "pearson_r": 0.6741545612721397
+        "paired_t_pvalue": 0.7736094313554672,
+        "pearson_r": 0.8247861144873436
+      },
+      "T2": {
+        "n_plants": 90,
+        "median_CAR": 1.0,
+        "paired_t_pvalue": 0.778581084283169,
+        "pearson_r": 0.832320398809144
       },
       "T3": {
-        "n_plants": 89,
-        "median_CAR": 1.0303030303030303,
-        "paired_t_pvalue": 0.15853851035492564,
-        "pearson_r": 0.7647624305668255
+        "n_plants": 88,
+        "median_CAR": 1.0,
+        "paired_t_pvalue": 0.431814163944074,
+        "pearson_r": 0.7982133565074212
       },
       "T4": {
-        "n_plants": 90,
-        "median_CAR": 1.0142424242424242,
-        "paired_t_pvalue": 0.3026909036940177,
-        "pearson_r": 0.7588050243746814
+        "n_plants": 91,
+        "median_CAR": 0.9838709677419355,
+        "paired_t_pvalue": 0.5848005733527096,
+        "pearson_r": 0.8226785069039213
+      },
+      "corner": {
+        "n_plants": 118,
+        "median_CAR": 0.9565217391304348,
+        "paired_t_pvalue": 0.008442884122160724,
+        "pearson_r": 0.701228928141655
+      },
+      "non_corner": {
+        "n_plants": 239,
+        "median_CAR": 1.0135135135135136,
+        "paired_t_pvalue": 0.07300505068138187,
+        "pearson_r": 0.7545229782406487
       }
     }
   },
@@ -777,7 +879,7 @@
   },
   "methods_and_interpretation": {
     "populations": "Primary excludes Hs > 45 cm; sensitivity_all_plants includes that plant; sensitivity_excluding_PLOT_01 uses primary plants and removes PLOT_01 from both datasets.",
-    "isotropy": "Two-sided paired t-test and Wilcoxon compare VW minus HW. Pearson and Spearman are plant-level correlations. Evaluated both overall and within each of the 4 detected nitrogen-response tiers (3 plot replicates per tier).",
+    "isotropy": "Two-sided paired t-test and Wilcoxon compare VW minus HW. Pearson and Spearman are plant-level correlations. Evaluated both overall, within each official RCBD NPK (15-15-15) rate (0, 5, 10, 15 g/plant), and for corner vs. non-corner plots.",
     "nested_reml": "Intercept-only Gaussian REML uses plot-block Cholesky covariance V=plot*J+row*ZZ'+plant*I, jointly optimizing nonnegative variance components. Row groups correspond 1-to-1 to the verified Col NO index shared between the dimension workbook (3 randomly sampled columns per plot) and Harvest 01 (all columns). Plot-mean reliability is plot/(plot+row/3+plant/30). Four-level decomposition further splits plot variance into between-tier (4 putative N treatments) vs replicate-within-tier.",
     "harvest": "Columns (Col NO) are unweighted census units, not individual plants. Variance identities use sample covariances with n-1 at each separate scale: all columns, within-plot demeaned columns, and equally weighted plot means. Mundlak separates within-plot count-size trade-offs from between-plot vigor.",
     "orientation": "Harvest Col NO is confirmed to be the exact same physical column index as Row 2 COL NO in plant dimensions (3 randomly chosen columns per plot vs all harvested columns). Legacy reversal comparison is retained for archival transparency.",
@@ -830,7 +932,7 @@
     "four_level_tier_variance_closure": {
       "passed": true,
       "traits_decomposed": 14,
-      "max_percent_sum_error": 1.4210854715202004e-14
+      "max_percent_sum_error": 2.842170943040401e-14
     }
   }
 }

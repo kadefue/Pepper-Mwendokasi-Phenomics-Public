@@ -31,6 +31,7 @@ GATE_NAMES = {
     "00": "00_gate.json", "01": "01_gate.json", "02": "02_gate.json",
     "03": "03_ml_plant_gate.json", "04": "04_ml_yield_gate.json",
     "04b": "04b_ml_multiscale_gate.json",
+    "04c": "04c_selection_audit_gate.json",
     "05": "05_explain_gate.json", "05b": "05b_tier_explain_gate.json",
     "06": "06_figures_gate.json", "08_treat": "08_treatment_and_col_audit.json",
 }
@@ -302,7 +303,7 @@ def manuscript(gates, geo, biometrics, tables, checks, publication_ready):
     col_rep = treat_audit["col_no_linkage"]["representativeness"]
     b_block = gates["04b"]["checks"]["replicate_balanced_3fold_complete"]["best_block_transfer_W"]
     b_col36 = gates["04b"]["checks"]["col36_lopo_complete"]["best_col36_plot_agg_W"]
-    b_clf = gates["04b"]["checks"]["taskC_preharvest_tier_clf_complete"]["best_classifier"]
+    b_clf = gates["04b"]["checks"]["taskC_preharvest_npk_clf_complete"]["best_npk_classifier"]
     loto_best = gates["03"]["checks"]["loto_cross_regime_transfer"]
     tier_var_ac = next(
         r for r in biometrics["four_tier_design"]["four_level_variance_partition"]
@@ -480,7 +481,10 @@ def main(baseline_path=None):
         tables, table_check = audit_tables()
         figure_check = audit_figures(figure_module)
         running = active_yield_processes()
-        statuses = {stage: {"status": value.get("status"), "passed": value.get("passed")}
+        # Stage gates record their outcome in the boolean "passed"; only some also write a literal
+        # "status". Derive the literal status from "passed" when absent instead of failing on schema.
+        statuses = {stage: {"status": value.get("status") or ("PASSED" if value.get("passed") is True else "FAILED"),
+                            "passed": value.get("passed")}
                     for stage, value in gates.items()}
         gate["checks"]["literal_stage_statuses"] = {
             "passed": all(item["status"] == "PASSED" for item in statuses.values()), "stages": statuses}

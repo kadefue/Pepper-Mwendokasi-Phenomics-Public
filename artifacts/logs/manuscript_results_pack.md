@@ -1,6 +1,6 @@
 # Manuscript results pack — PROVISIONAL, NOT PUBLICATION-READY
 
-The upstream gate and full-rerun requirements are not yet all satisfied. This is an automatically generated snapshot, not a verified final manuscript. Stage 04 is actively updating results. Stage gates: 00: MISSING (passed=True), 01: MISSING (passed=True), 02: MISSING (passed=True), 03: MISSING (passed=True), 04: MISSING (passed=False), 04b: MISSING (passed=True), 05: MISSING (passed=True), 05b: MISSING (passed=True), 06: MISSING (passed=False), 08_treat: MISSING (passed=True).
+The upstream gate and full-rerun requirements are not yet all satisfied. This is an automatically generated snapshot, not a verified final manuscript. Stage gates: 00: MISSING (passed=True), 01: MISSING (passed=True), 02: MISSING (passed=True), 03: MISSING (passed=True), 04: MISSING (passed=True), 04b: MISSING (passed=True), 04c: MISSING (passed=True), 05: MISSING (passed=True), 05b: MISSING (passed=True), 06: MISSING (passed=True), 08_treat: MISSING (passed=True).
 If upstream results change, regenerate this pack.
 Numerical model and table results are read from the saved verified CSVs; biometric and
 study-location values are read from JSON logs; campaign metadata comes from AGENTS.md.
@@ -13,9 +13,9 @@ study-location values are read from JSON logs; campaign metadata comes from AGEN
 
 ## Structured abstract
 
-**Background:** Canopy measurements may support pre-harvest productivity estimates without depth sensors. **Methods:** In Morogoro, Tanzania, 357 architectural observations and a census of 6,339 plants across 12 plots were analysed with nested leave-one-plot-out validation. **Results:** The best biomass model, PLSRegression using F2_Canopy2D, achieved R²=0.795443, RMSE=12.289962 g/plant, and permutation p empirical 0 (0/1000); plus-one 0.000999001. The best height-only and 3D models achieved R²=0.683222 and 0.721722, respectively. The best fruit-count model achieved R²=0.512155 (permutation p empirical 0.004 (4/1000); plus-one 0.004995); the best fruit-mass model achieved R²=0.273520 (permutation p pending). **Conclusions:** Canopy-based plot estimates are exploratory; selection, site and harvest limitations preclude claims of validated robotic deployment.
+**Background:** Canopy measurements may support pre-harvest productivity estimates without depth sensors. **Methods:** In Morogoro, Tanzania, 357 architectural observations and a census of 6,339 plants across 12 plots were analysed with nested leave-one-plot-out validation. **Results:** The best biomass model, PLSRegression using F2_Canopy2D, achieved R²=0.795443, RMSE=12.289962 g/plant, and permutation p empirical 0 (0/1000); plus-one 0.000999001. The best height-only and 3D models achieved R²=0.683222 and 0.721722, respectively. The best fruit-count model achieved R²=0.512155 (permutation p empirical 0.004 (4/1000); plus-one 0.004995); the best fruit-mass model achieved R²=0.273520 (permutation p empirical 0.021 (21/1000); plus-one 0.021978). **Conclusions:** Canopy-based plot estimates are exploratory; selection, site and harvest limitations preclude claims of validated robotic deployment.
 
-Word count: 109.
+Word count: 113.
 
 ## Materials and methods
 
@@ -86,7 +86,7 @@ for singleton test folds ([Table 10](../tables/table_10_explainability_and_resid
   0.795443, 3D
   0.721722, and distributional
   0.729620. The primary winner's exploratory
-  permutation p was empirical 0 (0/1000); plus-one 0.000999001; secondary-target tests are empirical 0.004 (4/1000); plus-one 0.004995 and pending
+  permutation p was empirical 0 (0/1000); plus-one 0.000999001; secondary-target tests are empirical 0.004 (4/1000); plus-one 0.004995 and empirical 0.021 (21/1000); plus-one 0.021978
   ([Table 8](../tables/table_08_feature_ablation_permtest.csv); [Figure 6](../figures/fig_06_ml_parity_uncertainty_and_permutation.pdf)).
 - **Sensitivity and explanations.** The area allometry's naive exponent was
   1.65082, versus reliability-adjusted 1.83948
@@ -103,7 +103,7 @@ for singleton test folds ([Table 10](../tables/table_10_explainability_and_resid
   (24.7% of 146 columns; plot-level representativeness r=0.855,
   paired t p=0.9512; 36-column ln(Ac) vs ln(W) r=0.703;
   [Table 11](../tables/table_11_col_no_linkage_audit.csv)).
-  Four-level variance decomposition showed 91.8%
+  Four-level variance decomposition showed 5.8%
   of between-plot ln(Ac) variance was absorbed by four balanced 3-replicate response tiers
   ([Table 3b](../tables/table_03b_four_level_tier_variance.csv);
   [Table 12](../tables/table_12_treatment_detection_4x3.csv); [Figure 8](../figures/fig_08_col_linkage_and_treatment_detection.pdf)).
@@ -112,10 +112,10 @@ for singleton test folds ([Table 10](../tables/table_10_explainability_and_resid
   retained R²=0.8901 (ΔR²=-0.0019;
   [Table 6b](../tables/table_06b_plant_geometry_tier_transfer.csv)).
   Across all 216 exact replicate-balanced 3-fold splits of the 4 × 3 design,
-  PLSRegression / F2_Canopy2D achieved mean R²=0.8176 ± 0.0146
-  (RMSE=11.59 g/plant); plot-aggregated 36-Col LOPO reached
-  R²=0.7271; pre-harvest N-tier classification (LDA / F3_Canopy3D)
-  reached 75.0% exact accuracy and 91.7% within ±1 tier
+  PLSRegression / F2_Canopy2D achieved mean R²=0.7640 ± 0.0603
+  (RMSE=13.10 g/plant); plot-aggregated 36-Col LOPO reached
+  R²=0.7271; pre-harvest N-tier classification (LDA / F4_CanopyDist)
+  reached 25.0% exact accuracy and 33.3% within ±1 tier
   ([Table 13](../tables/table_13_multiscale_col36_and_tier_ml.csv);
   [Table 14](../tables/table_14_tier_shap_and_block_permimp.csv)).
 

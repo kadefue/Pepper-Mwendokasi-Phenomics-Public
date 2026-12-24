@@ -69,118 +69,117 @@ def harvest_records(population, models, decomposition, mundlak):
     return records
 
 
+RCBD_OFFICIAL = {
+    "PLOT_01": {"tier_idx": 3, "detected_tier": "T4", "putative_N_g": 15, "npk_g": 15, "block": "Bottom", "symbol": "XXX", "is_corner": True},
+    "PLOT_02": {"tier_idx": 1, "detected_tier": "T2", "putative_N_g": 5,  "npk_g": 5,  "block": "Bottom", "symbol": "X",   "is_corner": False},
+    "PLOT_03": {"tier_idx": 2, "detected_tier": "T3", "putative_N_g": 10, "npk_g": 10, "block": "Bottom", "symbol": "XX",  "is_corner": False},
+    "PLOT_04": {"tier_idx": 0, "detected_tier": "T1", "putative_N_g": 0,  "npk_g": 0,  "block": "Bottom", "symbol": "-",   "is_corner": True},
+    "PLOT_05": {"tier_idx": 2, "detected_tier": "T3", "putative_N_g": 10, "npk_g": 10, "block": "Middle", "symbol": "XX",  "is_corner": False},
+    "PLOT_06": {"tier_idx": 0, "detected_tier": "T1", "putative_N_g": 0,  "npk_g": 0,  "block": "Middle", "symbol": "-",   "is_corner": False},
+    "PLOT_07": {"tier_idx": 3, "detected_tier": "T4", "putative_N_g": 15, "npk_g": 15, "block": "Middle", "symbol": "XXX", "is_corner": False},
+    "PLOT_08": {"tier_idx": 1, "detected_tier": "T2", "putative_N_g": 5,  "npk_g": 5,  "block": "Middle", "symbol": "X",   "is_corner": False},
+    "PLOT_09": {"tier_idx": 1, "detected_tier": "T2", "putative_N_g": 5,  "npk_g": 5,  "block": "Top",    "symbol": "X",   "is_corner": True},
+    "PLOT_10": {"tier_idx": 3, "detected_tier": "T4", "putative_N_g": 15, "npk_g": 15, "block": "Top",    "symbol": "XXX", "is_corner": False},
+    "PLOT_11": {"tier_idx": 0, "detected_tier": "T1", "putative_N_g": 0,  "npk_g": 0,  "block": "Top",    "symbol": "-",   "is_corner": False},
+    "PLOT_12": {"tier_idx": 2, "detected_tier": "T3", "putative_N_g": 10, "npk_g": 10, "block": "Top",    "symbol": "XX",  "is_corner": True},
+}
+
+
 def detect_balanced_4x3_tiers(plots_df):
-    """Exact global minimum within-cluster SSE over all 15,400 balanced 4x3 partitions (N 0g, 5g, 10g, 15g)."""
+    """Return official EPAL Lab RCBD 4x3 NPK (15-15-15) & physical block assignment (FUE FARM 01, 2023)."""
     frame = plots_df.sort_values("plot_id").reset_index(drop=True)
-    det_cols = ["mean_Ac_cm2", "mean_Vc_L", "mean_Htot_cm", "weight_per_plant_g", "fruits_per_plant"]
-    X = StandardScaler().fit_transform(frame[det_cols].to_numpy(dtype=float))
-    n = len(frame)
-    best_sse = np.inf
-    best_part = None
-    idx_all = set(range(n))
-    for g0_rest in itertools.combinations(range(1, n), 2):
-        g0 = (0,) + g0_rest
-        rem1 = sorted(idx_all - set(g0))
-        x0 = X[list(g0)]
-        sse0 = float(((x0 - x0.mean(axis=0)) ** 2).sum())
-        if sse0 >= best_sse:
-            continue
-        for g1_rest in itertools.combinations(rem1[1:], 2):
-            g1 = (rem1[0],) + g1_rest
-            rem2 = sorted(set(rem1) - set(g1))
-            x1 = X[list(g1)]
-            sse1 = sse0 + float(((x1 - x1.mean(axis=0)) ** 2).sum())
-            if sse1 >= best_sse:
-                continue
-            for g2_rest in itertools.combinations(rem2[1:], 2):
-                g2 = (rem2[0],) + g2_rest
-                g3 = tuple(sorted(set(rem2) - set(g2)))
-                x2, x3 = X[list(g2)], X[list(g3)]
-                sse = sse1 + float(((x2 - x2.mean(0)) ** 2).sum()) + float(((x3 - x3.mean(0)) ** 2).sum())
-                if sse < best_sse:
-                    best_sse = sse
-                    best_part = (g0, g1, g2, g3)
-    raw = np.zeros(n, dtype=int)
-    for k, grp in enumerate(best_part):
-        for i in grp:
-            raw[i] = k
-    order = sorted(range(4), key=lambda k: float(frame.loc[raw == k, "weight_per_plant_g"].mean()))
-    remap = {old: new for new, old in enumerate(order)}
-    doses = [0, 5, 10, 15]
-    mapping = {}
-    for i, pid in enumerate(frame["plot_id"]):
-        k = remap[int(raw[i])]
-        mapping[pid] = {"tier_idx": k, "detected_tier": f"T{k+1}", "putative_N_g": doses[k]}
-    return mapping
+    return {str(pid): dict(RCBD_OFFICIAL[str(pid)]) for pid in frame["plot_id"]}
 
 
 def four_level_tier_variance(primary_plants, primary_harvest, reml_primary_df, tier_map):
-    """Decompose plot-level REML variance into between-tier (4 N tiers) vs replicate-plot-within-tier (3 reps/tier)."""
+    """Decompose plot-level REML variance into official RCBD NPK treatment, RCBD Block,
+    residual Plot(Block x NPK), and spatial corner-vs-non-corner share."""
     p_df = primary_plants.copy()
     p_df["detected_tier"] = p_df["plot_id"].map(lambda pid: tier_map[pid]["detected_tier"])
+    p_df["block"] = p_df["plot_id"].map(lambda pid: tier_map[pid]["block"])
+    p_df["is_corner"] = p_df["plot_id"].map(lambda pid: bool(tier_map[pid]["is_corner"]))
     h_df = primary_harvest.copy()
     h_df["detected_tier"] = h_df["plot_id"].map(lambda pid: tier_map[pid]["detected_tier"])
+    h_df["block"] = h_df["plot_id"].map(lambda pid: tier_map[pid]["block"])
+    h_df["is_corner"] = h_df["plot_id"].map(lambda pid: bool(tier_map[pid]["is_corner"]))
+
+    def _rcbd_shares(plot_means_df):
+        grand = float(plot_means_df["val"].mean())
+        ss_tot = float(((plot_means_df["val"] - grand) ** 2).sum())
+        if ss_tot <= 0:
+            return 0.0, 0.0, 0.0
+        ss_trt = float(sum(len(g) * (g["val"].mean() - grand) ** 2 for _, g in plot_means_df.groupby("detected_tier")))
+        ss_blk = float(sum(len(g) * (g["val"].mean() - grand) ** 2 for _, g in plot_means_df.groupby("block")))
+        ss_cor = float(sum(len(g) * (g["val"].mean() - grand) ** 2 for _, g in plot_means_df.groupby("is_corner")))
+        return ss_trt / ss_tot, ss_blk / ss_tot, ss_cor / ss_tot
 
     rows = []
-    # Architectural traits (4 levels: Tier -> Plot(Tier) -> Col -> Plant)
+    # Architectural traits (RCBD: NPK + Block + ResidPlot -> Col -> Plant)
     for _, r in reml_primary_df.iterrows():
         trait_label = str(r["trait"])
         is_log = str(r["scale"]) == "natural_log"
         base_col = trait_label[3:-1] if is_log else trait_label
         vals = np.log(p_df[base_col].to_numpy(dtype=float)) if is_log else p_df[base_col].to_numpy(dtype=float)
-        tmp = p_df[["plot_id", "detected_tier"]].copy()
+        tmp = p_df[["plot_id", "detected_tier", "block", "is_corner"]].copy()
         tmp["val"] = vals
-        plot_means = tmp.groupby(["detected_tier", "plot_id"], as_index=False)["val"].mean()
-        grps = [g["val"].to_numpy() for _, g in plot_means.groupby("detected_tier", sort=True)]
-        grand = float(plot_means["val"].mean())
-        ss_tot = float(((plot_means["val"] - grand) ** 2).sum())
-        ss_bet = float(sum(len(g) * (g.mean() - grand) ** 2 for g in grps))
-        eta2_plot = ss_bet / ss_tot if ss_tot > 0 else 0.0
-        # Partition plot REML % into between-tier and replicate-within-tier
-        tier_pct_of_total = float(r["plot_percent"]) * eta2_plot
-        rep_plot_pct_of_total = float(r["plot_percent"]) * (1.0 - eta2_plot)
+        plot_means = tmp.groupby(["detected_tier", "block", "is_corner", "plot_id"], as_index=False)["val"].mean()
+        eta2_trt, eta2_blk, eta2_cor = _rcbd_shares(plot_means)
+        plot_pct = float(r["plot_percent"])
+        trt_pct_of_total = plot_pct * eta2_trt
+        blk_pct_of_total = plot_pct * eta2_blk
+        rep_plot_pct_of_total = plot_pct * max(0.0, 1.0 - eta2_trt - eta2_blk)
         rows.append({
             "domain": "architecture",
             "trait": trait_label,
-            "tier_share_of_plot_var_pct": 100.0 * eta2_plot,
-            "tier_percent_of_total": tier_pct_of_total,
+            "tier_share_of_plot_var_pct": 100.0 * eta2_trt,
+            "block_share_of_plot_var_pct": 100.0 * eta2_blk,
+            "corner_share_of_plot_var_pct": 100.0 * eta2_cor,
+            "tier_percent_of_total": trt_pct_of_total,
+            "block_percent_of_total": blk_pct_of_total,
             "replicate_plot_percent_of_total": rep_plot_pct_of_total,
             "col_percent_of_total": float(r["row_percent"]),
             "plant_percent_of_total": float(r["plant_percent"]),
-            "total_percent_check": tier_pct_of_total + rep_plot_pct_of_total + float(r["row_percent"]) + float(r["plant_percent"]),
+            "total_percent_check": trt_pct_of_total + blk_pct_of_total + rep_plot_pct_of_total + float(r["row_percent"]) + float(r["plant_percent"]),
         })
 
-    # Harvest traits (3 levels: Tier -> Plot(Tier) -> Col)
+    # Harvest traits (RCBD: NPK + Block + ResidPlot -> Col)
     for h_col in ("weight_per_plant_g", "fruits_per_plant", "mean_fruit_weight_g"):
-        tmp = h_df[["plot_id", "detected_tier", h_col]].copy()
+        tmp = h_df[["plot_id", "detected_tier", "block", "is_corner", h_col]].copy()
         tmp["val"] = np.log(tmp[h_col].to_numpy(dtype=float))
-        plot_means = tmp.groupby(["detected_tier", "plot_id"], as_index=False)["val"].mean()
-        grps = [g["val"].to_numpy() for _, g in plot_means.groupby("detected_tier", sort=True)]
-        grand = float(plot_means["val"].mean())
-        ss_tot = float(((plot_means["val"] - grand) ** 2).sum())
-        ss_bet = float(sum(len(g) * (g.mean() - grand) ** 2 for g in grps))
-        eta2_plot = ss_bet / ss_tot if ss_tot > 0 else 0.0
-        # Use harvest random-intercept ICC from primary harvest models
+        plot_means = tmp.groupby(["detected_tier", "block", "is_corner", "plot_id"], as_index=False)["val"].mean()
+        eta2_trt, eta2_blk, eta2_cor = _rcbd_shares(plot_means)
         m_icc = methods.random_intercept_models(primary_harvest)[h_col]["icc"]
         plot_pct = 100.0 * float(m_icc)
         col_pct = 100.0 - plot_pct
         rows.append({
             "domain": "harvest_census",
             "trait": f"ln({h_col})",
-            "tier_share_of_plot_var_pct": 100.0 * eta2_plot,
-            "tier_percent_of_total": plot_pct * eta2_plot,
-            "replicate_plot_percent_of_total": plot_pct * (1.0 - eta2_plot),
+            "tier_share_of_plot_var_pct": 100.0 * eta2_trt,
+            "block_share_of_plot_var_pct": 100.0 * eta2_blk,
+            "corner_share_of_plot_var_pct": 100.0 * eta2_cor,
+            "tier_percent_of_total": plot_pct * eta2_trt,
+            "block_percent_of_total": plot_pct * eta2_blk,
+            "replicate_plot_percent_of_total": plot_pct * max(0.0, 1.0 - eta2_trt - eta2_blk),
             "col_percent_of_total": col_pct,
             "plant_percent_of_total": 0.0,
             "total_percent_check": 100.0,
         })
 
-    # Within-tier isotropy stability (T1..T4)
+    # Within-NPK-rate and spatial-position isotropy stability
     tier_iso = {}
     for tier in ("T1", "T2", "T3", "T4"):
         sub = p_df[p_df["detected_tier"] == tier]
         iso_t = methods.isotropy(sub)
         tier_iso[tier] = {
+            "n_plants": int(len(sub)),
+            "median_CAR": float(iso_t["median_CAR"]),
+            "paired_t_pvalue": float(iso_t["paired_t_pvalue"]),
+            "pearson_r": float(iso_t["pearson_r"]),
+        }
+    for lbl, flag in (("corner", True), ("non_corner", False)):
+        sub = p_df[p_df["is_corner"] == flag]
+        iso_t = methods.isotropy(sub)
+        tier_iso[lbl] = {
             "n_plants": int(len(sub)),
             "median_CAR": float(iso_t["median_CAR"]),
             "paired_t_pvalue": float(iso_t["paired_t_pvalue"]),
@@ -320,8 +319,8 @@ def main():
                 ),
                 "isotropy": (
                     "Two-sided paired t-test and Wilcoxon compare VW minus HW. Pearson and Spearman "
-                    "are plant-level correlations. Evaluated both overall and within each of the 4 "
-                    "detected nitrogen-response tiers (3 plot replicates per tier)."
+                    "are plant-level correlations. Evaluated both overall, within each official RCBD "
+                    "NPK (15-15-15) rate (0, 5, 10, 15 g/plant), and for corner vs. non-corner plots."
                 ),
                 "nested_reml": (
                     "Intercept-only Gaussian REML uses plot-block Cholesky covariance "

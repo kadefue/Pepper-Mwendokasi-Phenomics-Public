@@ -2,7 +2,7 @@
   "stage": "05b_tier_explainability_and_block_permimp",
   "passed": true,
   "seed": 42,
-  "f2_pls_shap_max_additivity_error": 1.4210854715202004e-14,
+  "f2_pls_shap_max_additivity_error": 5.343281372915953e-12,
   "block_perm_repeats": 50,
   "balanced_test_fold_size": 4,
   "rows": 32

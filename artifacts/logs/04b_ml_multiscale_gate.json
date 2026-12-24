@@ -1,5 +1,5 @@
 {
-  "stage": "04b_ml_yield_multiscale_and_tiers",
+  "stage": "04b_ml_yield_multiscale_and_rcbd",
   "passed": true,
   "seed": 42,
   "checks": {
@@ -36,6 +36,260 @@
         "extra_metric": null
       }
     },
+    "physical_rcbd_lobo_complete": {
+      "passed": true,
+      "best_physical_lobo_W": {
+        "analysis": "physical_rcbd_3fold_lobo_cv",
+        "target": "weight_per_plant_g",
+        "feature_set": "F2_Canopy2D",
+        "model": "PLSRegression",
+        "target_space": "native",
+        "n_units": 12,
+        "oof_r2": 0.8335285268114301,
+        "oof_rmse": 11.086983144044213,
+        "oof_mae": 9.678556021623583,
+        "pearson_r": 0.9131520814436083,
+        "plot_agg_r2": 0.6560411293418413,
+        "plot_agg_rmse": 0.3325240722315271,
+        "extra_metric": 4.03111442604455
+      },
+      "fold_details": {
+        "F2_Canopy2D__PLSRegression": {
+          "pooled_r2": 0.8335285268114301,
+          "pooled_rmse": 11.086983144044213,
+          "pooled_mae": 9.678556021623583,
+          "fold_r2_mean": 0.6560411293418413,
+          "fold_r2_sd": 0.3325240722315271,
+          "fold_rmse_mean": 10.587159182664513,
+          "fold_rmse_sd": 4.03111442604455,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.9654248770463542,
+              "rmse": 6.178688231974497,
+              "mae": 5.353410624805342
+            },
+            "Middle": {
+              "r2": 0.30441390796235557,
+              "rmse": 14.085195811029637,
+              "mae": 12.710757437049832
+            },
+            "Top": {
+              "r2": 0.6982846030168143,
+              "rmse": 11.497593504989405,
+              "mae": 10.971500003015574
+            }
+          }
+        },
+        "F2_Canopy2D__ElasticNet": {
+          "pooled_r2": 0.8115177523572215,
+          "pooled_rmse": 11.797193473209214,
+          "pooled_mae": 10.762111763418183,
+          "fold_r2_mean": 0.6618757517118937,
+          "fold_r2_sd": 0.284318310542342,
+          "fold_rmse_mean": 11.71136295067807,
+          "fold_rmse_sd": 1.7397205300630065,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.8896106332520163,
+              "rmse": 11.040227843730278,
+              "mae": 10.220607870358577
+            },
+            "Middle": {
+              "r2": 0.34321690607560906,
+              "rmse": 13.686689868781222,
+              "mae": 12.083707757299608
+            },
+            "Top": {
+              "r2": 0.7527997158080556,
+              "rmse": 10.407171139522712,
+              "mae": 9.982019662596365
+            }
+          }
+        },
+        "F2_Canopy2D__Ridge": {
+          "pooled_r2": 0.7867146661783202,
+          "pooled_rmse": 12.549429187968952,
+          "pooled_mae": 11.285520962634445,
+          "fold_r2_mean": 0.6422693604567421,
+          "fold_r2_sd": 0.27112897740157477,
+          "fold_rmse_mean": 12.46800942556676,
+          "fold_rmse_sd": 1.7479619165583193,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.8436918230802957,
+              "rmse": 13.137274187971345,
+              "mae": 12.141716925591115
+            },
+            "Middle": {
+              "r2": 0.33399448577305635,
+              "rmse": 13.78244780394117,
+              "mae": 12.099623317565964
+            },
+            "Top": {
+              "r2": 0.7491217725168744,
+              "rmse": 10.484306284787765,
+              "mae": 9.615222644746256
+            }
+          }
+        },
+        "F2_Canopy2D__Allometry_OLS": {
+          "pooled_r2": 0.7243519323600571,
+          "pooled_rmse": 14.26661534488441,
+          "pooled_mae": 12.211741856605906,
+          "fold_r2_mean": 0.4758646788236522,
+          "fold_r2_sd": 0.5455565180367362,
+          "fold_rmse_mean": 13.941820230710418,
+          "fold_rmse_sd": 3.70714756654865,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.8536452652869767,
+              "rmse": 12.71211472584202,
+              "mae": 11.309472034762663
+            },
+            "Middle": {
+              "r2": -0.14959552374778307,
+              "rmse": 18.107561795630843,
+              "mae": 16.29489725439886
+            },
+            "Top": {
+              "r2": 0.7235442949317629,
+              "rmse": 11.005784170658389,
+              "mae": 9.0308562806562
+            }
+          }
+        },
+        "F3_Canopy3D__ElasticNet": {
+          "pooled_r2": 0.7536072225413205,
+          "pooled_rmse": 13.488307629827498,
+          "pooled_mae": 10.565600433075451,
+          "fold_r2_mean": 0.593952382844404,
+          "fold_r2_sd": 0.2475610750809014,
+          "fold_rmse_mean": 13.483204215633116,
+          "fold_rmse_sd": 0.4543899147144024,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.8293468320996301,
+              "rmse": 13.726872271989972,
+              "mae": 10.522668436442025
+            },
+            "Middle": {
+              "r2": 0.3357967094140105,
+              "rmse": 13.763787388040862,
+              "mae": 12.097869504080316
+            },
+            "Top": {
+              "r2": 0.6167136070195713,
+              "rmse": 12.958952986868509,
+              "mae": 9.076263358704015
+            }
+          }
+        },
+        "F3_Canopy3D__Ridge": {
+          "pooled_r2": 0.7148256839057352,
+          "pooled_rmse": 14.51104470892167,
+          "pooled_mae": 11.200026620905723,
+          "fold_r2_mean": 0.5316705220860479,
+          "fold_r2_sd": 0.26104830829794146,
+          "fold_rmse_mean": 14.504212906791231,
+          "fold_rmse_sd": 0.5452886833516287,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.8154691427242211,
+              "rmse": 14.274105915613418,
+              "mae": 10.860187565034586
+            },
+            "Middle": {
+              "r2": 0.3017940757706141,
+              "rmse": 14.11169588742712,
+              "mae": 12.198846347587619
+            },
+            "Top": {
+              "r2": 0.47774834776330855,
+              "rmse": 15.126836917333158,
+              "mae": 10.541045950094958
+            }
+          }
+        },
+        "F1_Height__SVR_RBF": {
+          "pooled_r2": 0.6467506341421745,
+          "pooled_rmse": 16.150433031131968,
+          "pooled_mae": 13.772305067691816,
+          "fold_r2_mean": 0.4764040638499775,
+          "fold_r2_sd": 0.20027158019114705,
+          "fold_rmse_mean": 16.05825062257529,
+          "fold_rmse_sd": 2.1103580391626013,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.7031297911347812,
+              "rmse": 18.10496644656406,
+              "mae": 14.802247275016398
+            },
+            "Middle": {
+              "r2": 0.323604044216789,
+              "rmse": 13.889542630765263,
+              "mae": 10.876133082151707
+            },
+            "Top": {
+              "r2": 0.40247835619836214,
+              "rmse": 16.180242790396548,
+              "mae": 15.638534845907344
+            }
+          }
+        },
+        "F1_Height__Ridge": {
+          "pooled_r2": 0.49654891608148444,
+          "pooled_rmse": 19.280669753940348,
+          "pooled_mae": 15.859976435701737,
+          "fold_r2_mean": 0.32220921017802245,
+          "fold_r2_sd": 0.16474589712134935,
+          "fold_rmse_mean": 18.89609173333766,
+          "fold_rmse_sd": 4.692857876464771,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.4663097343943625,
+              "rmse": 24.274989794346165,
+              "mae": 17.8600962109622
+            },
+            "Middle": {
+              "r2": 0.14260668259510656,
+              "rmse": 15.637866133645966,
+              "mae": 14.590685521899086
+            },
+            "Top": {
+              "r2": 0.35771121354459834,
+              "rmse": 16.775419272020844,
+              "mae": 15.129147574243923
+            }
+          }
+        },
+        "F4_CanopyDist__RandomForest": {
+          "pooled_r2": 0.6692220031690013,
+          "pooled_rmse": 15.628301544369318,
+          "pooled_mae": 12.82311210047156,
+          "fold_r2_mean": 0.46888103359804023,
+          "fold_r2_sd": 0.3064641978376963,
+          "fold_rmse_mean": 15.60785278591159,
+          "fold_rmse_sd": 0.9788313759644167,
+          "per_block": {
+            "Bottom": {
+              "r2": 0.7512419182466518,
+              "rmse": 16.573071914406206,
+              "mae": 12.770842056822023
+            },
+            "Middle": {
+              "r2": 0.14297227002427693,
+              "rmse": 15.63453183145588,
+              "mae": 13.102742184303645
+            },
+            "Top": {
+              "r2": 0.512428912523192,
+              "rmse": 14.615954611872679,
+              "mae": 12.595752060289012
+            }
+          }
+        }
+      }
+    },
     "replicate_balanced_3fold_complete": {
       "passed": true,
       "total_exact_balanced_splits": 216,
@@ -46,31 +300,49 @@
         "model": "PLSRegression",
         "target_space": "native",
         "n_units": 12,
-        "oof_r2": 0.8176438389258007,
-        "oof_rmse": 11.594658909212542,
-        "oof_mae": 0.014591229898089308,
-        "pearson_r": 0.7939366780442804,
-        "plot_agg_r2": 0.8170922005820308,
-        "plot_agg_rmse": 0.8394864728625344,
+        "oof_r2": 0.7639995146549171,
+        "oof_rmse": 13.098998475421352,
+        "oof_mae": 0.06028620264452223,
+        "pearson_r": 0.651705879551455,
+        "plot_agg_r2": 0.782145809809504,
+        "plot_agg_rmse": 0.8361462050445042,
         "extra_metric": 216.0
       }
     },
-    "taskC_preharvest_tier_clf_complete": {
+    "taskC_preharvest_npk_clf_complete": {
       "passed": true,
-      "best_classifier": {
+      "best_npk_classifier": {
         "analysis": "taskC_preharvest_tier_classification",
-        "target": "putative_N_tier_4x3",
-        "feature_set": "F3_Canopy3D",
+        "target": "official_NPK_15_15_15_4class",
+        "feature_set": "F4_CanopyDist",
         "model": "LDA",
         "target_space": "ordinal_4class",
         "n_units": 12,
-        "oof_r2": 0.75,
-        "oof_rmse": 1.6666666666666667,
-        "oof_mae": 0.9166666666666666,
-        "pearson_r": 0.7933084690655559,
-        "plot_agg_r2": 9.0,
+        "oof_r2": 0.25,
+        "oof_rmse": 7.083333333333333,
+        "oof_mae": 0.3333333333333333,
+        "pearson_r": -0.3396831102433787,
+        "plot_agg_r2": 3.0,
         "plot_agg_rmse": null,
         "extra_metric": null
+      }
+    },
+    "taskC_corner_stress_clf_complete": {
+      "passed": true,
+      "best_corner_classifier": {
+        "analysis": "taskC_corner_stress_classification",
+        "target": "spatial_corner_suppression_binary",
+        "feature_set": "F2_Canopy2D",
+        "model": "LogisticRegression",
+        "target_space": "binary_2class",
+        "n_units": 12,
+        "oof_r2": 1.0,
+        "oof_rmse": null,
+        "oof_mae": 1.0,
+        "pearson_r": null,
+        "plot_agg_r2": 12.0,
+        "plot_agg_rmse": null,
+        "extra_metric": 4.0
       }
     }
   }

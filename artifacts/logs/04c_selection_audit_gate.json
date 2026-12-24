@@ -1,0 +1,23 @@
+{
+  "stage": "04c_selection_honest_audit",
+  "passed": true,
+  "seed": 42,
+  "checks": {
+    "selection_honest_complete": {
+      "passed": true,
+      "biomass_reported_post_selection_r2": 0.7954430894877035,
+      "biomass_selection_honest_all_pools_r2": 0.627682962442772,
+      "optimism_r2": 0.16776012704493148
+    },
+    "corner_baseline_complete": {
+      "passed": true,
+      "biomass_corner_only_r2": 0.724956669857905,
+      "biomass_winner_within_noncorner_r2": 0.10617422688613753
+    }
+  },
+  "method_notes": [
+    "Selection uses GridSearchCV best_score_ (tuned inner-LOO MSE) on training plots only; the outer estimate is therefore honest for the full selection procedure, though inner scores are mildly optimistic for large grids.",
+    "Paired bootstrap resamples plots with replacement and conditions on saved OOF predictions; it ignores refit variability and is descriptive.",
+    "The corner indicator was defined post hoc from inspection of the field layout and vigor, so it is an upper reference for spatial confounding, not a pre-registered covariate."
+  ]
+}

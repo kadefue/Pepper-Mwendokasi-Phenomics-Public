@@ -1,6 +1,6 @@
 {
   "stage": "06_hd_publication_figures",
-  "passed": false,
+  "passed": true,
   "seed": 42,
   "checks": {
     "figure_pairs_and_png_600dpi": {
@@ -72,8 +72,8 @@
         },
         {
           "name": "fig_05_ml_yield_benchmark_heatmap_and_ablation",
-          "png_bytes": 987003,
-          "pdf_bytes": 165943,
+          "png_bytes": 993557,
+          "pdf_bytes": 166071,
           "png_dimensions_pixels": [
             8769,
             3552
@@ -104,8 +104,8 @@
         },
         {
           "name": "fig_07_oof_explainability_shap",
-          "png_bytes": 549327,
-          "pdf_bytes": 146039,
+          "png_bytes": 555699,
+          "pdf_bytes": 146193,
           "png_dimensions_pixels": [
             7869,
             3309
@@ -160,7 +160,8 @@
         "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_11_col_no_linkage_audit.tex",
         "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_12_treatment_detection_4x3.tex",
         "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_13_multiscale_col36_and_tier_ml.tex",
-        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_14_tier_shap_and_block_permimp.tex"
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_14_tier_shap_and_block_permimp.tex",
+        "/home/epal/Pepper Mwendokasi Phenomics/artifacts/tables/table_18_selection_honest_audit.tex"
       ]
     },
     "spatial_data": {
@@ -190,14 +191,13 @@
   "data_limitations": [
     "No district or ward boundary was verified in the geographic inventory.",
     "Task B held-out permutation importance is undefined for singleton test folds.",
-    "6 of 12 Stage 04 permutation tests were incomplete when figures were generated.",
+    "0 of 12 Stage 04 permutation tests were incomplete when figures were generated.",
     "Model-family and target winners are selected on the same OOF results; permutation p-values are exploratory."
   ],
-  "stage_04_overall_passed_at_start": false,
-  "table_08_snapshot_sha256": "4f16c6efea90f3442cf3f4023896410f40a3ccd11bf80743f74b077ce366bb7f",
+  "stage_04_overall_passed_at_start": true,
+  "table_08_snapshot_sha256": "698a210c19697d69b4709d02304b71577c5a274b0e90b624442b92b5237e2e69",
   "publication_completeness": {
-    "passed": false,
+    "passed": true,
     "reason": "Incomplete Stage 04 significance tests and undefined Task B permutation importance are disclosed."
-  },
-  "error": "ValueError: Figure QC or requested scientific completeness is not satisfied; see gate"
+  }
 }

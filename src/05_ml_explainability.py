@@ -376,10 +376,11 @@ def diagnostic_rows(benchmark, saved, plot_frame):
 
 
 def run_tier_shap_and_block_permimp():
-    """Novel Stage 05 extension for the 4-treatment x 3-replication design:
-    1) Replicate-Balanced 3-Fold Held-Out Permutation Importance (50 repeats across 4-plot balanced
-       test folds spanning T1..T4, resolving the singleton-fold non-identifiability of 12-fold LOO!).
-    2) Tier-decomposed OOF SHAP attributions across T1 (0g N) .. T4 (15g N) for F2_Canopy2D (PLS)
+    """Stage 05 extension for official EPAL Lab RCBD (3 physical blocks x 4 NPK 15-15-15 doses):
+    1) Physical RCBD 3-Fold Held-Out Permutation Importance (50 repeats across Bottom/Middle/Top
+       4-plot physical test blocks, resolving singleton-fold non-identifiability of 12-fold LOO!).
+    2) OOF SHAP attributions decomposed across official NPK (15-15-15) doses (0, 5, 10, 15 g) AND
+       spatial position (Corner plots P1,P4,P9,P12 vs Non-corner plots) for F2_Canopy2D (PLS)
        and F3_Canopy3D (ElasticNet).
     """
     from sklearn.cross_decomposition import PLSRegression
@@ -393,30 +394,39 @@ def run_tier_shap_and_block_permimp():
     tier_map = bio["four_tier_design"]["tier_assignments"]
     plots["tier_idx"] = plots["plot_id"].map(lambda pid: int(tier_map[pid]["tier_idx"]))
     plots["detected_tier"] = plots["plot_id"].map(lambda pid: str(tier_map[pid]["detected_tier"]))
+    plots["rcbd_block"] = plots["plot_id"].map(lambda pid: str(tier_map[pid]["block"]))
+    plots["is_corner"] = plots["plot_id"].map(lambda pid: bool(tier_map[pid]["is_corner"]))
 
-    # Construct 3 balanced replicate blocks (fold f takes the f-th replicate of each tier sorted by plot_id)
-    tier_indices = {k: plots.index[plots["tier_idx"] == k].tolist() for k in range(4)}
-    balanced_folds = [[tier_indices[k][f] for k in range(4)] for f in range(3)]
+    # TRUE physical RCBD blocks (Bottom: P1-P4, Middle: P5-P8, Top: P9-P12)
+    balanced_folds = [plots.index[plots["rcbd_block"] == b].tolist() for b in ("Bottom", "Middle", "Top")]
     y = plots["weight_per_plant_g"].to_numpy(dtype=float)
 
     rows = []
     rng = np.random.default_rng(SEED)
 
     # 1. Held-out Permutation Importance inside 4-plot balanced replicate test blocks (50 repeats)
+    # Hyperparameters are re-tuned inside every training split with the Stage 04 grid (inner LOO on
+    # the training plots only), matching the nested-CV protocol instead of fixing full-data values.
+    def tuned_definition(fs_name, m_name):
+        return next(d for d in yield_training.model_definitions(fs_name)
+                    if d["model"] == m_name and d["space"] == "native")
+
     block_configs = [
-        ("F2_Canopy2D", "PLSRegression", yield_training.FEATURES["F2_Canopy2D"], PLSRegression(n_components=1, scale=False)),
-        ("F2_Canopy2D", "Ridge", yield_training.FEATURES["F2_Canopy2D"], Ridge(alpha=1.0)),
-        ("F3_Canopy3D", "ElasticNet", yield_training.FEATURES["F3_Canopy3D"], ElasticNet(alpha=0.1, l1_ratio=0.5, max_iter=10000, random_state=SEED)),
+        ("F2_Canopy2D", "PLSRegression"),
+        ("F2_Canopy2D", "Ridge"),
+        ("F3_Canopy3D", "ElasticNet"),
     ]
-    for fs_name, m_name, feats, est in block_configs:
+    for fs_name, m_name in block_configs:
+        definition = tuned_definition(fs_name, m_name)
+        feats = definition["features"]
         X = plots[feats].to_numpy(dtype=float)
-        # Fit once per balanced fold and measure held-out MSE increase when permuting each feature inside each 4-plot test fold
         fold_models = []
         base_mses = []
         for te_idx in balanced_folds:
             tr_idx = [i for i in range(12) if i not in te_idx]
-            pipe = Pipeline([("sc", StandardScaler()), ("reg", est)])
-            pipe.fit(X[tr_idx], y[tr_idx])
+            pipe = yield_training.make_search(definition)
+            pipe.fit(plots[feats].iloc[tr_idx], y[tr_idx])
+            pipe = pipe.best_estimator_
             pred0 = np.asarray(pipe.predict(X[te_idx]), dtype=float).reshape(-1)
             fold_models.append((pipe, te_idx))
             base_mses.append(float(mean_squared_error(y[te_idx], pred0)))
@@ -444,6 +454,8 @@ def run_tier_shap_and_block_permimp():
                 "T2_5g_mean_shap": np.nan,
                 "T3_10g_mean_shap": np.nan,
                 "T4_15g_mean_shap": np.nan,
+                "corner_mean_shap": np.nan,
+                "noncorner_mean_shap": np.nan,
                 "tier_monotonic_spearman": np.nan,
             })
 
@@ -453,20 +465,28 @@ def run_tier_shap_and_block_permimp():
     X2 = plots[f2_cols].to_numpy(dtype=float)
     shap_f2 = np.zeros((12, len(f2_cols)), dtype=float)
     max_add_err_f2 = 0.0
+    f2_definition = tuned_definition("F2_Canopy2D", "PLSRegression")
     for i in range(12):
         tr = [k for k in range(12) if k != i]
-        pipe = Pipeline([("sc", StandardScaler()), ("reg", PLSRegression(n_components=1, scale=False))])
-        pipe.fit(X2[tr], y[tr])
-        X_tr_s = pipe.named_steps["sc"].transform(X2[tr])
-        X_te_s = pipe.named_steps["sc"].transform(X2[[i]])
-        reg = pipe.named_steps["reg"]
-        coefs = np.asarray(reg.coef_, dtype=float).reshape(-1) / np.asarray(reg._x_std)
+        search = yield_training.make_search(f2_definition)
+        search.fit(plots[f2_cols].iloc[tr], y[tr])
+        pipe = search.best_estimator_
+        # Exact interventional linear SHAP with the training-fold mean as background: the tuned
+        # pipeline (scaler + PLS) is affine in the raw features, so per-feature slopes are recovered
+        # exactly by unit perturbations around the training mean.
+        mu = X2[tr].mean(axis=0)
+        f_mu = float(np.asarray(pipe.predict(mu[None, :]), dtype=float).reshape(-1)[0])
+        slopes = np.array([
+            float(np.asarray(pipe.predict((mu + np.eye(len(f2_cols))[j])[None, :]), dtype=float).reshape(-1)[0]) - f_mu
+            for j in range(len(f2_cols))
+        ])
         base = float(np.asarray(pipe.predict(X2[tr]), dtype=float).mean())
-        sv = (X_te_s[0] - X_tr_s.mean(axis=0)) * coefs
+        sv = (X2[i] - mu) * slopes
         pred_i = float(np.asarray(pipe.predict(X2[[i]]), dtype=float).reshape(-1)[0])
         max_add_err_f2 = max(max_add_err_f2, abs(base + sv.sum() - pred_i))
         shap_f2[i] = sv
 
+    is_cor_arr = plots["is_corner"].to_numpy(dtype=bool)
     for j, feat in enumerate(f2_cols):
         t_means = [float(shap_f2[plots["tier_idx"] == k, j].mean()) for k in range(4)]
         rho_m = float(spearmanr([0, 1, 2, 3], t_means).statistic)
@@ -482,6 +502,8 @@ def run_tier_shap_and_block_permimp():
             "T2_5g_mean_shap": t_means[1],
             "T3_10g_mean_shap": t_means[2],
             "T4_15g_mean_shap": t_means[3],
+            "corner_mean_shap": float(shap_f2[is_cor_arr, j].mean()),
+            "noncorner_mean_shap": float(shap_f2[~is_cor_arr, j].mean()),
             "tier_monotonic_spearman": rho_m,
         })
 
@@ -503,7 +525,9 @@ def run_tier_shap_and_block_permimp():
         sv_f3 = arch[f"{key_f3}__values"].copy()
         ids_f3 = arch[f"{key_f3}__ids"].astype(str)
     id_to_tier = plots.set_index("plot_id")["tier_idx"].to_dict()
+    id_to_cor = plots.set_index("plot_id")["is_corner"].to_dict()
     tiers_f3 = np.array([id_to_tier[pid] for pid in ids_f3], dtype=int)
+    cor_f3 = np.array([bool(id_to_cor[pid]) for pid in ids_f3], dtype=bool)
     for j, feat in enumerate(meta_f3["features"]):
         t_means = [float(sv_f3[tiers_f3 == k, j].mean()) for k in range(4)]
         rho_m = float(spearmanr([0, 1, 2, 3], t_means).statistic)
@@ -519,6 +543,8 @@ def run_tier_shap_and_block_permimp():
             "T2_5g_mean_shap": t_means[1],
             "T3_10g_mean_shap": t_means[2],
             "T4_15g_mean_shap": t_means[3],
+            "corner_mean_shap": float(sv_f3[cor_f3, j].mean()),
+            "noncorner_mean_shap": float(sv_f3[~cor_f3, j].mean()),
             "tier_monotonic_spearman": rho_m,
         })
 
